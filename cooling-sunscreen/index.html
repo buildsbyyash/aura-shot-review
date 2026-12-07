@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cooling sunscreen: research</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:#2A1E17; --body:#4E3F36; --muted:#74625A; --light:#F7F3EE; --light2:#EFE6DC; --card:#FFFDF9;
+  --accent:#C8693A; --ink:#9E4A25; --soft:#FBEDE4; --blue:#2F5D7C; --bluesoft:#E3EDF4; --line:#DCCFC3;
+  --good:#2F6B4F; --goodsoft:#E3F1E9;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--light);color:var(--body);font:17px/1.6 Inter,Arial,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",Arial,sans-serif;color:var(--dark);line-height:1.15;margin:0}
+h1{font-size:44px}
+h2{font-size:32px;margin-bottom:6px}
+h3{font-size:21px;margin:22px 0 8px}
+p{margin:0 0 12px}
+b{color:var(--dark)}
+a{color:var(--ink)}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(247,243,238,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-in{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
+.tb-brand{font:700 16px "Space Grotesk",Arial,sans-serif;color:var(--dark);white-space:nowrap}
+.tb-brand span{color:var(--ink)}
+.tb-now{font-size:14px;color:var(--muted);white-space:nowrap}
+.tb-now b{color:var(--ink)}
+.tb-btn{display:none;align-items:center;gap:8px;font:600 14px Inter,Arial,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--dark);cursor:pointer;min-width:0;max-width:62vw}
+.tb-btn .tp{color:var(--ink);white-space:nowrap}
+.tb-btn .tn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb-btn .chev{flex:none;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translateY(-3px);margin-left:2px}
+.tb-prog{height:3px}
+.tb-prog div{height:100%;width:0;background:var(--accent)}
+/* layout */
+.wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;max-width:1180px;margin:0 auto;padding:36px 24px 80px}
+nav.toc{position:sticky;top:84px;align-self:start;font-size:14.5px;max-height:calc(100vh - 100px);overflow:auto}
+nav.toc .label{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 10px 10px}
+nav.toc .shead{display:none}
+nav.toc a{display:flex;align-items:center;gap:10px;padding:7px 10px;margin:1px 0;color:var(--body);text-decoration:none;border-radius:10px;line-height:1.3}
+nav.toc a .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--light2);color:var(--muted);font:700 12px "Space Grotesk",Arial,sans-serif;display:grid;place-items:center}
+nav.toc a:hover{background:var(--light2)}
+nav.toc a.on{background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--dark);font-weight:600}
+nav.toc a.on .n{background:var(--accent);color:#fff}
+.scrim{display:none}
+main{min-width:0;max-width:860px}
+td small{display:block;font-size:12.5px;color:var(--muted)}
+.next{display:flex;justify-content:flex-end;margin-top:18px}
+.next a{font-size:14.5px;font-weight:600;color:var(--ink);text-decoration:none;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--light)}
+.next a:hover{border-color:var(--accent)}
+.eyebrow{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:var(--ink);font-weight:600;margin-bottom:8px}
+header.top{margin-bottom:28px}
+header.top .sub{font-size:19px;color:var(--body);margin-top:12px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.pill{font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--body)}
+section.s{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 32px;margin:22px 0;scroll-margin-top:76px}
+.s .time{font-size:13px;color:var(--muted);margin-bottom:14px}
+.lead{font-size:20px;color:var(--dark);font-weight:500}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 6px}
+th{text-align:left;font-weight:600;color:var(--dark);border-bottom:2px solid var(--line);padding:9px 8px}
+td{border-bottom:1px solid var(--light2);padding:9px 8px;vertical-align:top}
+td.r,th.r{text-align:right;white-space:nowrap}
+tr.tot td{font-weight:700;color:var(--dark);background:var(--light)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+.card{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card .big{font-family:"Space Grotesk",Arial,sans-serif;font-size:34px;font-weight:700;color:var(--ink);line-height:1.1}
+.card .lbl{font-size:15px;color:var(--dark);font-weight:600;margin-top:6px}
+.card .note{font-size:13.5px;color:var(--muted);margin-top:6px}
+.call{border-radius:12px;padding:14px 18px;margin:16px 0;font-size:15.5px;border:1px solid}
+.call .t{font-weight:700;font-size:12.5px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:4px}
+.call.simple{background:var(--bluesoft);border-color:#C4D7E5}
+.call.simple .t{color:var(--blue)}
+.call.imp{background:var(--soft);border-color:#EBC3AA}
+.call.imp .t{color:var(--ink)}
+.call.good{background:var(--goodsoft);border-color:#BFDCCB}
+.call.good .t{color:var(--good)}
+details.maths{margin-top:16px;border:1px dashed var(--line);border-radius:12px;background:var(--light)}
+details.maths summary{cursor:pointer;padding:12px 16px;font-weight:600;color:var(--ink);list-style:none}
+details.maths summary::-webkit-details-marker{display:none}
+details.maths summary::before{content:"＋ ";}
+details.maths[open] summary::before{content:"－ ";}
+details.maths .in{padding:0 16px 14px;font-size:15px}
+.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0;color:var(--dark);overflow-x:auto;white-space:pre-wrap}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button.b{font:600 14px Inter,Arial,sans-serif;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--light);color:var(--dark);cursor:pointer}
+button.b:hover{border-color:var(--accent)}
+button.b.on{background:var(--dark);color:var(--light);border-color:var(--dark)}
+.panel{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:10px}
+/* funnel */
+.funnel{display:flex;gap:8px;align-items:stretch;margin:14px 0}
+.fstep{flex:1;background:var(--light);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.fstep .n{font-family:"Space Grotesk",Arial,sans-serif;font-size:30px;font-weight:700;color:var(--dark)}
+.fstep .l{font-size:13.5px;color:var(--body)}
+.fstep .p{font-size:13px;color:var(--ink);font-weight:600;margin-top:4px}
+.farrow{align-self:center;color:var(--muted);font-size:20px}
+/* chart */
+.chart{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;align-items:end;height:220px;margin-top:10px;border-bottom:2px solid var(--line)}
+.col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;cursor:pointer;border-radius:8px 8px 0 0;padding-top:4px}
+.col:hover{background:var(--light2)}
+.col.sel{background:var(--light2)}
+.bars{display:flex;gap:3px;align-items:flex-end;width:100%;justify-content:center}
+.bar{width:42%;border-radius:4px 4px 0 0;min-height:2px}
+.bar.sp{background:var(--blue)}
+.bar.or{background:var(--accent)}
+.mlabels{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;font-size:12px;color:var(--muted);text-align:center;margin-top:6px}
+.legend{display:flex;gap:16px;font-size:13.5px;margin-top:8px;color:var(--body)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.kv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0}
+.kv > div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px}
+.kv .k{font-size:12.5px;color:var(--muted)}
+.kv .v{font-family:"Space Grotesk",Arial,sans-serif;font-size:21px;font-weight:700;color:var(--dark)}
+/* hbar */
+.hrow{display:grid;grid-template-columns:220px minmax(0,1fr) 92px;gap:10px;align-items:center;margin:7px 0;font-size:14.5px}
+.htrack{background:var(--light2);border-radius:6px;height:22px;overflow:hidden}
+.hfill{height:100%;background:var(--accent);border-radius:6px}
+.hfill.blue{background:var(--blue)}
+.hval{text-align:right;font-weight:600;color:var(--dark)}
+/* chips */
+.seq{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
+.chip{font-family:"Space Grotesk",Arial,sans-serif;font-weight:700;font-size:22px;background:var(--light);border:1px solid var(--line);border-radius:10px;padding:8px 14px;color:var(--dark)}
+.chip small{display:block;font:500 11.5px Inter,Arial,sans-serif;color:var(--muted)}
+.chip.hot{border-color:var(--accent);color:var(--ink);background:var(--soft)}
+.to{color:var(--muted)}
+/* calculator */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.ctl{margin:10px 0}
+.ctl label{display:flex;justify-content:space-between;font-size:14.5px;font-weight:600;color:var(--dark)}
+.ctl input[type=range]{width:100%;accent-color:var(--accent)}
+select{font:15px Inter,Arial,sans-serif;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);width:100%}
+.res{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px}
+.res .row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--light2);font-size:15px}
+.res .row:last-child{border-bottom:none}
+.res .row b{font-family:"Space Grotesk",Arial,sans-serif}
+.verdict{margin-top:12px;font-weight:700;font-size:16px;padding:10px 12px;border-radius:10px}
+.verdict.bad{background:var(--soft);color:var(--ink)}
+.verdict.ok{background:var(--goodsoft);color:var(--good)}
+/* dots */
+.dots{display:grid;grid-template-columns:repeat(20,14px);gap:6px;margin:14px 0}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--line)}
+.dot.one{background:var(--accent)}
+.dot.two{background:var(--blue)}
+/* tags */
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.tag{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--light);border:1px solid var(--line);color:var(--dark)}
+.tag.good{background:var(--soft);border-color:var(--accent);font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+/* quiz */
+.q{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.q .opts{display:grid;gap:8px;margin-top:8px}
+.q button.o{text-align:left;font:15px Inter,Arial,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--dark)}
+.q button.o.right{background:var(--goodsoft);border-color:var(--good)}
+.q button.o.wrong{background:var(--soft);border-color:var(--accent)}
+.q .why{display:none;margin-top:10px;font-size:14.5px}
+.q.done .why{display:block}
+/* checklist */
+.check{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--light2)}
+.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--accent)}
+.check .t{font-weight:600;color:var(--dark)}
+.check .d{font-size:14.5px}
+footer{font-size:13px;color:var(--muted);margin-top:30px}
+@media (max-width:1000px){
+  .tb-in{padding:8px 16px;min-height:54px}
+  .tb-now{display:none}
+  .tb-btn{display:flex}
+  .wrap{grid-template-columns:1fr;gap:0;padding:24px 16px 60px}
+  nav.toc{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:70;max-height:82vh;background:var(--card);border-radius:20px 20px 0 0;padding:8px 12px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -12px 40px rgba(42,30,23,.18);transform:translateY(105%);visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s;font-size:16px}
+  nav.toc.open{transform:none;visibility:visible;transition:transform .25s ease}
+  nav.toc .label{display:none}
+  nav.toc .shead{display:flex;justify-content:space-between;align-items:center;padding:10px 8px 10px 10px;position:sticky;top:-8px;background:var(--card)}
+  nav.toc .shead b{font:700 18px "Space Grotesk",Arial,sans-serif}
+  nav.toc .shead button{font:600 14px Inter,Arial,sans-serif;border:1px solid var(--line);background:var(--light);border-radius:999px;padding:7px 14px;color:var(--dark);cursor:pointer}
+  nav.toc a{padding:11px 10px}
+  .scrim{display:block;position:fixed;inset:0;z-index:60;background:rgba(42,30,23,.4);opacity:0;pointer-events:none;transition:opacity .2s}
+  .scrim.open{opacity:1;pointer-events:auto}
+  h1{font-size:32px} h2{font-size:25px}
+  section.s{padding:22px 18px}
+  .cards,.kv{grid-template-columns:1fr 1fr}
+  .calc,.two{grid-template-columns:1fr}
+  .hrow{grid-template-columns:120px minmax(0,1fr) 70px;font-size:13px}
+  .funnel{flex-wrap:wrap}.farrow{display:none}.fstep{flex:1 1 40%}
+  .chart{gap:3px}.mlabels{gap:3px;font-size:10px}
+  .dots{grid-template-columns:repeat(15,14px)}
+}
+@media (max-width:600px){
+  .cards{grid-template-columns:1fr}
+  h1{font-size:29px} header.top .sub{font-size:17px}
+  .tb-brand{font-size:15px}
+  .meta{gap:6px}.pill{font-size:12.5px;padding:4px 10px}
+  section.s{padding:20px 16px;margin:16px 0}
+  .lead{font-size:18px}
+  .card .big{font-size:30px}
+  table{font-size:13.5px} th,td{padding:8px 5px}
+  .mlabels{font-size:9.5px;gap:3px}.mlabels .yr{display:none}.mlabels .yr.keep{display:inline}
+  .chip{font-size:17px;padding:6px 10px}.seq{gap:6px}
+}
+
+/* makers */
+.maker{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.mh{display:flex;gap:12px;align-items:center}
+.mh b{font:700 19px "Space Grotesk",Arial,sans-serif;color:var(--dark)}
+.mn{flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font:700 14px "Space Grotesk",Arial,sans-serif;display:grid;place-items:center}
+.ml{font-size:13.5px;color:var(--muted)}
+.mf,.mc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-size:14.5px}
+.mf div,.mc div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.mc{margin-top:8px}
+.mc div{border-color:#EBC3AA;background:var(--soft)}
+.mf span,.mc span{display:block;font-size:12px;color:var(--muted)}
+@media (max-width:600px){.budget{font-size:12.5px}.budget td.r,.budget th.r{white-space:normal}.mf,.mc{grid-template-columns:1fr}.kv{grid-template-columns:1fr !important}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="tb-in">
+    <div class="tb-brand">Cooling sunscreen <span>· research</span></div>
+    <div class="tb-now" id="tbNow"><b>Part 1</b></div>
+    <button class="tb-btn" id="tbBtn" aria-expanded="false" aria-controls="toc"><span class="tp" id="tbPart">Part 1</span><span class="tn" id="tbName">The answer</span><span class="chev"></span></button>
+  </div>
+  <div class="tb-prog"><div id="prog"></div></div>
+</div>
+<div class="scrim" id="scrim"></div>
+<div class="wrap">
+<nav class="toc" id="toc" aria-label="Parts of this page">
+  <div class="shead"><b>All parts</b><button type="button" id="tocClose">Close</button></div>
+  <div class="label">On this page</div>
+  <a href="#answer"><span class="n">1</span><span class="t">The answer</span></a>
+  <a href="#problem"><span class="n">2</span><span class="t">What people complain about</span></a>
+  <a href="#why"><span class="n">3</span><span class="t">Why it happens</span></a>
+  <a href="#india"><span class="n">4</span><span class="t">India makes it harder</span></a>
+  <a href="#works"><span class="n">5</span><span class="t">Does cooling work?</span></a>
+  <a href="#who"><span class="n">6</span><span class="t">Who sells it, at what price</span></a>
+  <a href="#exists"><span class="n">7</span><span class="t">What already exists</span></a>
+  <a href="#design"><span class="n">8</span><span class="t">Our design</span></a>
+  <a href="#make"><span class="n">9</span><span class="t">How to make it</span></a>
+  <a href="#money"><span class="n">10</span><span class="t">The money (try it)</span></a>
+  <a href="#budget"><span class="n">11</span><span class="t">Budget</span></a>
+  <a href="#test"><span class="n">12</span><span class="t">Proof test and 30-day plan</span></a>
+  <a href="#score"><span class="n">13</span><span class="t">Scorecard</span></a>
+  <a href="#risks"><span class="n">14</span><span class="t">Risks</span></a>
+  <a href="#next"><span class="n">15</span><span class="t">What we do next</span></a>
+  <a href="#sources"><span class="n">16</span><span class="t">Assumptions and sources</span></a>
+</nav>
+
+<main>
+<header class="top">
+  <div class="eyebrow">Déjà You · new product research</div>
+  <h1>A cooling sunscreen for India: should we make one?</h1>
+  <p class="sub">Tested with our standard product test, version 2. Same steps and the same scorecard as every other idea.</p>
+  <div class="meta">
+    <span class="pill">About 10 minutes to read</span>
+    <span class="pill">Checked on 7 Dec 2026</span>
+    <span class="pill">Score 62 / 100</span>
+  </div>
+  <div class="call simple"><div class="t">The idea, in two lines</div>A proper SPF 50 sunscreen that cools the skin, for Indian heat, launched for summer 2027 <i>(our assumption on timing)</i>. Himani's reference is <a href="https://www.nykaa.com/solved-labs-slushy-spf-50-pa-cooling-sorbet-sunscreen/p/28382745">Solved Labs Slushy SPF 50 PA++++ Cooling Sorbet Sunscreen</a>. It is the benchmark on this page (Part 6) and in the test (Part 12).</div>
+</header>
+
+<!-- 1 -->
+<section class="s" id="answer">
+  <div class="eyebrow">Part 1</div>
+  <h2>The answer in one line</h2>
+  <p class="lead"><b>62 / 100: test only if we find one clear difference.</b> People want this. But Dot &amp; Key already sells a cooling sunscreen with over 1 lakh ratings at ₹387. And Himani's pick, Slushy, already does most of our design at ₹639.</p>
+  <div class="cards">
+    <div class="card"><div class="big">1.1 lakh</div><div class="lbl">ratings on Dot &amp; Key Watermelon Cooling Sunscreen</div><div class="note">On Nykaa and on Flipkart, each. "Cooling" is taken.</div></div>
+    <div class="card"><div class="big">6 of 10</div><div class="lbl">top Indian sunscreens failed an SPF lab test in Oct 2025</div><div class="note">One influencer's test. Brands dispute it. Trust is now the open gap.</div></div>
+    <div class="card"><div class="big">₹1.5 lakh</div><div class="lbl">for the skin test we need before we can print "SPF 50"</div><div class="note">Required in India since 10 Jan 2026.</div></div>
+  </div>
+  <div class="call imp"><div class="t">The one thing that could kill it</div>A me-too product. A ₹449 cooling gel next to Dot &amp; Key at ₹387, sold with our ad cost of ₹2,048 a sale, loses money on every order.</div>
+  <div class="call good"><div class="t">Where we could win</div>Cooling you can measure in °C. No Indian brand we found prints a number, Slushy included. Plus the full SPF report by QR, and a format people actually reapply. Only 22.9% of users in one Indian study reapply at all.</div>
+  <div class="call simple"><div class="t">How sure are we?</div>Medium. The market facts are well sourced. Our design, costs and timeline are estimates until a maker replies.</div>
+</section>
+
+<!-- 2 -->
+<section class="s" id="problem">
+  <div class="eyebrow">Part 2</div>
+  <h2>What people complain about</h2>
+  <p class="lead">Greasy feel comes first. Then nobody reapplies. Then trust.</p>
+  <table>
+    <tr><th>Problem</th><th>What we found</th><th>Source</th></tr>
+    <tr><td><b>1. Greasy, heavy, sweaty</b></td><td>55.1% of 227 sunscreen users in a South Indian study complained of greasiness. An older Indian study names greasiness and cost as the reasons people do not use sunscreen properly.</td><td><a href="https://www.drattili.com/p/which-sunscreen-should-an-indian">Joseph et al. 2026, via Dr Attili</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6052747/">Indian Journal of Dermatology</a></td></tr>
+    <tr><td><b>2. Nobody reapplies</b></td><td>In the same study only 22.9% reapplied after a few hours. Only 48.5% applied enough. 99.1% used less than one tube a month.</td><td><a href="https://www.drattili.com/p/which-sunscreen-should-an-indian">Joseph et al. 2026</a></td></tr>
+    <tr><td><b>3. "Is the SPF real?"</b></td><td>An influencer paid two government-accredited labs to test 10 bestsellers. Six came in under half their label. Dot &amp; Key tested at about 15 against a label of 50+. Mintel says Indian buyers now put proof ahead of the SPF number.</td><td><a href="https://www.business-standard.com/health/india-sunscreen-brands-fail-spf-tests-125102100348_1.html">Business Standard, Oct 2025</a> · <a href="https://www.buzzincontent.com/news/influencer-reveals-top-indian-sunscreens-fail-lab-spf-tests-10585861">BuzzInContent</a> · <a href="https://store.mintel.com/report/india-suncare-market-report">Mintel 2026</a></td></tr>
+    <tr><td><b>4. White cast</b></td><td>Blogs call it the main reason Indians skip sunscreen. We found no study that counts it.</td><td><a href="https://www.makeupholicworld.com/2026/05/best-sunscreen-for-indian-skin-2026-the-only-guide-you-need/">Makeupholic World</a> (a blog, weak)</td></tr>
+    <tr><td><b>5. Sweat washes it off</b></td><td>Dermatologists say sunscreen comes off with sweat and heat.</td><td><a href="https://www.business-standard.com/health/sunscreen-mistakes-tanning-skin-barrier-damage-experts-126042901058_1.html">Business Standard, 2026</a></td></tr>
+  </table>
+  <div class="call simple"><div class="t">The gap in this data</div>The South Indian study is small and hospital-based, and we read it second-hand. We have not counted 1 to 3 star reviews on Nykaa yet.</div>
+</section>
+
+<!-- 3 -->
+<section class="s" id="why">
+  <div class="eyebrow">Part 3</div>
+  <h2>Why it happens</h2>
+  <table>
+    <tr><th>Cause</th><th>The evidence</th></tr>
+    <tr><td><b>Sunscreen needs a lot of product</b></td><td>The label SPF is measured at 2 mg per cm² of skin. In real life people apply about 0.43 mg. A thick layer feels heavy, so people use less, so protection drops. <small><a href="https://thedermaco.com/blogs/faq/safely-skip-sunscreen-reapplication-oily-acne-prone-skin">The Derma Co, citing a clinical study</a> (a brand page)</small></td></tr>
+    <tr><td><b>Heat and humidity add sweat and oil</b></td><td>The film mixes with sweat and feels greasy. Then it wears off. <small><a href="https://www.business-standard.com/health/sunscreen-mistakes-tanning-skin-barrier-damage-experts-126042901058_1.html">Business Standard</a></small></td></tr>
+    <tr><td><b>Reapplying cream over makeup is a mess</b></td><td>This is why sticks, powders and mists exist. Sticks are forecast to grow fast in India. <small><a href="https://www.grandviewresearch.com/press-release/india-sunscreen-market-analysis">Grand View Research</a></small></td></tr>
+    <tr><td><b>SPF numbers were not checked</b></td><td>Until 2026 India had no fixed test method. Brands could use lab-dish tests or maths. <small><a href="https://elle.in/beauty/india-finally-has-a-sunscreen-rulebook-heres-what-that-means-for-your-skin-10798352">Elle India</a></small></td></tr>
+  </table>
+</section>
+
+<!-- 4 -->
+<section class="s" id="india">
+  <div class="eyebrow">Part 4</div>
+  <h2>India makes it harder</h2>
+  <p class="lead">More sun, more sweat, new rules, and skin that pigments easily.</p>
+  <div class="kv">
+    <div><div class="k">New rule from 10 Jan 2026</div><div class="v">Skin test</div><div class="k">Every SPF claim must be tested on human skin (BIS IS 17494).</div></div>
+    <div><div class="k">Indians using sunscreen regularly</div><div class="v">3.3%</div><div class="k">Quoted by Elle India. Original source not named.</div></div>
+    <div><div class="k">Market, 2025</div><div class="v">$577m</div><div class="k">Growing 6–9% a year. Estimates differ.</div></div>
+    <div><div class="k">Women's share of buyers</div><div class="v">70%</div><div class="k">BlueWeave, via Upstox.</div></div>
+  </div>
+  <div class="two">
+    <div class="panel"><b>Visible light matters for our skin</b><p style="margin:6px 0 0">In brown skin, visible light also causes pigmentation. Normal sunscreens do not block it. Tinted ones with iron oxides do. This is a second route to "better", but tints need shades.</p></div>
+    <div class="panel"><b>The rule helps a small honest brand</b><p style="margin:6px 0 0">Everyone must now test on skin. A brand that publishes its full report, with the lab named, stands out. The Derma Co already does this.</p></div>
+  </div>
+  <p style="font-size:14px;color:var(--muted);margin-top:10px">Sources: <a href="https://thenodmag.com/content/sunscreen-new-spf-rules-india-bis-mandates-in-vivo-testing">The Nod</a> · <a href="https://www.passionateinmarketing.com/the-future-of-sun-protection-is-here-and-lakme-saw-it-coming/">Lakmé statement</a> · <a href="https://www.imarcgroup.com/india-sunscreen-market">IMARC</a> · <a href="https://www.grandviewresearch.com/industry-analysis/india-sunscreen-market-report">Grand View</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/32726103/">Journal of Drugs in Dermatology 2020</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/32335182/">review of tinted sunscreens 2020</a> · <a href="https://thedermaco.com/products/1-hyaluronic-sunscreen-aqua-gel">The Derma Co report</a>. One source says nobody has documented how strictly the new rule is enforced.</p>
+  <div class="call imp"><div class="t">Check our own bottle</div>Aura Shot's label says "Sunscreen Mist SPF 25". Since January, an SPF claim needs a skin test under the new standard. We should confirm our FARE Labs report meets it before the next print run.</div>
+</section>
+
+<!-- 5 -->
+<section class="s" id="works">
+  <div class="eyebrow">Part 5</div>
+  <h2>Does cooling work?</h2>
+  <p class="lead">There are two kinds of cooling. One is a feeling. One is a real drop in skin temperature.</p>
+  <table>
+    <tr><th>Type</th><th>How it works</th><th>Proof</th></tr>
+    <tr><td><b>Menthol and its cousins</b></td><td>They switch on the skin's cold sensor. The skin feels cool but does not get cooler.</td><td>A US dermatologist says these agents "don't actually change the temperature". Can sting on sensitive skin.</td></tr>
+    <tr><td><b>Water release</b></td><td>The gel releases water on the skin. As it dries, it takes heat away.</td><td>Kolmar Korea claims about 4°C lower for a water-drop sunscreen and about 6°C for a jelly stick. Garnier claims 2°C. No test method is published.</td></tr>
+    <tr><td><b>Menthol-free plant blends</b></td><td>New Korean ingredients that cool without menthol's sting.</td><td>Maker's claim only.</td></tr>
+  </table>
+  <div class="call simple"><div class="t">Himani's pick uses both kinds</div>Slushy is a sorbet gel that turns to water on skin. Its ingredient list also has ethyl menthane carboxamide, a menthol-type cooling agent <i>(our reading of the list; the brand does not name its cooling agents)</i>. The brand says it "helps reduce skin surface temperature on application". It gives no number and no test method. <a href="https://solved-labs.com/products/slushy">Solved Labs</a>, read 7 Dec 2026.</div>
+  <p style="font-size:14px;color:var(--muted)">Sources: <a href="https://news.yahoo.com/15-cooling-skin-care-products-150000354.html">Dr Michele Green in Allure</a> · <a href="https://www.personalcareinsights.com/news/kolmar-korea-cooling-sunscreen.html">Personal Care Insights, Sep 2026</a> · <a href="https://cosmeticsbusiness.com/another-heatwave-cooling-spf-could-be-this-summer-s">Cosmetics Business 2026</a>. UK searches for "cooling sunscreen" rose 30% in May 2026.</p>
+  <table>
+    <tr><th>✅ Safe to say</th><th>❌ Never say</th></tr>
+    <tr><td>SPF 50 PA++++, tested on skin (with our report)<br>Feels cool on application<br>"Skin was X°C cooler after 5 minutes" (only with our own test)<br>No white cast (only with photos on Indian skin)</td><td>Any SPF number before our skin test is done<br>Sunblock, 100% protection, all-day protection<br>Prevents skin cancer, treats tan or melasma<br>Boosts vitamin D</td></tr>
+  </table>
+</section>
+
+<!-- 6 -->
+<section class="s" id="who">
+  <div class="eyebrow">Part 6</div>
+  <h2>Who sells it, and at what price</h2>
+  <p class="lead">The Indian market is crowded at ₹380–390. The top three have 1 to 2 lakh ratings each. Himani's pick sits above them at ₹639 and is new, with 8 ratings.</p>
+  <div id="pbars"></div>
+  <table>
+    <tr><th>Product</th><th class="r">Price</th><th class="r">Ratings (Nykaa)</th><th>Note</th></tr>
+    <tr><td><b>Aqualogica</b> Glow+ Dewy Gel SPF 50+</td><td class="r">₹391</td><td class="r">2,02,180</td><td>Biggest by ratings</td></tr>
+    <tr><td><b>Dot &amp; Key</b> Vitamin C + E SPF 50+</td><td class="r">₹387</td><td class="r">1,80,008</td><td></td></tr>
+    <tr><td><b>Dot &amp; Key Watermelon Cooling</b> SPF 50+</td><td class="r">₹387</td><td class="r">1,09,665</td><td>The cooling leader. Some buyers say they feel no cooling.</td></tr>
+    <tr><td><b>Solved Labs Slushy</b> Cooling Sorbet SPF 50, 50 ml</td><td class="r">₹639</td><td class="r">8</td><td>Himani's pick. Our benchmark. Tagged "New".</td></tr>
+    <tr><td><b>Minimalist</b> SPF 50</td><td class="r">₹379</td><td class="r"></td><td>Passed the influencer test</td></tr>
+    <tr><td><b>Dot &amp; Key</b> Strawberry stick, 20 g</td><td class="r">₹595</td><td class="r">9,604</td><td>Sticks are small next to creams</td></tr>
+    <tr><td><b>Beauty of Joseon</b> Relief Sun (Korea)</td><td class="r">₹1,570</td><td class="r"></td><td>Import price tier</td></tr>
+  </table>
+  <h3>The benchmark: Himani's pick</h3>
+  <table>
+    <tr><th>Solved Labs Slushy</th><th>What we found</th></tr>
+    <tr><td><b>What it is</b></td><td>SPF 50 PA++++ "cooling sorbet" sunscreen. A blue whipped gel that melts to water. The blue is spirulina. Indian brand, made in Greater Noida.</td></tr>
+    <tr><td><b>Price</b></td><td>₹639 on Nykaa. ₹719 on its own site. ₹799 on Amazon. MRP ₹799.</td></tr>
+    <tr><td><b>Pack</b></td><td>50 ml. About ₹128 per 10 ml on Nykaa. Dot &amp; Key Watermelon is ₹77.</td></tr>
+    <tr><td><b>How it cools</b></td><td>Water release, plus a menthol-type cooling agent (Part 5). No °C number. No test method.</td></tr>
+    <tr><td><b>SPF proof</b></td><td>Says "in vivo tested" (tested on skin). Shows a certificate picture on its page. We could not read the lab name.</td></tr>
+    <tr><td><b>UV filters listed</b></td><td>Tinosorb S, Iscotrizinol, octinoxate, avobenzone.</td></tr>
+    <tr><td><b>Ratings</b></td><td>Nykaa: 4.8 of 5 from 8 ratings, 1 review. Own site: 5 of 5 from 5 reviews. Amazon: 1 of 5 from 1 rating. Too few to judge.</td></tr>
+    <tr><td><b>What buyers say</b></td><td>On its own site: not oily, not sweaty, blends fast, feels cooling. Two say they bought again. A brand picks which reviews it shows.</td></tr>
+    <tr><td><b>Made by</b></td><td>Herboveda, Greater Noida. Solved Labs looks like the maker's own brand <i>(our reading of its listings)</i>.</td></tr>
+  </table>
+  <h3>How our idea compares</h3>
+  <table>
+    <tr><th></th><th>Slushy</th><th>Our idea</th></tr>
+    <tr><td><b>Price, 50 ml</b></td><td>₹639 to ₹799</td><td>₹449 <i>(our assumption)</i>. 30% under Slushy, 16% over Dot &amp; Key.</td></tr>
+    <tr><td><b>Cooling</b></td><td>Sorbet to water, plus a cooling agent. No number.</td><td>Same route. A °C number from our own test.</td></tr>
+    <tr><td><b>SPF proof</b></td><td>Certificate picture on the product page.</td><td>Full report, lab named, by QR on the pack.</td></tr>
+    <tr><td><b>Look</b></td><td>Blue sorbet. Films well.</td><td>Not designed yet.</td></tr>
+    <tr><td><b>Use</b></td><td>Morning. Reapply every 3 to 4 hours.</td><td>The 2 pm top-up, in a kit with Aura Shot.</td></tr>
+    <tr><td><b>Demand so far</b></td><td>8 ratings on Nykaa.</td><td>None. Waitlist test in Part 12.</td></tr>
+  </table>
+  <div class="call imp"><div class="t">What the benchmark tells us</div>Slushy already has the texture, the cooling and a skin-test claim. So those are not our difference. Two gaps stay open: a measured °C number, and a price between Dot &amp; Key and Slushy. Slushy also shows that a ₹639 cooling sunscreen has not yet sold in volume on Nykaa.</div>
+  <p style="font-size:14px;color:var(--muted)">Prices and ratings read on 7 Dec 2026 from <a href="https://www.nykaa.com/dot-key-watermelon-hyaluronic-cooling-sunscreen-spf-50-pa/p/14072071">Nykaa</a>, <a href="https://www.nykaa.com/sunscreen-bestsellers/c/61921">Nykaa bestsellers</a> and <a href="https://www.nykaa.com/dot-key-strawberry-dew-spf-50-sunscreen-stick-on-the-go/reviews/11940883">the stick page</a>. Sale prices change often. Slushy: <a href="https://www.nykaa.com/solved-labs-slushy-spf-50-pa-cooling-sorbet-sunscreen/p/28382745">Nykaa</a>, <a href="https://solved-labs.com/products/slushy">Solved Labs site</a>, <a href="https://www.amazon.in/Solved-Labs-Niacinamide-Glutathione-Moisturizes/dp/B0FHHQQZR4">Amazon India</a>, <a href="https://m.indiamart.com/herboveda/profile.html">Herboveda on IndiaMART</a>. Abroad: Garnier, Cell Fusion C and Kolmar-made Korean brands sell cooling sunscreens. Not checked: Amazon India for the other products. Slushy's launch date and pack type.</p>
+</section>
+
+<!-- 7 -->
+<section class="s" id="exists">
+  <div class="eyebrow">Part 7</div>
+  <h2>What already exists as a fix</h2>
+  <table>
+    <tr><th>Fix</th><th>Who</th><th>The catch</th></tr>
+    <tr><td><b>Light water-gel texture</b></td><td>Aqualogica, Dot &amp; Key, Derma Co</td><td>Everyone has it now. Not a difference.</td></tr>
+    <tr><td><b>Cooling feel</b></td><td>Dot &amp; Key Watermelon, Solved Labs Slushy</td><td>Owned by a giant, and done well by a small brand. Not measured in °C. Some Dot &amp; Key buyers feel nothing.</td></tr>
+    <tr><td><b>Measured cooling</b></td><td>Kolmar Korea, Garnier (abroad)</td><td>Not sold as a claim in India that we found.</td></tr>
+    <tr><td><b>Sticks for reapplying</b></td><td>Dot &amp; Key, Aqualogica, Minimalist, Happier</td><td>Small sales so far. A "cooling stick" exists (Happier).</td></tr>
+    <tr><td><b>Published skin-test report</b></td><td>The Derma Co</td><td>Few brands do it. Dot &amp; Key says "in-vivo tested" on packs. Slushy shows a certificate picture.</td></tr>
+    <tr><td><b>Tint for visible light</b></td><td>Dot &amp; Key Strawberry (15 shades)</td><td>Needs many shades. Hard for a small brand.</td></tr>
+  </table>
+</section>
+
+<!-- 8 -->
+<section class="s" id="design">
+  <div class="eyebrow">Part 8</div>
+  <h2>Our design: the sunscreen that shows its proof</h2>
+  <p class="lead">Do not fight Dot &amp; Key on "cooling". Fight on proof and on the midday top-up. This is a proposal, not a tested product.</p>
+  <div class="panel" style="text-align:center;padding:14px">
+    <svg viewBox="0 0 640 230" role="img" aria-label="A sunscreen tube with three proof points" style="width:100%;max-width:640px;height:auto">
+      <g font-family="Inter,Arial,sans-serif" font-size="13" fill="#6B5F58">
+        <rect x="70" y="30" width="110" height="150" rx="18" fill="#F3D9C9" stroke="#C7673A" stroke-width="2"/>
+        <rect x="95" y="180" width="60" height="26" rx="5" fill="#C7673A"/>
+        <text x="125" y="78" text-anchor="middle" font-weight="700" fill="#A8502A" font-size="15">SPF 50</text>
+        <text x="125" y="98" text-anchor="middle" fill="#A8502A">PA++++</text>
+        <rect x="100" y="118" width="50" height="50" fill="none" stroke="#A8502A" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <text x="125" y="147" text-anchor="middle" fill="#A8502A" font-size="11">QR</text>
+        <line x1="190" y1="62" x2="250" y2="62" stroke="#B9ADA4" stroke-dasharray="4 3"/>
+        <text x="258" y="58" font-weight="700" fill="#2A1D17">1. Cooling in °C, not a tingle</text>
+        <text x="258" y="76">Water-release gel. "X°C cooler at 5 minutes", from our own test.</text>
+        <line x1="150" y1="143" x2="250" y2="122" stroke="#B9ADA4" stroke-dasharray="4 3"/>
+        <text x="258" y="118" font-weight="700" fill="#2A1D17">2. Scan to see the SPF report</text>
+        <text x="258" y="136">Full skin-test report, lab named, on the pack.</text>
+        <line x1="160" y1="193" x2="250" y2="182" stroke="#B9ADA4" stroke-dasharray="4 3"/>
+        <text x="258" y="178" font-weight="700" fill="#2A1D17">3. Made for the 2 pm top-up</text>
+        <text x="258" y="196">Pairs with Aura Shot as a midday kit. Stick comes later.</text>
+      </g>
+    </svg>
+  </div>
+  <table>
+    <tr><th>Change</th><th>What we do</th><th>Which problem it fixes</th></tr>
+    <tr><td><b>1. Real cooling</b></td><td>A water-gel that releases water on skin, with little or no menthol. We measure the drop with a skin thermometer and print the number.</td><td>Greasy, sweaty feel. "Doesn't actually cool" reviews.</td></tr>
+    <tr><td><b>2. Open proof</b></td><td>SPF 50 PA++++ tested on skin at a named lab. QR on the tube opens the report. No white cast, shown on four Indian skin tones.</td><td>"Is the SPF real?"</td></tr>
+    <tr><td><b>3. Reapply habit</b></td><td>Sold with Aura Shot as a midday kit. If the gel sells, a cooling jelly stick for over-makeup top-ups is product two.</td><td>Nobody reapplies.</td></tr>
+  </table>
+  <div class="call simple"><div class="t">How easy is it to copy?</div>Easy. Any big brand can print a temperature number and a QR code within months. Slushy already shows a skin-test certificate, so open proof alone is not new. The °C number is. Our edge is being first and being believed.</div>
+</section>
+
+<!-- 9 -->
+<section class="s" id="make">
+  <div class="eyebrow">Part 9</div>
+  <h2>How to make it</h2>
+  <p class="lead">Make it in India. Sunscreen needs no custom tooling. It needs a good formula and a skin test.</p>
+  <div class="call simple"><div class="t">How sunscreen gets made</div>A contract factory mixes UV filters into a gel base, fills stock tubes and prints our label. We choose a base they already make and adjust it. The costly step is the SPF test on 10 or more volunteers, which takes 4 to 8 weeks.</div>
+  <div id="makerbox"></div>
+  <h3>Test labs</h3>
+  <table class="budget">
+    <tr><th>Lab</th><th>What</th><th class="r">List price</th></tr>
+    <tr><td><b>CCFT Laboratories</b>, Meerut</td><td>SPF test on skin. Used by The Derma Co and by the influencer test.</td><td class="r">₹1,50,000<small>₹2,80,000 with water resistance</small></td></tr>
+    <tr><td><b>MS Clinical Research</b>, Bengaluru</td><td>The other lab in the influencer test.</td><td class="r">Ask</td></tr>
+    <tr><td><b>FARE Labs</b></td><td>Did Aura Shot's SPF report. Ask if they test to IS 17494.</td><td class="r">Ask</td></tr>
+  </table>
+  <div class="call simple"><div class="t">The 6 questions for every maker</div>1. Do you have an SPF 50 PA++++ water-gel that already passed a skin test? Can we see the report? 2. Can it cool by water release, with no menthol sting? 3. Which UV filters, and is there any white cast on brown skin? 4. Smallest order and price per 50 g tube, filled and printed? 5. Sample time? 6. Who pays for the SPF test, and who owns the report?</div>
+  <div class="call imp"><div class="t">Avoid</div>Any maker that offers "SPF 50" with no skin-test report. IndiaMART is full of them at ₹40–100 a piece. Korea's Kolmar has the cooling technology, but imports need a 6–9 month licence and large orders, so not for summer 2027.</div>
+  <p style="font-size:14px;color:var(--muted)">Sources: <a href="https://centreforcrueltyfreetesting.com/collections/in-vivo-sunscreen-assessment">CCFT price list</a> · <a href="https://m.indiamart.com/impcat/sunscreen-third-party-manufacturing.html">IndiaMART</a> · <a href="https://m.indiamart.com/afeellifecare">Afeel Life Care</a> · <a href="https://m.indiamart.com/atulyamedilink/">Atulya Medilink</a> · <a href="https://m.indiamart.com/impcat/sunscreen.html">Bo International</a> · <a href="https://m.indiamart.com/herboveda/profile.html">Herboveda</a>. Phone numbers are IndiaMART business lines. No maker has been contacted.</p>
+</section>
+
+<!-- 10 -->
+<section class="s" id="money">
+  <div class="eyebrow">Part 10</div>
+  <h2>The money: try it yourself</h2>
+  <p class="lead">Added to an Aura Shot order, a tube makes money. Sold alone through ads, it loses about ₹1,900.</p>
+  <div class="calc">
+    <div>
+      <div class="ctl"><label>Price of a 50 g tube (incl. GST) <span id="vprice"></span></label><input type="range" id="cprice" min="299" max="799" step="50" value="449"></div>
+      <div class="ctl"><label>Cost per tube, filled and printed (our guess) <span id="vcost"></span></label><input type="range" id="ccost" min="50" max="250" step="10" value="120"></div>
+      <div class="ctl"><label>How it is sold</label><select id="cmode"><option value="add">Added to an Aura Shot order (no extra shipping or ads)</option><option value="alone">Alone, through ads (shipping ₹125 + ads ₹2,048)</option></select></div>
+    </div>
+    <div class="res" id="cres"></div>
+  </div>
+  <details class="maths"><summary>Show the maths</summary><div class="in">
+    <div class="f">Earned = price ÷ 1.18 (GST) − cost per tube − shipping − ads</div>
+    <p>IndiaMART lists private-label sunscreen at ₹40–100 a piece. We guess ₹120 for a better formula and tube. Ads ₹2,048 is our real spend per delivered Aura Shot order. A 50 g tube used once a day lasts about 40 to 50 days (our estimate), so repeat orders land near the 45-day mark.</p>
+  </div></details>
+</section>
+
+<!-- 11 -->
+<section class="s" id="budget">
+  <div class="eyebrow">Part 11</div>
+  <h2>Budget</h2>
+  <p class="lead">About ₹10–15k to learn what "better" means. About ₹3–5 lakh to launch. The SPF test is the big fixed cost.</p>
+  <table class="budget">
+    <tr><th>Stage</th><th>What we pay for</th><th class="r">Approx. cost</th></tr>
+    <tr><td><b>1. Prove it</b></td><td>Buy Slushy (Himani's pick), Dot &amp; Key Watermelon and three others. A skin thermometer. Run the test in Part 12. Poll our buyers.</td><td class="r">₹10–15k<small>our estimate</small></td></tr>
+    <tr><td><b>2. Formula and SPF test</b></td><td>Samples from 2 or 3 makers. One SPF skin test at ₹1.5 lakh. Label design.</td><td class="r">₹1.7–2.5 lakh</td></tr>
+    <tr><td><b>3. First batch, made in India</b></td><td>1,000 to 2,000 tubes at ₹60–120 each. Launch content and creators. Includes stage 2.</td><td class="r">₹3–5 lakh</td></tr>
+  </table>
+  <div class="call imp"><div class="t">Not in this budget</div>A second SPF test if the first fails (another ₹1.5 lakh). A PA++++ (UVA) test, stability and safety tests: no prices found. A water-resistance claim adds ₹1.3 lakh.</div>
+  <div class="call simple"><div class="t">Not set yet</div>How much cash can Déjà You risk on this? Until we agree a number, only stage 1 is safe.</div>
+</section>
+
+<!-- 12 -->
+<section class="s" id="test">
+  <div class="eyebrow">Part 12</div>
+  <h2>The proof test and the 30-day plan</h2>
+  <p class="lead">First find out if any cooling sunscreen really cools. That tells us what to brief.</p>
+  <table>
+    <tr><th>Step</th><th>What we do</th></tr>
+    <tr><td><b>Who</b></td><td>10 people, mixed skin tones. Mumbai afternoon, outdoors in shade.</td></tr>
+    <tr><td><b>What</b></td><td>Slushy (Himani's pick), Dot &amp; Key Watermelon, one normal gel sunscreen. Later, our samples.</td></tr>
+    <tr><td><b>How</b></td><td>One product on each cheek. Read skin temperature with an infrared thermometer before, then at 1, 5, 15 and 30 minutes. Note any sting. Photo for white cast. Film it.</td></tr>
+  </table>
+  <div class="two">
+    <div class="call good" style="margin:0"><div class="t">Pass for our sample (proposal)</div>At least 2°C cooler than the normal sunscreen at 5 minutes, and at least as cool as Slushy. Still cooler at 15, no sting, no white cast on all four skin tones.</div>
+    <div class="call imp" style="margin:0"><div class="t">Kill rule (proposal)</div>If no product, including Slushy, beats a normal gel by 1°C at 5 minutes, "real cooling" is not a claim. Then we drop cooling as the lead.</div>
+  </div>
+  <h3>30 days</h3>
+  <table>
+    <tr><th>Week</th><th>What happens</th><th>Who</th></tr>
+    <tr><td><b>1</b></td><td>Buy the five products, Slushy first. Himani writes what she loves about it. Send the 6 questions to our current maker and four more, including the maker of Slushy.</td><td>Himani, Yash</td></tr>
+    <tr><td><b>2</b></td><td>Run the temperature test. Poll buyers and followers: which sunscreen, what annoys you, do you reapply.</td><td>Himani films, Yash polls</td></tr>
+    <tr><td><b>3</b></td><td>Post the test as a reel: "We tested 4 cooling sunscreens with a thermometer." Open a waitlist.</td><td>Himani</td></tr>
+    <tr><td><b>4</b></td><td>Makers' samples arrive. Repeat the test on them. Decide whether to pay for the SPF test.</td><td>Both</td></tr>
+  </table>
+  <p style="font-size:14px;color:var(--muted)">Demand pass (proposal, agree before posting): 150 waitlist sign-ups. Under 40: park it. Decision date (proposal): 31 Jan 2027. No passed temperature test and no 150 sign-ups by then means we park it for summer 2027. For summer 2027 the SPF test must start by February (our estimate: samples in January, 4–8 weeks of testing, filling in March or April).</p>
+</section>
+
+<!-- 13 -->
+<section class="s" id="score">
+  <div class="eyebrow">Part 13</div>
+  <h2>Scorecard: 62 / 100</h2>
+  <p class="lead">Big demand, weak difference. The fix we need: one claim Dot &amp; Key and Slushy cannot make today. Today that is cooling in °C.</p>
+  <div id="scorebox"></div>
+  <p style="font-size:14px;color:var(--muted)">70+ test now · 50–69 test only if one named fix works · under 50 park it. Confidence: Medium. What would move the score most: a passed temperature test (difference up), and a real quote per tube (economics). The benchmark did not change the score. It made the fix narrower: texture and a skin-test claim are already on the market.</p>
+  <h3>Decision check</h3>
+  <table>
+    <tr><th>Test</th><th>Result</th><th>Why</th></tr>
+    <tr><td>Think big</td><td><b style="color:var(--good)">PASS</b></td><td>Sunscreen is a $577m market and a daily-use product. Proof-first is a brand position, not one product.</td></tr>
+    <tr><td>Evidence</td><td><b style="color:var(--ink)">PARTLY</b></td><td>Market and rules are sourced. Cooling in °C, unit cost and timeline are not. Stage 1 fixes the first.</td></tr>
+    <tr><td>Survival</td><td><b style="color:var(--ink)">OPEN</b></td><td>Cash we can risk is not set. Stage 1 is safe. The ₹1.5 lakh test waits for that number.</td></tr>
+    <tr><td>Mission fit</td><td><b style="color:var(--ink)">FLAGGED</b></td><td>Mission not written. Daily sunscreen fits "used again and again". But our own rule says SPF never leads. A sunscreen breaks that rule, so we must decide.</td></tr>
+    <tr><td>Two of us can do it</td><td><b style="color:var(--good)">PASS</b></td><td>Our maker already made an SPF product for us. No tooling.</td></tr>
+    <tr><td>Timeline</td><td><b style="color:var(--ink)">TIGHT</b></td><td>Summer 2027 works only if the SPF test starts by February and passes first time.</td></tr>
+  </table>
+</section>
+
+<!-- 14 -->
+<section class="s" id="risks">
+  <div class="eyebrow">Part 14</div>
+  <h2>Risks</h2>
+  <table>
+    <tr><th>Risk</th><th>How we handle it</th></tr>
+    <tr><td><b>Me-too product</b> next to brands with lakhs of ratings.</td><td>No launch without one measured difference from the stage 1 test.</td></tr>
+    <tr><td><b>The premium tier may not sell.</b> Slushy has 8 ratings on Nykaa at ₹639.</td><td>Price at ₹449. The waitlist decides before we pay for the SPF test.</td></tr>
+    <tr><td><b>SPF test fails.</b> We lose ₹1.5 lakh and 2 months.</td><td>Start from a base that already passed. Ask for the report first.</td></tr>
+    <tr><td><b>Ads cost more than the tube.</b></td><td>Sell as an add-on and to our own list first. No cold ads on a ₹449 product.</td></tr>
+    <tr><td><b>Cooling stings</b> or does nothing.</td><td>Water release first, low menthol. The thermometer decides.</td></tr>
+    <tr><td><b>Our SPF past.</b> Aura Shot was called a sunscreen and was not a proper one.</td><td>Publish the report on day one. Fix the Aura Shot label.</td></tr>
+    <tr><td><b>Copied fast.</b></td><td>Be first, and keep publishing tests.</td></tr>
+  </table>
+</section>
+
+<!-- 15 -->
+<section class="s" id="next">
+  <div class="eyebrow">Part 15</div>
+  <h2>What we do next</h2>
+  <div class="time">Tick when done (saved in your browser only)</div>
+  <div id="checks"></div>
+</section>
+
+<!-- 16 -->
+<section class="s" id="sources">
+  <div class="eyebrow">Part 16</div>
+  <h2>Assumptions and sources</h2>
+  <div class="call imp"><div class="t">Tell Yash if any of these are wrong</div>Every idea we test uses these. Yash has not confirmed them line by line.</div>
+  <table>
+    <tr><th>About us</th><th>We assumed</th></tr>
+    <tr><td>Stage</td><td>Launched Nov 2025. About 110 real customers. 1 of 109 bought again.</td></tr>
+    <tr><td>Ad money per sale</td><td>₹2,048 (real, Nov 2025 to Aug 2026).</td></tr>
+    <tr><td>What sold</td><td>Creator reels and a simple image for past visitors.</td></tr>
+    <tr><td>Shipping, GST</td><td>₹100–150 an order. GST 18%.</td></tr>
+    <tr><td>Team</td><td>Two founders, no hires.</td></tr>
+    <tr><td>Product bar</td><td>It must work and be better than the market.</td></tr>
+    <tr><td>Cash we can risk, mission</td><td><b>Not set.</b></td></tr>
+    <tr><td>This idea</td><td>Summer 2027 launch, 50 g tube at ₹449, cost ₹120 a tube: our assumptions.</td></tr>
+  </table>
+  <h3>Sources</h3>
+  <ul style="font-size:14.5px;padding-left:18px">
+    <li><b>Papers:</b> <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12439021/">Indian Sunscreen Forum consensus, Journal of Cosmetic Dermatology</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6052747/">Sunscreen knowledge in India, Indian Journal of Dermatology</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/32726103/">Iron oxides and visible light, JDD 2020</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/32335182/">Tinted sunscreens review 2020</a> · Joseph et al. 2026, read via <a href="https://www.drattili.com/p/which-sunscreen-should-an-indian">Dr Attili</a></li>
+    <li><b>Rules:</b> BIS IS 17494:2025, as reported by <a href="https://elle.in/beauty/india-finally-has-a-sunscreen-rulebook-heres-what-that-means-for-your-skin-10798352">Elle India</a>, <a href="https://thenodmag.com/content/sunscreen-new-spf-rules-india-bis-mandates-in-vivo-testing">The Nod</a>, <a href="https://www.passionateinmarketing.com/the-future-of-sun-protection-is-here-and-lakme-saw-it-coming/">Lakmé</a>. We did not read the standard itself.</li>
+    <li><b>SPF test story:</b> <a href="https://www.business-standard.com/health/india-sunscreen-brands-fail-spf-tests-125102100348_1.html">Business Standard</a> · <a href="https://www.afaqs.com/news/social-media/sunscreen-scam-or-social-media-spin-inside-indias-spf-controversy-10595816">afaqs</a> · <a href="https://www.buzzincontent.com/news/influencer-reveals-top-indian-sunscreens-fail-lab-spf-tests-10585861">BuzzInContent</a>. One influencer's test; dermatologists and brands disputed it.</li>
+    <li><b>Market:</b> <a href="https://www.imarcgroup.com/india-sunscreen-market">IMARC</a> ($577m in 2025, 6% growth) · <a href="https://www.grandviewresearch.com/industry-analysis/india-sunscreen-market-report">Grand View</a> ($481m in 2024, 9% growth) · <a href="https://store.mintel.com/report/india-suncare-market-report">Mintel 2026</a> · <a href="https://upstox.com/news/business-news/latest-updates/from-niche-to-necessity-the-unstoppable-rise-of-sunscreen-in-india/article-178946">Upstox</a></li>
+    <li><b>Cooling:</b> <a href="https://www.personalcareinsights.com/news/kolmar-korea-cooling-sunscreen.html">Personal Care Insights</a> · <a href="https://cosmeticsbusiness.com/another-heatwave-cooling-spf-could-be-this-summer-s">Cosmetics Business</a> · <a href="https://news.yahoo.com/15-cooling-skin-care-products-150000354.html">Allure</a></li>
+    <li><b>Benchmark (Slushy):</b> <a href="https://www.nykaa.com/solved-labs-slushy-spf-50-pa-cooling-sorbet-sunscreen/p/28382745">Nykaa</a> · <a href="https://solved-labs.com/products/slushy">Solved Labs</a> · <a href="https://www.amazon.in/Solved-Labs-Niacinamide-Glutathione-Moisturizes/dp/B0FHHQQZR4">Amazon India</a> · <a href="https://m.indiamart.com/herboveda/profile.html">Herboveda, IndiaMART</a>. Read 7 Dec 2026.</li>
+    <li><b>Listings:</b> <a href="https://www.nykaa.com/dot-key-watermelon-hyaluronic-cooling-sunscreen-spf-50-pa/p/14072071">Nykaa</a> · <a href="https://www.flipkart.com/dot-key-sunscreen-spf-50-pa-watermelon-cooling-sunscreen-in-vivo-tested-hyaluronic/p/itm9c61e2513ef50">Flipkart</a> · <a href="https://www.nykaa.com/sunscreen-bestsellers/c/61921">Nykaa bestsellers</a></li>
+    <li><b>Not found or not done:</b> Slushy's launch date, pack type, sales, and the lab on its certificate. A count of Indian 1 to 3 star reviews. Any published test of how much a cooling sunscreen cools. Maker quotes. Amazon India. Google Trends India. A trademark check, since no name is chosen.</li>
+  </ul>
+</section>
+<footer>Internal research for Déjà You. Product test skill version 2. The design in Part 8 is a proposal and has not been made or tested. No supplier has been contacted. 7 Dec 2026.</footer>
+</main>
+</div>
+<script>
+(function(){
+  var inr=function(n){var r=Math.round(n);return (r<0?'−':'')+'₹'+Math.abs(r).toLocaleString('en-IN')};
+  var $=function(id){return document.getElementById(id)};
+
+  var P=[['Minimalist SPF 50',76,'₹76'],['Dot & Key Watermelon Cooling',77,'₹77'],['Aqualogica Glow+ Gel',78,'₹78'],['Our idea: 50 g for ₹449',90,'₹90',1],['Slushy, Himani\'s pick (50 ml)',128,'₹128'],['Dot & Key stick (20 g)',298,'₹298'],['Beauty of Joseon (Korea)',314,'₹314']];
+  $('pbars').innerHTML='<p style="font-size:13.5px;color:var(--muted);margin:0 0 6px">Price per 10 g or 10 ml, at today\'s Nykaa prices</p>'+P.map(function(p){return '<div class="hrow"><div'+(p[3]?' style="font-weight:700;color:var(--ink)"':'')+'>'+p[0]+'</div><div class="htrack"><div class="hfill'+(p[3]?'':' blue')+'" style="width:'+(p[1]/314*100)+'%"></div></div><div class="hval">'+p[2]+'</div></div>'}).join('')+'<p style="font-size:13px;color:var(--muted);margin:4px 0 12px">50 g or 50 ml packs assumed for the creams.</p>';
+
+  var M=[
+    ['Our current maker','Signze Healthcare','Made Aura Shot, our SPF mist. Knows us and our label. Ask first.',
+     [['Sunscreen gel','Ask'],['Smallest order','Ask']],[['Contact','From our own records']]],
+    ['Herboveda India','Greater Noida','Makes Slushy, Himani\'s pick. 20 years on IndiaMART, TrustSEAL. Says it makes for other brands. Solved Labs looks like its own brand, so it may not share that formula.',
+     [['Cooling SPF 50 base','Has one, skin-tested per Solved Labs'],['Price, smallest order','Ask']],[['Phone','+91 80460 70337','tel:+918046070337']]],
+    ['Afeel Life Care Pvt Ltd','Gondal, Gujarat','Lists sunscreen gel SPF 50 PA++++ for private label. 10 years on IndiaMART, TrustSEAL.',
+     [['Listed price','₹80 a piece (gel), ₹60 (60 ml lotion)'],['Skin-test report','Not stated. Ask']],[['Phone','+91 80489 87968','tel:+918048987968']]],
+    ['Bo International','Gurugram','Private-label sunscreen gel. 8 years, verified exporter, 870+ ratings on IndiaMART.',
+     [['Listed price','₹50 a piece (100 ml, SPF 40)'],['Skin-test report','Not stated. Ask']],[['Phone','+91 80489 60874','tel:+918048960874']]],
+    ['Atulya Medilink Pvt Ltd','IndiaMART','Lists a sunscreen aqua gel and an SPF 50 spray.',
+     [['Listed price','₹55 a piece (30 ml spray)'],['Smallest batch','1,000 units on one listing']],[['Phone','+91 80460 46898','tel:+918046046898']]]
+  ];
+  $('makerbox').innerHTML=M.map(function(m,i){
+    return '<div class="maker"><div class="mh"><span class="mn">'+(i+1)+'</span><div><b>'+m[0]+'</b><div class="ml">'+m[1]+'</div></div></div>'+
+      '<p style="margin:8px 0">'+m[2]+'</p><div class="mf">'+m[3].map(function(f){return '<div><span>'+f[0]+'</span>'+f[1]+'</div>'}).join('')+'</div>'+
+      '<div class="mc">'+m[4].map(function(c){return '<div><span>'+c[0]+'</span>'+(c[2]?'<a href="'+c[2]+'">'+c[1]+'</a>':c[1])+'</div>'}).join('')+'</div></div>';
+  }).join('');
+
+  var S=[['Real problem',15,4,'Greasy feel and no reapplying are proven in an Indian study. Heat is real.'],
+    ['Works and legal to claim',10,4,'Sunscreen works if tested on skin. Cooling in °C needs our own test.'],
+    ['Demand in India',10,5,'Top sunscreens have 1 to 2 lakh ratings each.'],
+    ['Our difference, hard to copy',15,2,'Dot & Key owns cooling at ₹387. Proof and °C are easy to copy.'],
+    ['Sells itself in content',10,3,'A thermometer test is filmable. The product itself is invisible on skin.'],
+    ['Cheap and fast to test',15,2,'Stage 1 is cheap. But no SPF claim without a ₹1.5 lakh, 4–8 week test.'],
+    ['Unit economics',10,2,'About +₹260 as an add-on. About −₹1,900 alone with ads.'],
+    ['Repeat or bigger orders',10,3,'A tube can run out in about 45 days. But 99% of users use under one tube a month.'],
+    ['Two founders can run it',5,4,'No tooling. Our maker has done SPF before.']];
+  var tot=0;
+  $('scorebox').innerHTML='<table><tr><th>Metric</th><th class="r">Score</th><th class="r">Points</th><th>Why</th></tr>'+S.map(function(x){var p=x[1]*x[2]/5;tot+=p;return '<tr><td><b>'+x[0]+'</b><small>weight '+x[1]+'</small></td><td class="r">'+x[2]+' / 5</td><td class="r">'+p+'</td><td>'+x[3]+'</td></tr>'}).join('')+'<tr class="tot"><td>Total</td><td></td><td class="r">'+tot+'</td><td>Test only if one named fix works</td></tr></table>';
+
+  function calc(){
+    var price=+$('cprice').value,cost=+$('ccost').value,alone=$('cmode').value==='alone';
+    $('vprice').textContent=inr(price);$('vcost').textContent=inr(cost);
+    var ex=price/1.18,ship=alone?125:0,ads=alone?2048:0,res=ex-cost-ship-ads;
+    $('cres').innerHTML='<div class="row"><span>Price paid (incl. GST)</span><b>'+inr(price)+'</b></div>'+
+      '<div class="row"><span>Without GST (÷ 1.18)</span><b>'+inr(ex)+'</b></div>'+
+      '<div class="row"><span>− tube, filled and printed</span><b>'+inr(cost)+'</b></div>'+
+      '<div class="row"><span>− shipping</span><b>'+inr(ship)+'</b></div>'+
+      '<div class="row"><span>− ad money</span><b>'+inr(ads)+'</b></div>'+
+      '<div class="row"><span><b>= Result per tube</b></span><b style="color:'+(res<0?'var(--ink)':'var(--good)')+'">'+inr(res)+'</b></div>'+
+      (res<0?'<div class="verdict bad">Each tube loses '+inr(-res)+'.'+(alone?' Ads cost more than the tube earns. Sell it with Aura Shot and to our own list.':'')+'</div>':'<div class="verdict ok">Each tube makes '+inr(res)+'.</div>');
+  }
+  ['cprice','ccost','cmode'].forEach(function(id){$(id).addEventListener('input',calc)});calc();
+
+  var C=[['Himani: write what you love about Slushy','Texture, cooling, finish or look. Our sample must match it.'],
+         ['Agree two numbers','Cash we can risk. The waitlist pass number (proposal: 150).'],
+         ['Decide the SPF rule','Our rule says SPF never leads. A sunscreen breaks it. Yes or no?'],
+         ['Check Aura Shot\'s SPF report','Does it meet the new skin-test standard?'],
+         ['Run the temperature test','Five products, 10 people, thermometer, filmed.'],
+         ['Send the 6 questions to five makers','Start with our current maker. Include Herboveda, who makes Slushy.'],
+         ['Decide on the ₹1.5 lakh SPF test','Only if our sample passes the temperature test and the waitlist passes.']];
+  var saved={};try{saved=JSON.parse(localStorage.getItem('cooling-sunscreen-checks')||'{}')}catch(e){}
+  $('checks').innerHTML=C.map(function(c,i){return '<label class="check"><input type="checkbox" data-c="'+i+'"'+(saved[i]?' checked':'')+'><div><div class="t">'+(i+1)+'. '+c[0]+'</div><div class="d">'+c[1]+'</div></div></label>'}).join('');
+  $('checks').addEventListener('change',function(e){var c=e.target;if(!c.dataset)return;saved[c.dataset.c]=c.checked;try{localStorage.setItem('cooling-sunscreen-checks',JSON.stringify(saved))}catch(err){}});
+
+  var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+  var secs=[].slice.call(document.querySelectorAll('section.s'));
+  var N=links.length,toc=$('toc'),scrim=$('scrim'),btn=$('tbBtn');
+  function openToc(o){toc.classList.toggle('open',o);scrim.classList.toggle('open',o);btn.setAttribute('aria-expanded',o?'true':'false');}
+  btn.addEventListener('click',function(){openToc(!toc.classList.contains('open'))});
+  scrim.addEventListener('click',function(){openToc(false)});
+  $('tocClose').addEventListener('click',function(){openToc(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')openToc(false)});
+  links.forEach(function(a){a.addEventListener('click',function(){openToc(false)})});
+  secs.forEach(function(s,i){
+    var nx=links[i+1];if(!nx)return;
+    var d=document.createElement('div');d.className='next';
+    d.innerHTML='<a href="'+nx.getAttribute('href')+'">Next: Part '+(i+2)+' · '+nx.querySelector('.t').textContent+' ↓</a>';
+    s.appendChild(d);
+  });
+  var cur=-1;
+  function setCur(i){
+    if(i===cur)return;cur=i;
+    links.forEach(function(a,j){a.classList.toggle('on',j===i)});
+    var name=links[i].querySelector('.t').textContent;
+    $('tbPart').textContent='Part '+(i+1)+'/'+N;$('tbName').textContent=name;
+    $('tbNow').innerHTML='<b>Part '+(i+1)+'</b> of '+N+' · '+name;
+  }
+  function onScroll(){
+    var y=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
+    $('prog').style.width=(h>0?Math.min(100,y/h*100):0)+'%';
+    var line=window.innerHeight*0.35,i=0;
+    secs.forEach(function(s,j){if(s.getBoundingClientRect().top<=line)i=j});
+    setCur(i);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);onScroll();
+})();
+</script>
+</body>
+</html>

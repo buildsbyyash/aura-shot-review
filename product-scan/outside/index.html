@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outside skincare: 10 product types</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:#2A1E17; --body:#4E3F36; --muted:#74625A; --light:#F7F3EE; --light2:#EFE6DC; --card:#FFFDF9;
+  --accent:#C8693A; --ink:#9E4A25; --soft:#FBEDE4; --blue:#2F5D7C; --bluesoft:#E3EDF4; --line:#DCCFC3;
+  --good:#2F6B4F; --goodsoft:#E3F1E9;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--light);color:var(--body);font:17px/1.6 Inter,Arial,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",Arial,sans-serif;color:var(--dark);line-height:1.15;margin:0}
+h1{font-size:44px}
+h2{font-size:32px;margin-bottom:6px}
+h3{font-size:21px;margin:22px 0 8px}
+p{margin:0 0 12px}
+b{color:var(--dark)}
+a{color:var(--ink)}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(247,243,238,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-in{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
+.tb-brand{font:700 16px "Space Grotesk",Arial,sans-serif;color:var(--dark);white-space:nowrap}
+.tb-brand span{color:var(--ink)}
+.tb-now{font-size:14px;color:var(--muted);white-space:nowrap}
+.tb-now b{color:var(--ink)}
+.tb-btn{display:none;align-items:center;gap:8px;font:600 14px Inter,Arial,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--dark);cursor:pointer;min-width:0;max-width:62vw}
+.tb-btn .tp{color:var(--ink);white-space:nowrap}
+.tb-btn .tn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb-btn .chev{flex:none;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translateY(-3px);margin-left:2px}
+.tb-prog{height:3px}
+.tb-prog div{height:100%;width:0;background:var(--accent)}
+/* layout */
+.wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;max-width:1180px;margin:0 auto;padding:36px 24px 80px}
+nav.toc{position:sticky;top:84px;align-self:start;font-size:14.5px;max-height:calc(100vh - 100px);overflow:auto}
+nav.toc .label{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 10px 10px}
+nav.toc .shead{display:none}
+nav.toc a{display:flex;align-items:center;gap:10px;padding:7px 10px;margin:1px 0;color:var(--body);text-decoration:none;border-radius:10px;line-height:1.3}
+nav.toc a .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--light2);color:var(--muted);font:700 12px "Space Grotesk",Arial,sans-serif;display:grid;place-items:center}
+nav.toc a:hover{background:var(--light2)}
+nav.toc a.on{background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--dark);font-weight:600}
+nav.toc a.on .n{background:var(--accent);color:#fff}
+.scrim{display:none}
+main{min-width:0;max-width:860px}
+td small{display:block;font-size:12.5px;color:var(--muted)}
+.next{display:flex;justify-content:flex-end;margin-top:18px}
+.next a{font-size:14.5px;font-weight:600;color:var(--ink);text-decoration:none;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--light)}
+.next a:hover{border-color:var(--accent)}
+.eyebrow{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:var(--ink);font-weight:600;margin-bottom:8px}
+header.top{margin-bottom:28px}
+header.top .sub{font-size:19px;color:var(--body);margin-top:12px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.pill{font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--body)}
+section.s{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 32px;margin:22px 0;scroll-margin-top:76px}
+.s .time{font-size:13px;color:var(--muted);margin-bottom:14px}
+.lead{font-size:20px;color:var(--dark);font-weight:500}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 6px}
+th{text-align:left;font-weight:600;color:var(--dark);border-bottom:2px solid var(--line);padding:9px 8px}
+td{border-bottom:1px solid var(--light2);padding:9px 8px;vertical-align:top}
+td.r,th.r{text-align:right;white-space:nowrap}
+tr.tot td{font-weight:700;color:var(--dark);background:var(--light)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+.card{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card .big{font-family:"Space Grotesk",Arial,sans-serif;font-size:34px;font-weight:700;color:var(--ink);line-height:1.1}
+.card .lbl{font-size:15px;color:var(--dark);font-weight:600;margin-top:6px}
+.card .note{font-size:13.5px;color:var(--muted);margin-top:6px}
+.call{border-radius:12px;padding:14px 18px;margin:16px 0;font-size:15.5px;border:1px solid}
+.call .t{font-weight:700;font-size:12.5px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:4px}
+.call.simple{background:var(--bluesoft);border-color:#C4D7E5}
+.call.simple .t{color:var(--blue)}
+.call.imp{background:var(--soft);border-color:#EBC3AA}
+.call.imp .t{color:var(--ink)}
+.call.good{background:var(--goodsoft);border-color:#BFDCCB}
+.call.good .t{color:var(--good)}
+details.maths{margin-top:16px;border:1px dashed var(--line);border-radius:12px;background:var(--light)}
+details.maths summary{cursor:pointer;padding:12px 16px;font-weight:600;color:var(--ink);list-style:none}
+details.maths summary::-webkit-details-marker{display:none}
+details.maths summary::before{content:"＋ ";}
+details.maths[open] summary::before{content:"－ ";}
+details.maths .in{padding:0 16px 14px;font-size:15px}
+.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0;color:var(--dark);overflow-x:auto;white-space:pre-wrap}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button.b{font:600 14px Inter,Arial,sans-serif;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--light);color:var(--dark);cursor:pointer}
+button.b:hover{border-color:var(--accent)}
+button.b.on{background:var(--dark);color:var(--light);border-color:var(--dark)}
+.panel{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:10px}
+/* funnel */
+.funnel{display:flex;gap:8px;align-items:stretch;margin:14px 0}
+.fstep{flex:1;background:var(--light);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.fstep .n{font-family:"Space Grotesk",Arial,sans-serif;font-size:30px;font-weight:700;color:var(--dark)}
+.fstep .l{font-size:13.5px;color:var(--body)}
+.fstep .p{font-size:13px;color:var(--ink);font-weight:600;margin-top:4px}
+.farrow{align-self:center;color:var(--muted);font-size:20px}
+/* chart */
+.chart{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;align-items:end;height:220px;margin-top:10px;border-bottom:2px solid var(--line)}
+.col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;cursor:pointer;border-radius:8px 8px 0 0;padding-top:4px}
+.col:hover{background:var(--light2)}
+.col.sel{background:var(--light2)}
+.bars{display:flex;gap:3px;align-items:flex-end;width:100%;justify-content:center}
+.bar{width:42%;border-radius:4px 4px 0 0;min-height:2px}
+.bar.sp{background:var(--blue)}
+.bar.or{background:var(--accent)}
+.mlabels{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;font-size:12px;color:var(--muted);text-align:center;margin-top:6px}
+.legend{display:flex;gap:16px;font-size:13.5px;margin-top:8px;color:var(--body)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.kv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0}
+.kv > div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px}
+.kv .k{font-size:12.5px;color:var(--muted)}
+.kv .v{font-family:"Space Grotesk",Arial,sans-serif;font-size:21px;font-weight:700;color:var(--dark)}
+/* hbar */
+.hrow{display:grid;grid-template-columns:220px minmax(0,1fr) 92px;gap:10px;align-items:center;margin:7px 0;font-size:14.5px}
+.htrack{background:var(--light2);border-radius:6px;height:22px;overflow:hidden}
+.hfill{height:100%;background:var(--accent);border-radius:6px}
+.hfill.blue{background:var(--blue)}
+.hval{text-align:right;font-weight:600;color:var(--dark)}
+/* chips */
+.seq{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
+.chip{font-family:"Space Grotesk",Arial,sans-serif;font-weight:700;font-size:22px;background:var(--light);border:1px solid var(--line);border-radius:10px;padding:8px 14px;color:var(--dark)}
+.chip small{display:block;font:500 11.5px Inter,Arial,sans-serif;color:var(--muted)}
+.chip.hot{border-color:var(--accent);color:var(--ink);background:var(--soft)}
+.to{color:var(--muted)}
+/* calculator */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.ctl{margin:10px 0}
+.ctl label{display:flex;justify-content:space-between;font-size:14.5px;font-weight:600;color:var(--dark)}
+.ctl input[type=range]{width:100%;accent-color:var(--accent)}
+select{font:15px Inter,Arial,sans-serif;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);width:100%}
+.res{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px}
+.res .row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--light2);font-size:15px}
+.res .row:last-child{border-bottom:none}
+.res .row b{font-family:"Space Grotesk",Arial,sans-serif}
+.verdict{margin-top:12px;font-weight:700;font-size:16px;padding:10px 12px;border-radius:10px}
+.verdict.bad{background:var(--soft);color:var(--ink)}
+.verdict.ok{background:var(--goodsoft);color:var(--good)}
+/* dots */
+.dots{display:grid;grid-template-columns:repeat(20,14px);gap:6px;margin:14px 0}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--line)}
+.dot.one{background:var(--accent)}
+.dot.two{background:var(--blue)}
+/* tags */
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.tag{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--light);border:1px solid var(--line);color:var(--dark)}
+.tag.good{background:var(--soft);border-color:var(--accent);font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+/* quiz */
+.q{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.q .opts{display:grid;gap:8px;margin-top:8px}
+.q button.o{text-align:left;font:15px Inter,Arial,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--dark)}
+.q button.o.right{background:var(--goodsoft);border-color:var(--good)}
+.q button.o.wrong{background:var(--soft);border-color:var(--accent)}
+.q .why{display:none;margin-top:10px;font-size:14.5px}
+.q.done .why{display:block}
+/* checklist */
+.check{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--light2)}
+.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--accent)}
+.check .t{font-weight:600;color:var(--dark)}
+.check .d{font-size:14.5px}
+footer{font-size:13px;color:var(--muted);margin-top:30px}
+@media (max-width:1000px){
+  .tb-in{padding:8px 16px;min-height:54px}
+  .tb-now{display:none}
+  .tb-btn{display:flex}
+  .wrap{grid-template-columns:1fr;gap:0;padding:24px 16px 60px}
+  nav.toc{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:70;max-height:82vh;background:var(--card);border-radius:20px 20px 0 0;padding:8px 12px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -12px 40px rgba(42,30,23,.18);transform:translateY(105%);visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s;font-size:16px}
+  nav.toc.open{transform:none;visibility:visible;transition:transform .25s ease}
+  nav.toc .label{display:none}
+  nav.toc .shead{display:flex;justify-content:space-between;align-items:center;padding:10px 8px 10px 10px;position:sticky;top:-8px;background:var(--card)}
+  nav.toc .shead b{font:700 18px "Space Grotesk",Arial,sans-serif}
+  nav.toc .shead button{font:600 14px Inter,Arial,sans-serif;border:1px solid var(--line);background:var(--light);border-radius:999px;padding:7px 14px;color:var(--dark);cursor:pointer}
+  nav.toc a{padding:11px 10px}
+  .scrim{display:block;position:fixed;inset:0;z-index:60;background:rgba(42,30,23,.4);opacity:0;pointer-events:none;transition:opacity .2s}
+  .scrim.open{opacity:1;pointer-events:auto}
+  h1{font-size:32px} h2{font-size:25px}
+  section.s{padding:22px 18px}
+  .cards,.kv{grid-template-columns:1fr 1fr}
+  .calc,.two{grid-template-columns:1fr}
+  .hrow{grid-template-columns:120px minmax(0,1fr) 70px;font-size:13px}
+  .funnel{flex-wrap:wrap}.farrow{display:none}.fstep{flex:1 1 40%}
+  .chart{gap:3px}.mlabels{gap:3px;font-size:10px}
+  .dots{grid-template-columns:repeat(15,14px)}
+}
+@media (max-width:600px){
+  .cards{grid-template-columns:1fr}
+  h1{font-size:29px} header.top .sub{font-size:17px}
+  .tb-brand{font-size:15px}
+  .meta{gap:6px}.pill{font-size:12.5px;padding:4px 10px}
+  section.s{padding:20px 16px;margin:16px 0}
+  .lead{font-size:18px}
+  .card .big{font-size:30px}
+  table{font-size:13.5px} th,td{padding:8px 5px}
+  .mlabels{font-size:9.5px;gap:3px}.mlabels .yr{display:none}.mlabels .yr.keep{display:inline}
+  .chip{font-size:17px;padding:6px 10px}.seq{gap:6px}
+}
+
+/* makers */
+.maker{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.mh{display:flex;gap:12px;align-items:center}
+.mh b{font:700 19px "Space Grotesk",Arial,sans-serif;color:var(--dark)}
+.mn{flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font:700 14px "Space Grotesk",Arial,sans-serif;display:grid;place-items:center}
+.ml{font-size:13.5px;color:var(--muted)}
+.mf,.mc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-size:14.5px}
+.mf div,.mc div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.mc{margin-top:8px}
+.mc div{border-color:#EBC3AA;background:var(--soft)}
+.mf span,.mc span{display:block;font-size:12px;color:var(--muted)}
+@media (max-width:600px){.budget{font-size:12.5px}.budget td.r,.budget th.r{white-space:normal}.mf,.mc{grid-template-columns:1fr}.kv{grid-template-columns:1fr !important}}
+
+.sitenav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.sitenav a{font-size:14px;font-weight:600;text-decoration:none;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--dark)}
+.sitenav a.here{background:var(--dark);color:var(--light);border-color:var(--dark)}
+.sitenav a:hover{border-color:var(--accent)}
+.lbrow{display:grid;grid-template-columns:28px minmax(0,1.5fr) minmax(0,1fr) 44px;gap:10px;align-items:center;padding:10px 8px;border-bottom:1px solid var(--light2);text-decoration:none;color:var(--body);font-size:14.5px}
+.lbrow:hover{background:var(--light)}
+.lbrow .rk{font:700 13px "Space Grotesk",Arial,sans-serif;color:var(--muted)}
+.lbrow .nm{font-weight:600;color:var(--dark);line-height:1.3}
+.lbrow .nm small{display:block;color:var(--muted);font-size:12.5px;font-weight:400;margin-top:2px}
+.lbrow .tt{font:700 19px "Space Grotesk",Arial,sans-serif;color:var(--dark);text-align:right}
+.lbrow.pick{background:var(--soft);border:1px solid var(--accent);border-radius:12px}
+.lbrow.pick .tt{color:var(--ink)}
+.gchip{display:inline-block;font-size:11.5px;font-weight:600;border-radius:999px;padding:1px 8px;margin:4px 4px 0 0;border:1px solid;line-height:1.5}
+.g-pass{background:var(--goodsoft);color:var(--good);border-color:#BFDCCB}
+.g-fail{background:var(--soft);color:var(--ink);border-color:#EBC3AA}
+.g-open{background:var(--light2);color:var(--muted);border-color:var(--line)}
+.g-flag{background:var(--bluesoft);color:var(--blue);border-color:#C4D7E5}
+.cathead{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.sc{flex:none;text-align:right;font:700 34px "Space Grotesk",Arial,sans-serif;color:var(--ink);line-height:1}
+.sc small{display:block;font:500 12px Inter,Arial,sans-serif;color:var(--muted);margin-top:4px}
+.vline{font-size:18px;font-weight:600;color:var(--dark);margin:10px 0 6px}
+ul.tight{margin:8px 0 8px;padding-left:20px} ul.tight li{margin:4px 0}
+.srcline{font-size:13.5px;color:var(--muted);margin-top:10px}
+.stage{display:grid;grid-template-columns:150px minmax(0,1fr) 84px;gap:10px;align-items:center;margin:8px 0;font-size:14.5px}
+.stage .bar{height:24px;border-radius:6px;background:var(--accent)}
+.stage .bar.b2{background:var(--blue)} .stage .bar.b3{background:var(--good)} .stage .bar.b4{background:#B58A2B} .stage .bar.b5{background:var(--line)}
+.stage b{font-family:"Space Grotesk",Arial,sans-serif}
+.big-link{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none;background:var(--dark);color:var(--light);padding:11px 18px;border-radius:999px}
+.big-link:hover{background:var(--ink)}
+.round{border-left:4px solid var(--accent);padding:4px 0 4px 16px;margin:16px 0}
+.round h3{margin:0 0 4px}
+.fresh{font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 8px;border:1px solid;white-space:nowrap}
+@media (max-width:1000px){.stage{grid-template-columns:110px minmax(0,1fr) 74px;font-size:13px}}
+@media (max-width:600px){
+ .lbrow{grid-template-columns:22px minmax(0,1fr) 40px;font-size:13.5px}
+ .lbrow .htrack{display:none}
+ .sc{font-size:28px}
+ .sitenav a{font-size:13px;padding:6px 11px}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="tb-in"><div class="tb-brand">Outside skincare <span>· 10 cards</span></div><div class="tb-now" id="tbNow"><b>Part 1</b></div><button class="tb-btn" id="tbBtn" aria-expanded="false" aria-controls="toc"><span class="tp" id="tbPart">Part 1</span><span class="tn" id="tbName">How to read a card</span><span class="chev"></span></button></div><div class="tb-prog"><div id="prog"></div></div></div>
+<div class="scrim" id="scrim"></div>
+<div class="wrap"><nav class="toc" id="toc" aria-label="Parts of this page"><div class="shead"><b>All parts</b><button type="button" id="tocClose">Close</button></div><div class="label">On this page</div><a class="p" href="#how"><span class="n">1</span><span class="t">How to read a card</span></a><a class="p" href="#setting-mist"><span class="n">2</span><span class="t">Summer-proof setting mist</span></a><a class="p" href="#nails"><span class="n">3</span><span class="t">Press-on nails</span></a><a class="p" href="#body-mist"><span class="n">4</span><span class="t">Body and hair mist</span></a><a class="p" href="#hair-fix"><span class="n">5</span><span class="t">Hair fix (flyaway stick, hair mist, dry shampoo)</span></a><a class="p" href="#pocket-perfume"><span class="n">6</span><span class="t">Pocket or solid perfume</span></a><a class="p" href="#lips-cheeks"><span class="n">7</span><span class="t">Lip and cheek colour</span></a><a class="p" href="#hydration"><span class="n">8</span><span class="t">Hydration sticks (electrolytes)</span></a><a class="p" href="#tools"><span class="n">9</span><span class="t">Beauty tools (ice roller, gua sha)</span></a><a class="p" href="#sleep"><span class="n">10</span><span class="t">Sleep and calm</span></a><a class="p" href="#gummies"><span class="n">11</span><span class="t">Beauty gummies and supplements</span></a><div class="label" style="margin-top:18px;display:block">All five pages</div><a href="../" style="padding-left:10px"><span class="t">1 · The answer</span></a><a href="../pick/" style="padding-left:10px"><span class="t">2 · The pick</span></a><a href="../skincare/" style="padding-left:10px"><span class="t">3 · Skincare scan</span></a><a href="../outside/" style="padding-left:10px"><span class="t" style="font-weight:700;color:var(--ink)">4 · Outside skincare</span></a><a href="../problems/" style="padding-left:10px"><span class="t">5 · What buyers complain about</span></a></nav><main>
+<header class="top"><div class="eyebrow">Déjà You · new product scan</div><h1>Outside skincare: 10 product types, one card each</h1><p class="sub">Yash asked us to think past skincare. Makeup, fragrance, hair, things you eat or drink, nails and tools.</p><div class="meta"><span class="pill">Checked on 10 Dec 2026</span><span class="pill">Sorted by score</span></div><div class="sitenav"><a href="../">1 · The answer</a><a href="../pick/">2 · The pick</a><a href="../skincare/">3 · Skincare scan</a><a href="../outside/" class="here">4 · Outside skincare</a><a href="../problems/">5 · What buyers complain about</a></div></header>
+<!-- 1 -->
+<section class="s" id="how">
+  <div class="eyebrow">Start here</div>
+  <h2>How to read a card</h2>
+  <table>
+    <tr><th>You see</th><th>It means</th></tr>
+    <tr><td><b>The big number</b></td><td>Score out of 100 on our usual card. 70+ test now. 50 to 69 test only if one fix works. Under 50 park it.</td></tr>
+    <tr><td><span class="gchip g-pass">Money ok</span><span class="gchip g-open">Date open</span><span class="gchip g-fail">Law fails</span></td><td>The three gates: ₹2.5 lakh, March 2027, and the law. Open means we could not confirm it.</td></tr>
+    <tr><td><span class="gchip g-flag">Add-on only</span></td><td>Too small a ticket or shelf to be a business alone.</td></tr>
+    <tr><td><b>Proof A, B or C</b></td><td>A: numbers read today. B: part numbers, part reports. C: mostly our judgement.</td></tr>
+  </table>
+  <p style="font-size:14px;color:var(--muted)">Ratings are Nykaa rating counts. We use them as a sign of demand. They are not sales.</p>
+</section>
+<!-- 2 -->
+<section class="s" id="setting-mist">
+  <div class="eyebrow">Outside skincare 1</div>
+  <div class="cathead"><div><h2>Summer-proof setting mist</h2><p style="margin:4px 0 0;color:var(--muted)">Makeup. A mist that holds makeup through heat and sweat.</p></div><div class="sc">71<small>of 100</small></div></div>
+  <p class="vline">THE PICK. Same bottle, same maker, same moment as Aura Shot, on a shelf with 7 times the ratings. <a href="../pick/">Full plan →</a></p>
+  <div><span class="gchip g-pass">Money ok</span><span class="gchip g-pass">Date ok</span><span class="gchip g-pass">Law ok</span> <span class="gchip g-open">Brand fit 5/5</span><span class="gchip g-open">Summer fit 4/5</span><span class="gchip g-open">Proof A</span></div>
+  <table><tr><td>Swiss Beauty makeup fixer</td><td class="r" style="white-space:normal"><b>₹254 · 1,15,356 ratings</b></td></tr><tr><td>Faces Canada fixer</td><td class="r" style="white-space:normal"><b>₹300 · 87,394 ratings</b></td></tr><tr><td>L'Oréal 3-Second Setting Mist</td><td class="r" style="white-space:normal"><b>₹559 to 799 · 12,951 ratings · #1 bestseller</b></td></tr><tr><td>How long ₹250 fixers hold, in buyers' words</td><td class="r" style="white-space:normal"><b>About 4 to 6 hours</b></td></tr></table>
+  <ul class="tight"><li>Our buyers praised two things a fixer needs: the glow, and using it over makeup.</li><li>The proof is a filmable test: sweat, tissue, clock.</li><li>A giant already sells "sweat-proof, 36 hours" at ₹559 to 799. So our difference is small.</li></ul>
+  <details class="maths"><summary>Show the gates and the score</summary><div class="in"><table><tr><th>Gate</th><th></th><th>Why</th></tr><tr><td><b>Money (₹2.5 lakh)</b></td><td><span class="gchip g-pass">ok</span></td><td>Fits if the first batch is about 1,000 bottles. Ask the maker first.</td></tr><tr><td><b>Date (March 2027)</b></td><td><span class="gchip g-pass">ok</span></td><td>Only if we order by 7 Feb. No slack.</td></tr><tr><td><b>Law</b></td><td><span class="gchip g-pass">ok</span></td><td>Standard cosmetic. No SPF.</td></tr></table><table><tr><th>Metric</th><th class="r">Score</th><th class="r">Points</th></tr><tr><td>Real problem<small>weight 15</small></td><td class="r">4 / 5</td><td class="r">12</td></tr><tr><td>Works and legal to claim<small>weight 10</small></td><td class="r">4 / 5</td><td class="r">8</td></tr><tr><td>Demand in India<small>weight 10</small></td><td class="r">5 / 5</td><td class="r">10</td></tr><tr><td>Our difference, hard to copy<small>weight 15</small></td><td class="r">2 / 5</td><td class="r">6</td></tr><tr><td>Sells itself in content<small>weight 10</small></td><td class="r">5 / 5</td><td class="r">10</td></tr><tr><td>Cheap and fast to test<small>weight 15</small></td><td class="r">4 / 5</td><td class="r">12</td></tr><tr><td>Unit economics<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Repeat or bigger orders<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Two founders can run it<small>weight 5</small></td><td class="r">5 / 5</td><td class="r">5</td></tr><tr class="tot"><td>Total</td><td></td><td class="r">71</td></tr></table></div></details>
+  <p class="srcline">Sources: <a href="https://www.nykaa.com/best-selling-products/setting-spray/6761">Nykaa bestsellers, setting spray</a> · <a href="https://www.nykaa.com/l-oreal-paris-infaillible-3-second-setting-mist/p/18950086">Nykaa, L'Oreal 3-Second Setting Mist</a> · <a href="https://www.lorealparis.co.in/infallible/infaillible-3-second-setting-mist">L'Oreal Paris India, product page</a> · <a href="https://www.nykaa.com/blue-heaven-long-lasting-makeup-fixer/reviews/3671227">Nykaa reviews, Blue Heaven fixer</a> · <a href="https://www.nykaa.com/mars-seal-the-deal-makeup-fixer/reviews/5855789">Nykaa reviews, MARS fixer</a> · <a href="https://www.nykaa.com/swiss-beauty-round-the-clock-makeup-setting-spray/reviews/7852031">Nykaa reviews, Swiss Beauty Round The Clock</a> · <a href="https://labmuffin.com/make-setting-sprays-work-guide/">Lab Muffin Beauty Science, how setting sprays work</a> · <a href="https://buildsbyyash.github.io/aura-shot-review/">Aura Shot year-one review (our data, 19 Nov 2026)</a>. Read on 10 Dec 2026.</p>
+</section>
+<!-- 3 -->
+<section class="s" id="nails">
+  <div class="eyebrow">Outside skincare 2</div>
+  <div class="cathead"><div><h2>Press-on nails</h2><p style="margin:4px 0 0;color:var(--muted)">Makeup. Ready-made nails that stick on.</p></div><div class="sc">68<small>of 100</small></div></div>
+  <p class="vline">Not now. Fun and filmable, but a different business. Almost no demand signal on Nykaa.</p>
+  <div><span class="gchip g-open">Money open</span><span class="gchip g-pass">Date ok</span><span class="gchip g-open">Law open</span> <span class="gchip g-open">Brand fit 2/5</span><span class="gchip g-open">Summer fit 2/5</span><span class="gchip g-open">Proof B</span></div>
+  <table><tr><td>nailinit</td><td class="r" style="white-space:normal"><b>Raised ₹2.5 to 3 crore in Feb 2026</b></td></tr><tr><td>SOEZI kits on Nykaa</td><td class="r" style="white-space:normal"><b>₹799 to 1,999 · 1 to 3 ratings each</b></td></tr><tr><td>Nykaa Pro Press On Nails</td><td class="r" style="white-space:normal"><b>₹419 · 38 ratings</b></td></tr></table>
+  <ul class="tight"><li>A funded brand says the shelf is "underserved". Nykaa ratings say buyers are not there yet.</li><li>It would be a new brand, not a Déjà You product.</li></ul>
+  <details class="maths"><summary>Show the gates and the score</summary><div class="in"><table><tr><th>Gate</th><th></th><th>Why</th></tr><tr><td><b>Money (₹2.5 lakh)</b></td><td><span class="gchip g-open">open</span></td><td>Many designs and sizes. Stock adds up fast.</td></tr><tr><td><b>Date (March 2027)</b></td><td><span class="gchip g-pass">ok</span></td><td>Bought ready-made.</td></tr><tr><td><b>Law</b></td><td><span class="gchip g-open">open</span></td><td>We did not check the import rules.</td></tr></table><table><tr><th>Metric</th><th class="r">Score</th><th class="r">Points</th></tr><tr><td>Real problem<small>weight 15</small></td><td class="r">3 / 5</td><td class="r">9</td></tr><tr><td>Works and legal to claim<small>weight 10</small></td><td class="r">5 / 5</td><td class="r">10</td></tr><tr><td>Demand in India<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Our difference, hard to copy<small>weight 15</small></td><td class="r">2 / 5</td><td class="r">6</td></tr><tr><td>Sells itself in content<small>weight 10</small></td><td class="r">5 / 5</td><td class="r">10</td></tr><tr><td>Cheap and fast to test<small>weight 15</small></td><td class="r">4 / 5</td><td class="r">12</td></tr><tr><td>Unit economics<small>weight 10</small></td><td class="r">3 / 5</td><td class="r">6</td></tr><tr><td>Repeat or bigger orders<small>weight 10</small></td><td class="r">4 / 5</td><td class="r">8</td></tr><tr><td>Two founders can run it<small>weight 5</small></td><td class="r">3 / 5</td><td class="r">3</td></tr><tr class="tot"><td>Total</td><td></td><td class="r">68</td></tr></table></div></details>
+  <p class="srcline">Sources: <a href="https://www.passionateinmarketing.com/?p=718672">Passionate in Marketing, nailinit funding (Feb 2026)</a> · <a href="https://theprint.in/feature/delhis-nail-craze-has-outgrown-salons-now-its-cafes-clinics-and-community/2983910/">ThePrint, citing IMARC</a> · <a href="https://www.nykaa.com/soezi-fancy-nancy-reusable-press-on-nails-application-kit/p/18587306">Nykaa, SOEZI press-on nails</a> · <a href="https://www.nykaa.com/nykaa-cosmetics-pro-press-on-nails/p/25408296">Nykaa, Pro Press On Nails</a>. Read on 10 Dec 2026.</p>
+</section>
+<!-- 4 -->
+<section class="s" id="body-mist">
+  <div class="eyebrow">Outside skincare 3</div>
+  <div class="cathead"><div><h2>Body and hair mist</h2><p style="margin:4px 0 0;color:var(--muted)">Fragrance. A scented mist for body and hair.</p></div><div class="sc">66<small>of 100</small></div></div>
+  <p class="vline">Runner-up 2. The biggest shelf, but scent cannot be filmed and coffee is not a hook.</p>
+  <div><span class="gchip g-pass">Money ok</span><span class="gchip g-pass">Date ok</span><span class="gchip g-pass">Law ok</span> <span class="gchip g-open">Brand fit 4/5</span><span class="gchip g-open">Summer fit 5/5</span><span class="gchip g-open">Proof A</span></div>
+  <table><tr><td>Nykaa Wanderlust body and hair mist</td><td class="r" style="white-space:normal"><b>₹509 to 539 · 3.4 to 4.0 lakh ratings</b></td></tr><tr><td>Plum BodyLovin' Vanilla Vibes</td><td class="r" style="white-space:normal"><b>₹383 · 69,067 ratings</b></td></tr><tr><td>India fragrance sales, 2025</td><td class="r" style="white-space:normal"><b>₹6,640 crore, up about 15%</b></td></tr><tr><td>Coffee scents in the Nykaa top 20</td><td class="r" style="white-space:normal"><b>None. Vanilla leads.</b></td></tr></table>
+  <ul class="tight"><li>Our buyers praised the smell of Aura Shot. That is our only link.</li><li>mCaffeine already sells coffee body mists at ₹475. A competitor calls them "not a hero category".</li><li>New fragrance-first brands keep launching. Two examples: Eau So Haute and The Love Co.</li></ul>
+  <details class="maths"><summary>Show the gates and the score</summary><div class="in"><table><tr><th>Gate</th><th></th><th>Why</th></tr><tr><td><b>Money (₹2.5 lakh)</b></td><td><span class="gchip g-pass">ok</span></td><td>Listings show ₹65 to 110 a bottle and 500 units.</td></tr><tr><td><b>Date (March 2027)</b></td><td><span class="gchip g-pass">ok</span></td><td>Listings show 3 to 4 weeks.</td></tr><tr><td><b>Law</b></td><td><span class="gchip g-pass">ok</span></td><td>Standard cosmetic.</td></tr></table><table><tr><th>Metric</th><th class="r">Score</th><th class="r">Points</th></tr><tr><td>Real problem<small>weight 15</small></td><td class="r">3 / 5</td><td class="r">9</td></tr><tr><td>Works and legal to claim<small>weight 10</small></td><td class="r">4 / 5</td><td class="r">8</td></tr><tr><td>Demand in India<small>weight 10</small></td><td class="r">5 / 5</td><td class="r">10</td></tr><tr><td>Our difference, hard to copy<small>weight 15</small></td><td class="r">2 / 5</td><td class="r">6</td></tr><tr><td>Sells itself in content<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Cheap and fast to test<small>weight 15</small></td><td class="r">5 / 5</td><td class="r">15</td></tr><tr><td>Unit economics<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Repeat or bigger orders<small>weight 10</small></td><td class="r">3 / 5</td><td class="r">6</td></tr><tr><td>Two founders can run it<small>weight 5</small></td><td class="r">4 / 5</td><td class="r">4</td></tr><tr class="tot"><td>Total</td><td></td><td class="r">66</td></tr></table></div></details>
+  <p class="srcline">Sources: <a href="https://www.nykaa.com/best-selling-products/body-mist-spray/970">Nykaa bestsellers, body mist</a> · <a href="https://theprint.in/ground-reports/india-is-buying-more-perfume-can-its-homegrown-brands-become-luxury-names/3061048/">ThePrint, citing Euromonitor</a> · <a href="https://cosmetech.co.in/article/spate-s-2026-fragrance-report">Cosmetech, Spate 2026 fragrance report</a> · <a href="https://www.mcaffeine.com/collections/body-mists">mCaffeine, body mists</a> · <a href="https://theloveco.in/blogs/compare/the-love-co-vs-mcaffeine">The Love Co vs mCaffeine (a competitor blog, May 2026)</a> · <a href="https://dir.indiamart.com/delhi/body-spray.html">IndiaMART, body mist listings</a>. Read on 10 Dec 2026.</p>
+</section>
+<!-- 5 -->
+<section class="s" id="hair-fix">
+  <div class="eyebrow">Outside skincare 4</div>
+  <div class="cathead"><div><h2>Hair fix (flyaway stick, hair mist, dry shampoo)</h2><p style="margin:4px 0 0;color:var(--muted)">Hair. A quick fix for frizz or a sweaty scalp.</p></div><div class="sc">64<small>of 100</small></div></div>
+  <p class="vline">No. Moxie owns the fix.</p>
+  <div><span class="gchip g-open">Money open</span><span class="gchip g-open">Date open</span><span class="gchip g-pass">Law ok</span> <span class="gchip g-open">Brand fit 2/5</span><span class="gchip g-open">Summer fit 4/5</span><span class="gchip g-open">Proof B</span></div>
+  <table><tr><td>Moxie Beauty</td><td class="r" style="white-space:normal"><b>₹100 crore a year in 2 years, from a flyaway stick</b></td></tr><tr><td>India dry shampoo, 2025</td><td class="r" style="white-space:normal"><b>$97 million</b></td></tr></table>
+  <ul class="tight"><li>This is the model to copy, not the shelf to enter. One problem, one hero, understood in five seconds.</li><li>About half of Moxie's buyers return within six months.</li></ul>
+  <details class="maths"><summary>Show the gates and the score</summary><div class="in"><table><tr><th>Gate</th><th></th><th>Why</th></tr><tr><td><b>Money (₹2.5 lakh)</b></td><td><span class="gchip g-open">open</span></td><td>A stick needs new packaging and a new maker.</td></tr><tr><td><b>Date (March 2027)</b></td><td><span class="gchip g-open">open</span></td><td>New maker, new packaging.</td></tr><tr><td><b>Law</b></td><td><span class="gchip g-pass">ok</span></td><td>Standard cosmetic.</td></tr></table><table><tr><th>Metric</th><th class="r">Score</th><th class="r">Points</th></tr><tr><td>Real problem<small>weight 15</small></td><td class="r">4 / 5</td><td class="r">12</td></tr><tr><td>Works and legal to claim<small>weight 10</small></td><td class="r">4 / 5</td><td class="r">8</td></tr><tr><td>Demand in India<small>weight 10</small></td><td class="r">4 / 5</td><td class="r">8</td></tr><tr><td>Our difference, hard to copy<small>weight 15</small></td><td class="r">1 / 5</td><td class="r">3</td></tr><tr><td>Sells itself in content<small>weight 10</small></td><td class="r">5 / 5</td><td class="r">10</td></tr><tr><td>Cheap and fast to test<small>weight 15</small></td><td class="r">3 / 5</td><td class="r">9</td></tr><tr><td>Unit economics<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Repeat or bigger orders<small>weight 10</small></td><td class="r">3 / 5</td><td class="r">6</td></tr><tr><td>Two founders can run it<small>weight 5</small></td><td class="r">4 / 5</td><td class="r">4</td></tr><tr class="tot"><td>Total</td><td></td><td class="r">64</td></tr></table></div></details>
+  <p class="srcline">Sources: <a href="https://www.thirdeyesight.in/?p=6944">Economic Times, 1 Mar 2026, via Third Eyesight</a> · <a href="https://www.marketsandmarkets.com/Market-Reports/geography/dry-shampoo-market/India">MarketsandMarkets, India dry shampoo</a> · <a href="https://bwretailworld.com/sector/health-beauty/indias-summer-hair-care-boom-driven-by-climate-stress">BW Retail World, summer hair care</a>. Read on 10 Dec 2026.</p>
+</section>
+<!-- 6 -->
+<section class="s" id="pocket-perfume">
+  <div class="eyebrow">Outside skincare 5</div>
+  <div class="cathead"><div><h2>Pocket or solid perfume</h2><p style="margin:4px 0 0;color:var(--muted)">Fragrance. A small perfume for a bag.</p></div><div class="sc">63<small>of 100</small></div></div>
+  <p class="vline">No. Low ticket. No demand numbers found.</p>
+  <div><span class="gchip g-pass">Money ok</span><span class="gchip g-pass">Date ok</span><span class="gchip g-pass">Law ok</span><span class="gchip g-flag">Add-on only</span> <span class="gchip g-open">Brand fit 3/5</span><span class="gchip g-open">Summer fit 4/5</span><span class="gchip g-open">Proof C</span></div>
+  <table><tr><td>Pocket perfumes</td><td class="r" style="white-space:normal"><b>"Exploding" among college students (Spate, no number)</b></td></tr></table>
+  <ul class="tight"><li>One trend report and no numbers.</li><li>The score is mostly our judgement.</li></ul>
+  <details class="maths"><summary>Show the gates and the score</summary><div class="in"><table><tr><th>Gate</th><th></th><th>Why</th></tr><tr><td><b>Money (₹2.5 lakh)</b></td><td><span class="gchip g-pass">ok</span></td><td>Listings show low cost.</td></tr><tr><td><b>Date (March 2027)</b></td><td><span class="gchip g-pass">ok</span></td><td>Fast.</td></tr><tr><td><b>Law</b></td><td><span class="gchip g-pass">ok</span></td><td>Standard cosmetic.</td></tr></table><table><tr><th>Metric</th><th class="r">Score</th><th class="r">Points</th></tr><tr><td>Real problem<small>weight 15</small></td><td class="r">3 / 5</td><td class="r">9</td></tr><tr><td>Works and legal to claim<small>weight 10</small></td><td class="r">4 / 5</td><td class="r">8</td></tr><tr><td>Demand in India<small>weight 10</small></td><td class="r">4 / 5</td><td class="r">8</td></tr><tr><td>Our difference, hard to copy<small>weight 15</small></td><td class="r">2 / 5</td><td class="r">6</td></tr><tr><td>Sells itself in content<small>weight 10</small></td><td class="r">3 / 5</td><td class="r">6</td></tr><tr><td>Cheap and fast to test<small>weight 15</small></td><td class="r">4 / 5</td><td class="r">12</td></tr><tr><td>Unit economics<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Repeat or bigger orders<small>weight 10</small></td><td class="r">3 / 5</td><td class="r">6</td></tr><tr><td>Two founders can run it<small>weight 5</small></td><td class="r">4 / 5</td><td class="r">4</td></tr><tr class="tot"><td>Total</td><td></td><td class="r">63</td></tr></table></div></details>
+  <p class="srcline">Sources: <a href="https://cosmetech.co.in/article/spate-s-2026-fragrance-report">Cosmetech, Spate 2026 fragrance report</a>. Read on 10 Dec 2026.</p>
+</section>
+<!-- 7 -->
+<section class="s" id="lips-cheeks">
+  <div class="eyebrow">Outside skincare 6</div>
+  <div class="cathead"><div><h2>Lip and cheek colour</h2><p style="margin:4px 0 0;color:var(--muted)">Makeup. A lip tint, lip oil or blush stick.</p></div><div class="sc">62<small>of 100</small></div></div>
+  <p class="vline">No. Shades multiply stock. Celebrity brands lead.</p>
+  <div><span class="gchip g-open">Money open</span><span class="gchip g-pass">Date ok</span><span class="gchip g-pass">Law ok</span> <span class="gchip g-open">Brand fit 3/5</span><span class="gchip g-open">Summer fit 2/5</span><span class="gchip g-open">Proof B</span></div>
+  <table><tr><td>Face makeup on quick commerce</td><td class="r" style="white-space:normal"><b>Up 98.6% in a year, the fastest makeup segment (1DigitalStack, Jul 2026)</b></td></tr><tr><td>Lips on quick commerce</td><td class="r" style="white-space:normal"><b>Up 12.9%. Still the biggest segment</b></td></tr><tr><td>Blush</td><td class="r" style="white-space:normal"><b>A 2025 boom on Nykaa (Kay Beauty)</b></td></tr></table>
+  <ul class="tight"><li>Makeup is growing fast. But colour means shades, and shades mean stock.</li><li>Kay Beauty and Hyphen have famous owners.</li></ul>
+  <details class="maths"><summary>Show the gates and the score</summary><div class="in"><table><tr><th>Gate</th><th></th><th>Why</th></tr><tr><td><b>Money (₹2.5 lakh)</b></td><td><span class="gchip g-open">open</span></td><td>Each shade is its own stock. Three shades triple the batch.</td></tr><tr><td><b>Date (March 2027)</b></td><td><span class="gchip g-pass">ok</span></td><td>Stock formulas exist.</td></tr><tr><td><b>Law</b></td><td><span class="gchip g-pass">ok</span></td><td>Standard cosmetic.</td></tr></table><table><tr><th>Metric</th><th class="r">Score</th><th class="r">Points</th></tr><tr><td>Real problem<small>weight 15</small></td><td class="r">2 / 5</td><td class="r">6</td></tr><tr><td>Works and legal to claim<small>weight 10</small></td><td class="r">4 / 5</td><td class="r">8</td></tr><tr><td>Demand in India<small>weight 10</small></td><td class="r">5 / 5</td><td class="r">10</td></tr><tr><td>Our difference, hard to copy<small>weight 15</small></td><td class="r">2 / 5</td><td class="r">6</td></tr><tr><td>Sells itself in content<small>weight 10</small></td><td class="r">5 / 5</td><td class="r">10</td></tr><tr><td>Cheap and fast to test<small>weight 15</small></td><td class="r">3 / 5</td><td class="r">9</td></tr><tr><td>Unit economics<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Repeat or bigger orders<small>weight 10</small></td><td class="r">3 / 5</td><td class="r">6</td></tr><tr><td>Two founders can run it<small>weight 5</small></td><td class="r">3 / 5</td><td class="r">3</td></tr><tr class="tot"><td>Total</td><td></td><td class="r">62</td></tr></table></div></details>
+  <p class="srcline">Sources: <a href="https://indiantelevision.com/iworld/quick-commerce-makeup-sales-hit-rs-938-crore-in-july-2026/">Indian Television, 1DigitalStack makeup report (1 Oct 2026)</a> · <a href="https://www.nykaa.com/beauty-blog/nykaa-beauty-rewind-2025">Nykaa Beauty Rewind 2025 (2 Jan 2026)</a> · <a href="https://www.nykaa.com/best-selling-products/lip-balm/8409">Nykaa bestsellers, lip balm</a>. Read on 10 Dec 2026.</p>
+</section>
+<!-- 8 -->
+<section class="s" id="hydration">
+  <div class="eyebrow">Outside skincare 7</div>
+  <div class="cathead"><div><h2>Hydration sticks (electrolytes)</h2><p style="margin:4px 0 0;color:var(--muted)">A drink mix for heat.</p></div><div class="sc">58<small>of 100</small></div></div>
+  <p class="vline">No. The best summer fit, at the wrong company. HUL and cricketers are in.</p>
+  <div><span class="gchip g-open">Money open</span><span class="gchip g-open">Date open</span><span class="gchip g-open">Law open</span> <span class="gchip g-open">Brand fit 1/5</span><span class="gchip g-open">Summer fit 5/5</span><span class="gchip g-open">Proof B</span></div>
+  <table><tr><td>Functional drinks on quick commerce</td><td class="r" style="white-space:normal"><b>Over ₹700 crore a year, near triple-digit growth (Redseer)</b></td></tr><tr><td>Liquid I.V.</td><td class="r" style="white-space:normal"><b>Launched in India by HUL in 2025</b></td></tr><tr><td>Aquon, by two cricketers</td><td class="r" style="white-space:normal"><b>₹299 for 6 sachets</b></td></tr></table>
+  <ul class="tight"><li>Summer is the whole market. That is why the giants came.</li><li>Nothing links a drink mix to Déjà You.</li></ul>
+  <details class="maths"><summary>Show the gates and the score</summary><div class="in"><table><tr><th>Gate</th><th></th><th>Why</th></tr><tr><td><b>Money (₹2.5 lakh)</b></td><td><span class="gchip g-open">open</span></td><td>Food maker and food licence. No cost found.</td></tr><tr><td><b>Date (March 2027)</b></td><td><span class="gchip g-open">open</span></td><td>Our own food licence comes first.</td></tr><tr><td><b>Law</b></td><td><span class="gchip g-open">open</span></td><td>Food law. New to us.</td></tr></table><table><tr><th>Metric</th><th class="r">Score</th><th class="r">Points</th></tr><tr><td>Real problem<small>weight 15</small></td><td class="r">4 / 5</td><td class="r">12</td></tr><tr><td>Works and legal to claim<small>weight 10</small></td><td class="r">4 / 5</td><td class="r">8</td></tr><tr><td>Demand in India<small>weight 10</small></td><td class="r">4 / 5</td><td class="r">8</td></tr><tr><td>Our difference, hard to copy<small>weight 15</small></td><td class="r">1 / 5</td><td class="r">3</td></tr><tr><td>Sells itself in content<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Cheap and fast to test<small>weight 15</small></td><td class="r">2 / 5</td><td class="r">6</td></tr><tr><td>Unit economics<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Repeat or bigger orders<small>weight 10</small></td><td class="r">5 / 5</td><td class="r">10</td></tr><tr><td>Two founders can run it<small>weight 5</small></td><td class="r">3 / 5</td><td class="r">3</td></tr><tr class="tot"><td>Total</td><td></td><td class="r">58</td></tr></table></div></details>
+  <p class="srcline">Sources: <a href="https://www.exchange4media.com/marketing-news/indias-beverage-industry-bets-big-on-functional-hydration-155970.html">exchange4media, citing Redseer</a> · <a href="https://www.foodresearchlab.com/insights/market-trends/hydration-sodium-glucose-liquid-iv-india/">Food Research Lab, Liquid I.V. in India</a> · <a href="https://deepmarketinsights.com/vista/insights/electrolyte-hydration-drinks-market/india">Deep Market Insights, India electrolyte drinks (Jul 2026)</a>. Read on 10 Dec 2026.</p>
+</section>
+<!-- 9 -->
+<section class="s" id="tools">
+  <div class="eyebrow">Outside skincare 8</div>
+  <div class="cathead"><div><h2>Beauty tools (ice roller, gua sha)</h2><p style="margin:4px 0 0;color:var(--muted)">Self-care tools.</p></div><div class="sc">53<small>of 100</small></div></div>
+  <p class="vline">No. A ₹99 price war. A one-time buy.</p>
+  <div><span class="gchip g-pass">Money ok</span><span class="gchip g-pass">Date ok</span><span class="gchip g-pass">Law ok</span><span class="gchip g-flag">Add-on only</span> <span class="gchip g-open">Brand fit 3/5</span><span class="gchip g-open">Summer fit 4/5</span><span class="gchip g-open">Proof B</span></div>
+  <table><tr><td>Bronson silicone ice roller</td><td class="r" style="white-space:normal"><b>₹100 · 4,865 ratings</b></td></tr><tr><td>Le Marbelle ice roller</td><td class="r" style="white-space:normal"><b>₹99 · 2,969 ratings</b></td></tr></table>
+  <ul class="tight"><li>Anyone can import the same roller.</li><li>Nobody buys a second one.</li></ul>
+  <details class="maths"><summary>Show the gates and the score</summary><div class="in"><table><tr><th>Gate</th><th></th><th>Why</th></tr><tr><td><b>Money (₹2.5 lakh)</b></td><td><span class="gchip g-pass">ok</span></td><td>Bought ready-made.</td></tr><tr><td><b>Date (March 2027)</b></td><td><span class="gchip g-pass">ok</span></td><td>Fast.</td></tr><tr><td><b>Law</b></td><td><span class="gchip g-pass">ok</span></td><td>Not a cosmetic.</td></tr></table><table><tr><th>Metric</th><th class="r">Score</th><th class="r">Points</th></tr><tr><td>Real problem<small>weight 15</small></td><td class="r">2 / 5</td><td class="r">6</td></tr><tr><td>Works and legal to claim<small>weight 10</small></td><td class="r">3 / 5</td><td class="r">6</td></tr><tr><td>Demand in India<small>weight 10</small></td><td class="r">3 / 5</td><td class="r">6</td></tr><tr><td>Our difference, hard to copy<small>weight 15</small></td><td class="r">1 / 5</td><td class="r">3</td></tr><tr><td>Sells itself in content<small>weight 10</small></td><td class="r">4 / 5</td><td class="r">8</td></tr><tr><td>Cheap and fast to test<small>weight 15</small></td><td class="r">5 / 5</td><td class="r">15</td></tr><tr><td>Unit economics<small>weight 10</small></td><td class="r">1 / 5</td><td class="r">2</td></tr><tr><td>Repeat or bigger orders<small>weight 10</small></td><td class="r">1 / 5</td><td class="r">2</td></tr><tr><td>Two founders can run it<small>weight 5</small></td><td class="r">5 / 5</td><td class="r">5</td></tr><tr class="tot"><td>Total</td><td></td><td class="r">53</td></tr></table></div></details>
+  <p class="srcline">Sources: <a href="https://www.nykaaman.com/appliances/massage-tools/c/84655">Nykaa Man, massage tools</a>. Read on 10 Dec 2026.</p>
+</section>
+<!-- 10 -->
+<section class="s" id="sleep">
+  <div class="eyebrow">Outside skincare 9</div>
+  <div class="cathead"><div><h2>Sleep and calm</h2><p style="margin:4px 0 0;color:var(--muted)">Self-care. A magnesium lotion or a pillow mist.</p></div><div class="sc">53<small>of 100</small></div></div>
+  <p class="vline">No. A small shelf and weak proof.</p>
+  <div><span class="gchip g-pass">Money ok</span><span class="gchip g-pass">Date ok</span><span class="gchip g-open">Law open</span> <span class="gchip g-open">Brand fit 3/5</span><span class="gchip g-open">Summer fit 1/5</span><span class="gchip g-open">Proof C</span></div>
+  <table><tr><td>hoop Magnesium Sleep Body Lotion</td><td class="r" style="white-space:normal"><b>₹520 · 299 to 409 ratings</b></td></tr><tr><td>India sleep aid market, 2024</td><td class="r" style="white-space:normal"><b>$308 million (includes devices)</b></td></tr></table>
+  <ul class="tight"><li>The leader on Nykaa has a few hundred ratings.</li><li>Not a summer product.</li></ul>
+  <details class="maths"><summary>Show the gates and the score</summary><div class="in"><table><tr><th>Gate</th><th></th><th>Why</th></tr><tr><td><b>Money (₹2.5 lakh)</b></td><td><span class="gchip g-pass">ok</span></td><td>A pillow mist is a mist.</td></tr><tr><td><b>Date (March 2027)</b></td><td><span class="gchip g-pass">ok</span></td><td>Fast.</td></tr><tr><td><b>Law</b></td><td><span class="gchip g-open">open</span></td><td>Sleep claims need care.</td></tr></table><table><tr><th>Metric</th><th class="r">Score</th><th class="r">Points</th></tr><tr><td>Real problem<small>weight 15</small></td><td class="r">3 / 5</td><td class="r">9</td></tr><tr><td>Works and legal to claim<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Demand in India<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Our difference, hard to copy<small>weight 15</small></td><td class="r">2 / 5</td><td class="r">6</td></tr><tr><td>Sells itself in content<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Cheap and fast to test<small>weight 15</small></td><td class="r">4 / 5</td><td class="r">12</td></tr><tr><td>Unit economics<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Repeat or bigger orders<small>weight 10</small></td><td class="r">3 / 5</td><td class="r">6</td></tr><tr><td>Two founders can run it<small>weight 5</small></td><td class="r">4 / 5</td><td class="r">4</td></tr><tr class="tot"><td>Total</td><td></td><td class="r">53</td></tr></table></div></details>
+  <p class="srcline">Sources: <a href="https://www.nykaa.com/wellness/mind-mood/magnesium/c/91970">Nykaa, magnesium</a> · <a href="https://www.duroflexworld.com/blogs/news/hacking-sleep-with-supplements-a-booming-market">Duroflex blog, citing a market report</a>. Read on 10 Dec 2026.</p>
+</section>
+<!-- 11 -->
+<section class="s" id="gummies">
+  <div class="eyebrow">Outside skincare 10</div>
+  <div class="cathead"><div><h2>Beauty gummies and supplements</h2><p style="margin:4px 0 0;color:var(--muted)">Self-care you eat. Collagen, glutathione, biotin.</p></div><div class="sc">49<small>of 100</small></div></div>
+  <p class="vline">No. Above budget. Food law. Weak proof that they work.</p>
+  <div><span class="gchip g-fail">Money fails</span><span class="gchip g-open">Date open</span><span class="gchip g-open">Law open</span> <span class="gchip g-open">Brand fit 2/5</span><span class="gchip g-open">Summer fit 1/5</span><span class="gchip g-open">Proof B</span></div>
+  <table><tr><td>India health supplements, FY26</td><td class="r" style="white-space:normal"><b>$5.3 billion, "getting more crowded" (Redseer)</b></td></tr><tr><td>Typical launch cost</td><td class="r" style="white-space:normal"><b>₹5 to 20 lakh (one maker's guide)</b></td></tr><tr><td>Gummies vs capsules</td><td class="r" style="white-space:normal"><b>No absorption gain in a 2026 review</b></td></tr></table>
+  <ul class="tight"><li>Best repeat of all. People buy every month.</li><li>Mamaearth's parent is moving in.</li><li>If it does harm, it harms from the inside. That risk is not ours to take with ₹2.5 lakh.</li></ul>
+  <details class="maths"><summary>Show the gates and the score</summary><div class="in"><table><tr><th>Gate</th><th></th><th>Why</th></tr><tr><td><b>Money (₹2.5 lakh)</b></td><td><span class="gchip g-fail">fails</span></td><td>A maker's guide says ₹5 to 20 lakh to launch. Capsule minimums are 50,000 to 100,000.</td></tr><tr><td><b>Date (March 2027)</b></td><td><span class="gchip g-open">open</span></td><td>Our own food licence comes first. The charter says 60 days.</td></tr><tr><td><b>Law</b></td><td><span class="gchip g-open">open</span></td><td>Food law, not cosmetics law. New to us.</td></tr></table><table><tr><th>Metric</th><th class="r">Score</th><th class="r">Points</th></tr><tr><td>Real problem<small>weight 15</small></td><td class="r">2 / 5</td><td class="r">6</td></tr><tr><td>Works and legal to claim<small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td></tr><tr><td>Demand in India<small>weight 10</small></td><td class="r">4 / 5</td><td class="r">8</td></tr><tr><td>Our difference, hard to copy<small>weight 15</small></td><td class="r">1 / 5</td><td class="r">3</td></tr><tr><td>Sells itself in content<small>weight 10</small></td><td class="r">3 / 5</td><td class="r">6</td></tr><tr><td>Cheap and fast to test<small>weight 15</small></td><td class="r">1 / 5</td><td class="r">3</td></tr><tr><td>Unit economics<small>weight 10</small></td><td class="r">3 / 5</td><td class="r">6</td></tr><tr><td>Repeat or bigger orders<small>weight 10</small></td><td class="r">5 / 5</td><td class="r">10</td></tr><tr><td>Two founders can run it<small>weight 5</small></td><td class="r">3 / 5</td><td class="r">3</td></tr><tr class="tot"><td>Total</td><td></td><td class="r">49</td></tr></table></div></details>
+  <p class="srcline">Sources: <a href="https://openthemagazine.com/business/indias-supplements-market-could-nearly-double-digital-first-brands-want-a-bigger-share-report">Open magazine, citing Redseer</a> · <a href="https://www.foodresearchlab.com/?p=72567">Food Research Lab, private label supplements (2026)</a> · <a href="https://risonutra.blogspot.com/2026/05/how-to-start-nutraceutical-brand-in.html">Riso, a supplement maker (Jun 2026)</a> · <a href="https://foodsure.co.in/blog/supplement-manufacturing-cost-in-india/">Foodsure, supplement costs</a> · <a href="https://www.foodresearchlab.com/consumer-market-research/gummy-supplements-market-india/">Food Research Lab, gummy supplements in India (2026)</a>. Read on 10 Dec 2026.</p>
+</section>
+<footer>Internal research for Déjà You. Product test skill version 2, used for a 22-type scan. Every design here is a proposal. Nothing has been made or tested. No supplier has been contacted.  10 Dec 2026.</footer>
+</main>
+</div><script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var inr=function(n){var r=Math.round(n);return (r<0?'−':'')+'₹'+Math.abs(r).toLocaleString('en-IN')};
+  function checklist(key,C){
+    var saved={};try{saved=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+    $('checks').innerHTML=C.map(function(c,i){return '<label class="check"><input type="checkbox" data-c="'+i+'"'+(saved[i]?' checked':'')+'><div><div class="t">'+(i+1)+'. '+c[0]+'</div><div class="d">'+c[1]+'</div></div></label>'}).join('');
+    $('checks').addEventListener('change',function(ev){var c=ev.target;if(!c.dataset)return;saved[c.dataset.c]=c.checked;try{localStorage.setItem(key,JSON.stringify(saved))}catch(err){}});
+  }
+  function nav(){
+    var links=[].slice.call(document.querySelectorAll('nav.toc a.p'));
+    var secs=[].slice.call(document.querySelectorAll('section.s'));
+    var N=links.length,toc=$('toc'),scrim=$('scrim'),btn=$('tbBtn');
+    function openToc(o){toc.classList.toggle('open',o);scrim.classList.toggle('open',o);btn.setAttribute('aria-expanded',o?'true':'false');}
+    btn.addEventListener('click',function(){openToc(!toc.classList.contains('open'))});
+    scrim.addEventListener('click',function(){openToc(false)});
+    $('tocClose').addEventListener('click',function(){openToc(false)});
+    document.addEventListener('keydown',function(ev){if(ev.key==='Escape')openToc(false)});
+    links.forEach(function(l){l.addEventListener('click',function(){openToc(false)})});
+    secs.forEach(function(s,i){var nx=links[i+1];if(!nx)return;var d=document.createElement('div');d.className='next';
+      d.innerHTML='<a href="'+nx.getAttribute('href')+'">Next: Part '+(i+2)+' · '+nx.querySelector('.t').textContent+' ↓</a>';s.appendChild(d);});
+    var cur=-1;
+    function setCur(i){if(i===cur)return;cur=i;links.forEach(function(l,j){l.classList.toggle('on',j===i)});
+      var name=links[i].querySelector('.t').textContent;$('tbPart').textContent='Part '+(i+1)+'/'+N;$('tbName').textContent=name;
+      $('tbNow').innerHTML='<b>Part '+(i+1)+'</b> of '+N+' · '+name;}
+    function onScroll(){var y=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
+      $('prog').style.width=(h>0?Math.min(100,y/h*100):0)+'%';var line=window.innerHeight*0.35,i=0;
+      secs.forEach(function(s,j){if(s.getBoundingClientRect().top<=line)i=j});setCur(i);}
+    window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);onScroll();
+  }
+
+  nav();
+})();
+</script>
+</body>
+</html>

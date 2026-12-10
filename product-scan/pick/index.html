@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The pick: a summer-proof setting mist</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:#2A1E17; --body:#4E3F36; --muted:#74625A; --light:#F7F3EE; --light2:#EFE6DC; --card:#FFFDF9;
+  --accent:#C8693A; --ink:#9E4A25; --soft:#FBEDE4; --blue:#2F5D7C; --bluesoft:#E3EDF4; --line:#DCCFC3;
+  --good:#2F6B4F; --goodsoft:#E3F1E9;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--light);color:var(--body);font:17px/1.6 Inter,Arial,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",Arial,sans-serif;color:var(--dark);line-height:1.15;margin:0}
+h1{font-size:44px}
+h2{font-size:32px;margin-bottom:6px}
+h3{font-size:21px;margin:22px 0 8px}
+p{margin:0 0 12px}
+b{color:var(--dark)}
+a{color:var(--ink)}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(247,243,238,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-in{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
+.tb-brand{font:700 16px "Space Grotesk",Arial,sans-serif;color:var(--dark);white-space:nowrap}
+.tb-brand span{color:var(--ink)}
+.tb-now{font-size:14px;color:var(--muted);white-space:nowrap}
+.tb-now b{color:var(--ink)}
+.tb-btn{display:none;align-items:center;gap:8px;font:600 14px Inter,Arial,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--dark);cursor:pointer;min-width:0;max-width:62vw}
+.tb-btn .tp{color:var(--ink);white-space:nowrap}
+.tb-btn .tn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb-btn .chev{flex:none;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translateY(-3px);margin-left:2px}
+.tb-prog{height:3px}
+.tb-prog div{height:100%;width:0;background:var(--accent)}
+/* layout */
+.wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;max-width:1180px;margin:0 auto;padding:36px 24px 80px}
+nav.toc{position:sticky;top:84px;align-self:start;font-size:14.5px;max-height:calc(100vh - 100px);overflow:auto}
+nav.toc .label{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 10px 10px}
+nav.toc .shead{display:none}
+nav.toc a{display:flex;align-items:center;gap:10px;padding:7px 10px;margin:1px 0;color:var(--body);text-decoration:none;border-radius:10px;line-height:1.3}
+nav.toc a .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--light2);color:var(--muted);font:700 12px "Space Grotesk",Arial,sans-serif;display:grid;place-items:center}
+nav.toc a:hover{background:var(--light2)}
+nav.toc a.on{background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--dark);font-weight:600}
+nav.toc a.on .n{background:var(--accent);color:#fff}
+.scrim{display:none}
+main{min-width:0;max-width:860px}
+td small{display:block;font-size:12.5px;color:var(--muted)}
+.next{display:flex;justify-content:flex-end;margin-top:18px}
+.next a{font-size:14.5px;font-weight:600;color:var(--ink);text-decoration:none;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--light)}
+.next a:hover{border-color:var(--accent)}
+.eyebrow{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:var(--ink);font-weight:600;margin-bottom:8px}
+header.top{margin-bottom:28px}
+header.top .sub{font-size:19px;color:var(--body);margin-top:12px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.pill{font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--body)}
+section.s{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 32px;margin:22px 0;scroll-margin-top:76px}
+.s .time{font-size:13px;color:var(--muted);margin-bottom:14px}
+.lead{font-size:20px;color:var(--dark);font-weight:500}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 6px}
+th{text-align:left;font-weight:600;color:var(--dark);border-bottom:2px solid var(--line);padding:9px 8px}
+td{border-bottom:1px solid var(--light2);padding:9px 8px;vertical-align:top}
+td.r,th.r{text-align:right;white-space:nowrap}
+tr.tot td{font-weight:700;color:var(--dark);background:var(--light)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+.card{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card .big{font-family:"Space Grotesk",Arial,sans-serif;font-size:34px;font-weight:700;color:var(--ink);line-height:1.1}
+.card .lbl{font-size:15px;color:var(--dark);font-weight:600;margin-top:6px}
+.card .note{font-size:13.5px;color:var(--muted);margin-top:6px}
+.call{border-radius:12px;padding:14px 18px;margin:16px 0;font-size:15.5px;border:1px solid}
+.call .t{font-weight:700;font-size:12.5px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:4px}
+.call.simple{background:var(--bluesoft);border-color:#C4D7E5}
+.call.simple .t{color:var(--blue)}
+.call.imp{background:var(--soft);border-color:#EBC3AA}
+.call.imp .t{color:var(--ink)}
+.call.good{background:var(--goodsoft);border-color:#BFDCCB}
+.call.good .t{color:var(--good)}
+details.maths{margin-top:16px;border:1px dashed var(--line);border-radius:12px;background:var(--light)}
+details.maths summary{cursor:pointer;padding:12px 16px;font-weight:600;color:var(--ink);list-style:none}
+details.maths summary::-webkit-details-marker{display:none}
+details.maths summary::before{content:"＋ ";}
+details.maths[open] summary::before{content:"－ ";}
+details.maths .in{padding:0 16px 14px;font-size:15px}
+.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0;color:var(--dark);overflow-x:auto;white-space:pre-wrap}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button.b{font:600 14px Inter,Arial,sans-serif;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--light);color:var(--dark);cursor:pointer}
+button.b:hover{border-color:var(--accent)}
+button.b.on{background:var(--dark);color:var(--light);border-color:var(--dark)}
+.panel{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:10px}
+/* funnel */
+.funnel{display:flex;gap:8px;align-items:stretch;margin:14px 0}
+.fstep{flex:1;background:var(--light);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.fstep .n{font-family:"Space Grotesk",Arial,sans-serif;font-size:30px;font-weight:700;color:var(--dark)}
+.fstep .l{font-size:13.5px;color:var(--body)}
+.fstep .p{font-size:13px;color:var(--ink);font-weight:600;margin-top:4px}
+.farrow{align-self:center;color:var(--muted);font-size:20px}
+/* chart */
+.chart{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;align-items:end;height:220px;margin-top:10px;border-bottom:2px solid var(--line)}
+.col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;cursor:pointer;border-radius:8px 8px 0 0;padding-top:4px}
+.col:hover{background:var(--light2)}
+.col.sel{background:var(--light2)}
+.bars{display:flex;gap:3px;align-items:flex-end;width:100%;justify-content:center}
+.bar{width:42%;border-radius:4px 4px 0 0;min-height:2px}
+.bar.sp{background:var(--blue)}
+.bar.or{background:var(--accent)}
+.mlabels{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;font-size:12px;color:var(--muted);text-align:center;margin-top:6px}
+.legend{display:flex;gap:16px;font-size:13.5px;margin-top:8px;color:var(--body)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.kv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0}
+.kv > div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px}
+.kv .k{font-size:12.5px;color:var(--muted)}
+.kv .v{font-family:"Space Grotesk",Arial,sans-serif;font-size:21px;font-weight:700;color:var(--dark)}
+/* hbar */
+.hrow{display:grid;grid-template-columns:220px minmax(0,1fr) 92px;gap:10px;align-items:center;margin:7px 0;font-size:14.5px}
+.htrack{background:var(--light2);border-radius:6px;height:22px;overflow:hidden}
+.hfill{height:100%;background:var(--accent);border-radius:6px}
+.hfill.blue{background:var(--blue)}
+.hval{text-align:right;font-weight:600;color:var(--dark)}
+/* chips */
+.seq{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
+.chip{font-family:"Space Grotesk",Arial,sans-serif;font-weight:700;font-size:22px;background:var(--light);border:1px solid var(--line);border-radius:10px;padding:8px 14px;color:var(--dark)}
+.chip small{display:block;font:500 11.5px Inter,Arial,sans-serif;color:var(--muted)}
+.chip.hot{border-color:var(--accent);color:var(--ink);background:var(--soft)}
+.to{color:var(--muted)}
+/* calculator */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.ctl{margin:10px 0}
+.ctl label{display:flex;justify-content:space-between;font-size:14.5px;font-weight:600;color:var(--dark)}
+.ctl input[type=range]{width:100%;accent-color:var(--accent)}
+select{font:15px Inter,Arial,sans-serif;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);width:100%}
+.res{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px}
+.res .row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--light2);font-size:15px}
+.res .row:last-child{border-bottom:none}
+.res .row b{font-family:"Space Grotesk",Arial,sans-serif}
+.verdict{margin-top:12px;font-weight:700;font-size:16px;padding:10px 12px;border-radius:10px}
+.verdict.bad{background:var(--soft);color:var(--ink)}
+.verdict.ok{background:var(--goodsoft);color:var(--good)}
+/* dots */
+.dots{display:grid;grid-template-columns:repeat(20,14px);gap:6px;margin:14px 0}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--line)}
+.dot.one{background:var(--accent)}
+.dot.two{background:var(--blue)}
+/* tags */
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.tag{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--light);border:1px solid var(--line);color:var(--dark)}
+.tag.good{background:var(--soft);border-color:var(--accent);font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+/* quiz */
+.q{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.q .opts{display:grid;gap:8px;margin-top:8px}
+.q button.o{text-align:left;font:15px Inter,Arial,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--dark)}
+.q button.o.right{background:var(--goodsoft);border-color:var(--good)}
+.q button.o.wrong{background:var(--soft);border-color:var(--accent)}
+.q .why{display:none;margin-top:10px;font-size:14.5px}
+.q.done .why{display:block}
+/* checklist */
+.check{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--light2)}
+.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--accent)}
+.check .t{font-weight:600;color:var(--dark)}
+.check .d{font-size:14.5px}
+footer{font-size:13px;color:var(--muted);margin-top:30px}
+@media (max-width:1000px){
+  .tb-in{padding:8px 16px;min-height:54px}
+  .tb-now{display:none}
+  .tb-btn{display:flex}
+  .wrap{grid-template-columns:1fr;gap:0;padding:24px 16px 60px}
+  nav.toc{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:70;max-height:82vh;background:var(--card);border-radius:20px 20px 0 0;padding:8px 12px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -12px 40px rgba(42,30,23,.18);transform:translateY(105%);visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s;font-size:16px}
+  nav.toc.open{transform:none;visibility:visible;transition:transform .25s ease}
+  nav.toc .label{display:none}
+  nav.toc .shead{display:flex;justify-content:space-between;align-items:center;padding:10px 8px 10px 10px;position:sticky;top:-8px;background:var(--card)}
+  nav.toc .shead b{font:700 18px "Space Grotesk",Arial,sans-serif}
+  nav.toc .shead button{font:600 14px Inter,Arial,sans-serif;border:1px solid var(--line);background:var(--light);border-radius:999px;padding:7px 14px;color:var(--dark);cursor:pointer}
+  nav.toc a{padding:11px 10px}
+  .scrim{display:block;position:fixed;inset:0;z-index:60;background:rgba(42,30,23,.4);opacity:0;pointer-events:none;transition:opacity .2s}
+  .scrim.open{opacity:1;pointer-events:auto}
+  h1{font-size:32px} h2{font-size:25px}
+  section.s{padding:22px 18px}
+  .cards,.kv{grid-template-columns:1fr 1fr}
+  .calc,.two{grid-template-columns:1fr}
+  .hrow{grid-template-columns:120px minmax(0,1fr) 70px;font-size:13px}
+  .funnel{flex-wrap:wrap}.farrow{display:none}.fstep{flex:1 1 40%}
+  .chart{gap:3px}.mlabels{gap:3px;font-size:10px}
+  .dots{grid-template-columns:repeat(15,14px)}
+}
+@media (max-width:600px){
+  .cards{grid-template-columns:1fr}
+  h1{font-size:29px} header.top .sub{font-size:17px}
+  .tb-brand{font-size:15px}
+  .meta{gap:6px}.pill{font-size:12.5px;padding:4px 10px}
+  section.s{padding:20px 16px;margin:16px 0}
+  .lead{font-size:18px}
+  .card .big{font-size:30px}
+  table{font-size:13.5px} th,td{padding:8px 5px}
+  .mlabels{font-size:9.5px;gap:3px}.mlabels .yr{display:none}.mlabels .yr.keep{display:inline}
+  .chip{font-size:17px;padding:6px 10px}.seq{gap:6px}
+}
+
+/* makers */
+.maker{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.mh{display:flex;gap:12px;align-items:center}
+.mh b{font:700 19px "Space Grotesk",Arial,sans-serif;color:var(--dark)}
+.mn{flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font:700 14px "Space Grotesk",Arial,sans-serif;display:grid;place-items:center}
+.ml{font-size:13.5px;color:var(--muted)}
+.mf,.mc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-size:14.5px}
+.mf div,.mc div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.mc{margin-top:8px}
+.mc div{border-color:#EBC3AA;background:var(--soft)}
+.mf span,.mc span{display:block;font-size:12px;color:var(--muted)}
+@media (max-width:600px){.budget{font-size:12.5px}.budget td.r,.budget th.r{white-space:normal}.mf,.mc{grid-template-columns:1fr}.kv{grid-template-columns:1fr !important}}
+
+.sitenav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.sitenav a{font-size:14px;font-weight:600;text-decoration:none;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--dark)}
+.sitenav a.here{background:var(--dark);color:var(--light);border-color:var(--dark)}
+.sitenav a:hover{border-color:var(--accent)}
+.lbrow{display:grid;grid-template-columns:28px minmax(0,1.5fr) minmax(0,1fr) 44px;gap:10px;align-items:center;padding:10px 8px;border-bottom:1px solid var(--light2);text-decoration:none;color:var(--body);font-size:14.5px}
+.lbrow:hover{background:var(--light)}
+.lbrow .rk{font:700 13px "Space Grotesk",Arial,sans-serif;color:var(--muted)}
+.lbrow .nm{font-weight:600;color:var(--dark);line-height:1.3}
+.lbrow .nm small{display:block;color:var(--muted);font-size:12.5px;font-weight:400;margin-top:2px}
+.lbrow .tt{font:700 19px "Space Grotesk",Arial,sans-serif;color:var(--dark);text-align:right}
+.lbrow.pick{background:var(--soft);border:1px solid var(--accent);border-radius:12px}
+.lbrow.pick .tt{color:var(--ink)}
+.gchip{display:inline-block;font-size:11.5px;font-weight:600;border-radius:999px;padding:1px 8px;margin:4px 4px 0 0;border:1px solid;line-height:1.5}
+.g-pass{background:var(--goodsoft);color:var(--good);border-color:#BFDCCB}
+.g-fail{background:var(--soft);color:var(--ink);border-color:#EBC3AA}
+.g-open{background:var(--light2);color:var(--muted);border-color:var(--line)}
+.g-flag{background:var(--bluesoft);color:var(--blue);border-color:#C4D7E5}
+.cathead{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.sc{flex:none;text-align:right;font:700 34px "Space Grotesk",Arial,sans-serif;color:var(--ink);line-height:1}
+.sc small{display:block;font:500 12px Inter,Arial,sans-serif;color:var(--muted);margin-top:4px}
+.vline{font-size:18px;font-weight:600;color:var(--dark);margin:10px 0 6px}
+ul.tight{margin:8px 0 8px;padding-left:20px} ul.tight li{margin:4px 0}
+.srcline{font-size:13.5px;color:var(--muted);margin-top:10px}
+.stage{display:grid;grid-template-columns:150px minmax(0,1fr) 84px;gap:10px;align-items:center;margin:8px 0;font-size:14.5px}
+.stage .bar{height:24px;border-radius:6px;background:var(--accent)}
+.stage .bar.b2{background:var(--blue)} .stage .bar.b3{background:var(--good)} .stage .bar.b4{background:#B58A2B} .stage .bar.b5{background:var(--line)}
+.stage b{font-family:"Space Grotesk",Arial,sans-serif}
+.big-link{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none;background:var(--dark);color:var(--light);padding:11px 18px;border-radius:999px}
+.big-link:hover{background:var(--ink)}
+.round{border-left:4px solid var(--accent);padding:4px 0 4px 16px;margin:16px 0}
+.round h3{margin:0 0 4px}
+.fresh{font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 8px;border:1px solid;white-space:nowrap}
+@media (max-width:1000px){.stage{grid-template-columns:110px minmax(0,1fr) 74px;font-size:13px}}
+@media (max-width:600px){
+ .lbrow{grid-template-columns:22px minmax(0,1fr) 40px;font-size:13.5px}
+ .lbrow .htrack{display:none}
+ .sc{font-size:28px}
+ .sitenav a{font-size:13px;padding:6px 11px}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="tb-in"><div class="tb-brand">The pick <span>· setting mist</span></div><div class="tb-now" id="tbNow"><b>Part 1</b></div><button class="tb-btn" id="tbBtn" aria-expanded="false" aria-controls="toc"><span class="tp" id="tbPart">Part 1</span><span class="tn" id="tbName">The answer</span><span class="chev"></span></button></div><div class="tb-prog"><div id="prog"></div></div></div>
+<div class="scrim" id="scrim"></div>
+<div class="wrap"><nav class="toc" id="toc" aria-label="Parts of this page"><div class="shead"><b>All parts</b><button type="button" id="tocClose">Close</button></div><div class="label">On this page</div><a class="p" href="#answer"><span class="n">1</span><span class="t">The answer</span></a><a class="p" href="#design"><span class="n">2</span><span class="t">What it is</span></a><a class="p" href="#problem"><span class="n">3</span><span class="t">The problem</span></a><a class="p" href="#how"><span class="n">4</span><span class="t">How a fixer works</span></a><a class="p" href="#who"><span class="n">5</span><span class="t">Who sells it</span></a><a class="p" href="#us"><span class="n">6</span><span class="t">Why us</span></a><a class="p" href="#make"><span class="n">7</span><span class="t">How to make it</span></a><a class="p" href="#money"><span class="n">8</span><span class="t">The money (try it)</span></a><a class="p" href="#budget"><span class="n">9</span><span class="t">Budget</span></a><a class="p" href="#test"><span class="n">10</span><span class="t">Proof test and 14 weeks</span></a><a class="p" href="#score"><span class="n">11</span><span class="t">Scorecard</span></a><a class="p" href="#risks"><span class="n">12</span><span class="t">Risks</span></a><a class="p" href="#next"><span class="n">13</span><span class="t">What we do next</span></a><a class="p" href="#sources"><span class="n">14</span><span class="t">Sources</span></a><div class="label" style="margin-top:18px;display:block">All five pages</div><a href="../" style="padding-left:10px"><span class="t">1 · The answer</span></a><a href="../pick/" style="padding-left:10px"><span class="t" style="font-weight:700;color:var(--ink)">2 · The pick</span></a><a href="../skincare/" style="padding-left:10px"><span class="t">3 · Skincare scan</span></a><a href="../outside/" style="padding-left:10px"><span class="t">4 · Outside skincare</span></a><a href="../problems/" style="padding-left:10px"><span class="t">5 · What buyers complain about</span></a></nav><main>
+<header class="top"><div class="eyebrow">Déjà You · new product scan</div><h1>The pick: a setting mist that survives an Indian summer</h1><p class="sub">The full plan for the one product we would make with ₹2.5 lakh. Same steps as every other product test.</p><div class="meta"><span class="pill">About 10 minutes to read</span><span class="pill">Checked on 10 Dec 2026</span><span class="pill">Score 71 / 100</span></div><div class="sitenav"><a href="../">1 · The answer</a><a href="../pick/" class="here">2 · The pick</a><a href="../skincare/">3 · Skincare scan</a><a href="../outside/">4 · Outside skincare</a><a href="../problems/">5 · What buyers complain about</a></div><div class="call simple"><div class="t">The idea, in two lines</div>A makeup setting mist in our 60 ml bottle, at ₹399, on sale by March 2027. It must hold makeup through heat and sweat better than the ₹254 bestseller, and we must be able to show that on video.</div></header>
+<!-- 1 -->
+<section class="s" id="answer">
+  <div class="eyebrow">Part 1</div>
+  <h2>The answer in one line</h2>
+  <p class="lead"><b>71 / 100: test now, in two gated steps.</b> A setting mist that holds makeup through an Indian summer, at ₹399, with a filmed test as its proof.</p>
+  <div class="cards">
+    <div class="card"><div class="big">1.15 lakh</div><div class="lbl">ratings on the top-selling fixer on Nykaa</div><div class="note">Swiss Beauty, ₹254. People already buy this.</div></div>
+    <div class="card"><div class="big">4 to 6 hrs</div><div class="lbl">is how long ₹250 fixers hold, in buyers' own words</div><div class="note">A few dated reviews. We could not count them.</div></div>
+    <div class="card"><div class="big">₹559+</div><div class="lbl">is where the "36 hour, sweat-proof" claim starts</div><div class="note">L'Oréal, #1 bestseller. Our room is under it.</div></div>
+  </div>
+  <div class="call imp"><div class="t">The one thing that could kill it</div>Our sample does not beat a ₹254 Swiss Beauty in a sweat test. Then we are a me-too at a higher price, under a giant's claim.</div>
+  <div class="call simple"><div class="t">How sure are we?</div>Medium on demand. Low on our formula, cost and dates until a maker replies. Nothing here has been made or tested.</div>
+</section>
+<!-- 2 -->
+<section class="s" id="design">
+  <div class="eyebrow">Part 2</div>
+  <h2>What it is</h2>
+  <p class="lead">A sister to Aura Shot. Aura Shot adds glow at 2 pm. This one locks makeup in the morning. This is a proposal, not a tested product.</p>
+  
+  <div class="panel" style="text-align:center;padding:14px">
+    <svg viewBox="0 0 640 240" role="img" aria-label="A mist bottle with three design points" style="width:100%;max-width:640px;height:auto">
+      <g font-family="Inter,Arial,sans-serif" font-size="13" fill="#6B5F58">
+        <rect x="92" y="70" width="70" height="140" rx="14" fill="#F3D9C9" stroke="#C7673A" stroke-width="2"/>
+        <rect x="112" y="44" width="30" height="26" rx="4" fill="#C7673A"/>
+        <rect x="104" y="30" width="46" height="16" rx="5" fill="#A8502A"/>
+        <g stroke="#B9ADA4" stroke-width="1.5" stroke-linecap="round"><line x1="154" y1="36" x2="176" y2="28"/><line x1="154" y1="40" x2="178" y2="40"/><line x1="154" y1="44" x2="176" y2="52"/></g>
+        <text x="127" y="128" text-anchor="middle" font-weight="700" fill="#A8502A" font-size="14">SET</text>
+        <text x="127" y="146" text-anchor="middle" fill="#A8502A" font-size="11">60 ml</text>
+        <line x1="186" y1="40" x2="246" y2="40" stroke="#B9ADA4" stroke-dasharray="4 3"/>
+        <text x="254" y="36" font-weight="700" fill="#2A1D17">1. A finer mist</text>
+        <text x="254" y="54">A better pump. No big drops. Easy to press.</text>
+        <line x1="166" y1="126" x2="246" y2="112" stroke="#B9ADA4" stroke-dasharray="4 3"/>
+        <text x="254" y="108" font-weight="700" fill="#2A1D17">2. It holds, because of what is in it</text>
+        <text x="254" y="126">A film former in the first four ingredients. Not a glow water.</text>
+        <line x1="166" y1="186" x2="246" y2="184" stroke="#B9ADA4" stroke-dasharray="4 3"/>
+        <text x="254" y="180" font-weight="700" fill="#2A1D17">3. Proof you can watch</text>
+        <text x="254" y="198">Our own filmed test: heat, sweat, tissue, clock.</text>
+      </g>
+    </svg>
+  </div>
+  <table>
+    <tr><th>Choice</th><th>What we do</th><th>Why</th></tr>
+    <tr><td><b>Formula</b></td><td>A "shielding" fixer: PVP or an acrylates film former high in the list. A light glow finish, not matte.</td><td>Only this kind resists sweat. Our buyers liked glow.</td></tr>
+    <tr><td><b>Pump</b></td><td>A finer mist pump than Aura Shot's.</td><td>Buyers called ours hard to press and uneven.</td></tr>
+    <tr><td><b>Size and price</b></td><td>60 ml at ₹399. The same bottle as Aura Shot if the maker agrees.</td><td>Above the ₹228 to 351 mass fixers. Under L'Oréal.</td></tr>
+    <tr><td><b>Proof</b></td><td>Our own filmed wear test, with the people, heat and hours written down.</td><td>It is the claim and the first ad.</td></tr>
+    <tr><td><b>No SPF</b></td><td>No sun claim at all.</td><td>No ₹1.5 lakh test. No clash with "SPF never leads".</td></tr>
+  </table>
+  <div class="call simple"><div class="t">Name and look</div>Not chosen. That is Himani's call. "SET" in the drawing is a placeholder.</div>
+</section>
+<!-- 3 -->
+<section class="s" id="problem">
+  <div class="eyebrow">Part 3</div>
+  <h2>The problem</h2>
+  <p class="lead">Makeup slides off in heat and sweat. Cheap fixers help for a few hours.</p>
+  <table>
+    <tr><th>What we found</th><th>Date</th><th>Source</th></tr>
+    <tr><td>A fixer is "the single most important step" in a monsoon makeup routine.</td><td>16 Jul 2026</td><td><a href="https://luxe.outlookindia.com/fashion-beauty/beauty/how-to-make-your-makeup-last-through-the-monsoon">Outlook Luxe, monsoon makeup (16 Jul 2026)</a></td></tr>
+    <tr><td>Sweat from humidity is "one major concern" for makeup users in India.</td><td>Feb 2025</td><td><a href="https://www.nykaa.com/beauty-blog/nykaa-top-50-sweat-proof-essentials">Nykaa Beauty Book, sweat-proof essentials (Feb 2025)</a></td></tr>
+    <tr><td>A MARS buyer: good for daily use, but it does not make makeup waterproof.</td><td>26 Sep 2026</td><td><a href="https://www.nykaa.com/mars-seal-the-deal-makeup-fixer/reviews/5855789">Nykaa reviews, MARS fixer</a></td></tr>
+    <tr><td>A Swiss Beauty buyer: it sets makeup for 5 to 6 hours.</td><td>Oct 2025</td><td><a href="https://www.nykaa.com/swiss-beauty-round-the-clock-makeup-setting-spray/reviews/7852031">Nykaa reviews, Swiss Beauty Round The Clock</a></td></tr>
+    <tr><td>A Blue Heaven buyer: holds in winter, not as long in summer. 3 of 20 shown reviews dislike the smell.</td><td>2022 to 2024</td><td><a href="https://www.nykaa.com/blue-heaven-long-lasting-makeup-fixer/reviews/3671227">Nykaa reviews, Blue Heaven fixer</a></td></tr>
+    <tr><td>A Renee buyer: the nozzle sprays big drops.</td><td>Not shown</td><td><a href="https://nykaa.com/renee-cosmetics-makeup-fix-setting-spray/reviews/8100016">Nykaa reviews, Renee fixer</a></td></tr>
+    <tr><td>SUGAR, MARS and Maybelline all publish "sweat-proof for Indian summer" guides.</td><td>2026</td><td><a href="https://www.sugarcosmetics.com/blogs/the-sugar-dairies/sweat-proof-makeup-indian-summer-no-melt-edit-2026">SUGAR Cosmetics blog, sweat-proof makeup for Indian summer (2026, a brand page)</a></td></tr>
+  </table>
+  <div class="call imp"><div class="t">The gap in this proof</div>We could not count 1 to 3 star reviews, and we could not read Reddit. These are single reviews and brand pages. Step 1 of the plan tests the problem for real.</div>
+</section>
+<!-- 4 -->
+<section class="s" id="how">
+  <div class="eyebrow">Part 4</div>
+  <h2>How a fixer works</h2>
+  <p class="lead">There are two kinds. Only one holds makeup.</p>
+  <table>
+    <tr><th>Kind</th><th>What is in it</th><th>What it does</th></tr>
+    <tr><td><b>Shielding</b></td><td>A polymer in the first four ingredients. Most often PVP or an AMP-acrylates copolymer.</td><td>Leaves a thin film. Shields against sweat and rubbing.</td></tr>
+    <tr><td><b>Blending only</b></td><td>Water, glycerin, plant waters. No film former.</td><td>Makes powder look less dry. Does not hold.</td></tr>
+  </table>
+  <p>A cosmetic chemist explains the two kinds here: <a href="https://labmuffin.com/make-setting-sprays-work-guide/">Lab Muffin Beauty Science, how setting sprays work</a>. A brand guide says the same about humid weather: <a href="https://www.lauramercier.com/blogs/art-of-living-flawlessly/the-expert-s-2026-guide-to-setting-sprays-for-hot-humid-weather">Laura Mercier, setting sprays for hot humid weather (18 Jun 2026, a brand page)</a>.</p>
+  <div class="call simple"><div class="t">What this means for us</div>Aura Shot is a glow mist. It is the second kind. So we cannot relabel it. This needs a new formula, and the maker must show us the ingredient list.</div>
+  <table>
+    <tr><th>✅ Safe to say</th><th>❌ Never say</th></tr>
+    <tr><td>Helps makeup last longer<br>Fine mist<br>"In our test on N people at X°C, makeup stayed Y hours" (only with our written record)<br>Alcohol-free (only if true)</td><td>36 hours, or any hours we did not test<br>Waterproof, sweat-proof, transfer-proof as flat facts<br>Dermatologically tested, without a test<br>Does not clog pores, without a test<br>Any SPF or sun claim</td></tr>
+  </table>
+</section>
+<!-- 5 -->
+<section class="s" id="who">
+  <div class="eyebrow">Part 5</div>
+  <h2>Who sells it, and at what price</h2>
+  <p class="lead">Mass fixers sit at ₹228 to 351. Then there is a thin band up to L'Oréal.</p>
+  <div id="pbars"></div>
+  <table>
+    <tr><th>Tier</th><th>Who</th><th>What it tells us</th></tr>
+    <tr><td><b>Mass, ₹228 to 351</b></td><td>Swiss Beauty, Faces Canada, Insight, MARS</td><td>Lakh-level ratings. Buyers accept 4 to 6 hours.</td></tr>
+    <tr><td><b>Middle, ₹400 to 800</b></td><td>Recode ₹629. L'Oréal ₹559 to 799. Nykaa's own ₹419.</td><td>L'Oréal became #1 here with a strong claim. So claims win in this band.</td></tr>
+    <tr><td><b>Top, ₹1,000+</b></td><td>PAC, NYX, e.l.f., Urban Decay, Charlotte Tilbury</td><td>Charlotte Tilbury has 13,577 ratings at ₹4,150. Some buyers pay a lot for hold.</td></tr>
+  </table>
+  <p class="srcline">Sources: <a href="https://www.nykaa.com/best-selling-products/setting-spray/6761">Nykaa bestsellers, setting spray</a> · <a href="https://www.nykaa.com/l-oreal-paris-infaillible-3-second-setting-mist/p/18950086">Nykaa, L'Oreal 3-Second Setting Mist</a> · <a href="https://www.lorealparis.co.in/infallible/infaillible-3-second-setting-mist">L'Oreal Paris India, product page</a>. Read on 10 Dec 2026.</p>
+  <p style="font-size:14px;color:var(--muted)">L'Oréal's price and rating count differ between its Nykaa listings. We show its main listing. Sale prices change often.</p>
+</section>
+<!-- 6 -->
+<section class="s" id="us">
+  <div class="eyebrow">Part 6</div>
+  <h2>Why us</h2>
+  <table>
+    <tr><th>What we have</th><th>How it helps</th></tr>
+    <tr><td><b>Buyers who liked glow, and a mist over makeup</b></td><td>A fixer is that habit, used every makeup day.</td></tr>
+    <tr><td><b>A maker and a bottle for mists</b></td><td>No tooling. No new format to learn.</td></tr>
+    <tr><td><b>A known flaw to fix</b></td><td>The pump. Fixing it is a visible upgrade.</td></tr>
+    <tr><td><b>A live Amazon account</b></td><td>We can list where people search "makeup fixer".</td></tr>
+    <tr><td><b>Creator reels that sold before</b></td><td>157 of our 174 ad sales came from creator reels and one simple image.</td></tr>
+  </table>
+  <div class="call imp"><div class="t">How easy is it to copy?</div>Easy. The formula type is common and the test can be re-filmed by anyone. Our edge is small: being the fixer with a filmed Indian-summer test at ₹399.</div>
+</section>
+<!-- 7 -->
+<section class="s" id="make">
+  <div class="eyebrow">Part 7</div>
+  <h2>How to make it</h2>
+  <p class="lead">Made in India, at a licensed maker, from a stock fixer formula. No import.</p>
+  <table>
+    <tr><th>Point</th><th>What the rules and listings say</th></tr>
+    <tr><td><b>Licence</b></td><td>The maker holds the state licence. A brand can use another licensee's site ("loan licence"). A new brand is not a "new cosmetic"; that term means a new ingredient.</td></tr>
+    <tr><td><b>Import</b></td><td>Imported cosmetics need central registration. Our earlier research found 6 to 9 months. So no import.</td></tr>
+    <tr><td><b>Cost</b></td><td>Listings: fixer ₹42 to 90 for 100 ml. Normal mist pump ₹2 to 5. A premium one about ₹15. We assume ₹90 a bottle.</td></tr>
+    <tr><td><b>Time</b></td><td>One maker lists 3 to 4 weeks for mists. Not a quote.</td></tr>
+  </table>
+  <p class="srcline">Sources: <a href="https://www.legitquest.com/act/cosmetics-rules-2020/C42B">Cosmetics Rules 2020 (text)</a> · <a href="https://cdsco.gov.in/opencms/en/Cosmetics/cosmetics/">CDSCO, cosmetics</a> · <a href="https://m.indiamart.com/impcat/makeup-fixer.html">IndiaMART, makeup fixer listings</a> · <a href="https://m.indiamart.com/packinfinity-solutions/fine-mist-sprayers.html">IndiaMART, fine mist sprayers</a> · <a href="https://www.lakmeindia.com/products/lakme-vitc-superglow-skin-perfecting-makeup-fixer">Lakme India, makeup fixer page</a> · <a href="https://xirancosmetics.com/10-private-label-setting-spray-manufacturers/">Xiran Cosmetics blog, setting spray makers</a>. Read on 10 Dec 2026.</p>
+  <h3>Who to ask</h3>
+  <div id="makerbox"></div>
+  <h3>The 7 questions to send</h3>
+  <ol style="padding-left:20px">
+    <li>Do you have a fixer with PVP or an acrylates film former in the first four ingredients? Please send the ingredient list.</li>
+    <li>With alcohol or without? What does each do to hold, feel and courier rules?</li>
+    <li>What is the smallest batch in our 60 ml bottle? Price per filled bottle at 1,000 and at 2,000?</li>
+    <li>Can you fit a finer mist pump? Which one, and what does it add?</li>
+    <li>Samples: how many versions, how soon, any fee?</li>
+    <li>Shelf-life check with our bottle and pump: time and cost?</li>
+    <li>Days from order to dispatch? Which licence number goes on the label?</li>
+  </ol>
+  <p style="font-size:14px;color:var(--muted)">Nobody has been contacted. Yash or Himani send these.</p>
+</section>
+<!-- 8 -->
+<section class="s" id="money">
+  <div class="eyebrow">Part 8</div>
+  <h2>The money: try it yourself</h2>
+  <p class="lead">With no ads, a bottle makes money. With our real ad cost, it loses about ₹1,900.</p>
+  <div class="calc">
+    <div>
+      <div class="ctl"><label><span>Price of one 60 ml bottle (incl. GST)</span><span id="vprice"></span></label><input type="range" id="cprice" min="299" max="599" step="10" value="399"></div>
+      <div class="ctl"><label><span>Cost per bottle, filled and boxed (our guess)</span><span id="vcost"></span></label><input type="range" id="ccost" min="60" max="150" step="5" value="90"></div>
+      <div class="ctl"><label><span>How it is sold</span></label><select id="cmode"><option value="addon">Added to an Aura Shot order (no extra shipping, no ads)</option><option value="alone">Alone, no ads (shipping ₹125)</option><option value="ads">Alone, through ads (shipping ₹125 + ads ₹2,048)</option></select></div>
+    </div>
+    <div class="res" id="cres"></div>
+  </div>
+  <details class="maths"><summary>Show the maths</summary><div class="in">
+    <div class="f">Earned = price ÷ 1.18 (GST) − cost per bottle − shipping − ads</div>
+    Shipping ₹125 and ads ₹2,048 are our own past numbers. Cost ₹90 is our guess from listings. Marketplace fees are not included. A 60 ml bottle at about 0.8 ml a use gives about 75 uses, so 2 to 3 months for a daily user (our estimate).
+  </div></details>
+</section>
+<!-- 9 -->
+<section class="s" id="budget">
+  <div class="eyebrow">Part 9</div>
+  <h2>Budget: ₹2.5 lakh in four steps</h2>
+  <p class="lead">Every line is our estimate. No quotes yet.</p>
+  <div class="stage"><div><b>1 · Prove it</b><br><small style="color:var(--muted)">by 15 Jan</small></div><div class="htrack" style="height:24px"><div class="bar " style="width:21%"></div></div><div class="hval">₹20,000</div></div><div class="stage"><div><b>2 · Get ready</b><br><small style="color:var(--muted)">by 7 Feb</small></div><div class="htrack" style="height:24px"><div class="bar b2" style="width:58%"></div></div><div class="hval">₹55,000</div></div><div class="stage"><div><b>3 · First batch</b><br><small style="color:var(--muted)">order on 7 Feb</small></div><div class="htrack" style="height:24px"><div class="bar b3" style="width:100%"></div></div><div class="hval">₹95,000</div></div><div class="stage"><div><b>4 · Launch</b><br><small style="color:var(--muted)">March</small></div><div class="htrack" style="height:24px"><div class="bar b4" style="width:42%"></div></div><div class="hval">₹40,000</div></div><div class="stage"><div><b>Kept back</b><br><small style="color:var(--muted)">reserve</small></div><div class="htrack" style="height:24px"><div class="bar b5" style="width:42%"></div></div><div class="hval">₹40,000</div></div>
+  <table class="budget">
+    <tr><th>Step</th><th>Lines</th><th class="r">About</th></tr>
+    <tr><td><b>1 · Prove it</b></td><td>Six fixers ₹3,500. Test makeup, tissues, a heat and humidity meter ₹2,500. Maker samples and courier ₹5,000. Pump samples ₹1,000. Blotting sheet sample lot ₹5,000. Spare ₹3,000.</td><td class="r">₹20,000</td></tr>
+    <tr><td><b>2 · Get ready</b></td><td>Shelf-life check with our bottle ₹15,000. Skin patch test on 24 to 30 people ₹30,000. Label and box artwork ₹10,000.</td><td class="r">₹55,000</td></tr>
+    <tr><td><b>3 · First batch</b></td><td>1,000 bottles at ₹90. Freight ₹5,000.</td><td class="r">₹95,000</td></tr>
+    <tr><td><b>4 · Launch</b></td><td>Three paid creator reels at ₹8,000. Product and courier for 12 more creators ₹8,000. One shoot ₹8,000.</td><td class="r">₹40,000</td></tr>
+    <tr><td><b>Kept back</b></td><td>For a second sample round, a price surprise, or returns.</td><td class="r">₹40,000</td></tr>
+    <tr class="tot"><td>Total</td><td></td><td class="r">₹2,50,000</td></tr>
+  </table>
+  <div class="call imp"><div class="t">Not in this budget</div>A second batch. Cold ads. Marketplace fees. A trademark. A higher minimum order: at 2,000 bottles step 3 becomes about ₹1.85 lakh and the plan no longer fits.</div>
+</section>
+<!-- 10 -->
+<section class="s" id="test">
+  <div class="eyebrow">Part 10</div>
+  <h2>The proof test and the 14 weeks to March</h2>
+  <p class="lead">First test the fixers people buy today. Then test our samples the same way.</p>
+  <table>
+    <tr><th>Step</th><th>What we do</th></tr>
+    <tr><td><b>Who</b></td><td>8 women, mixed skin types. The same base makeup on each.</td></tr>
+    <tr><td><b>What</b></td><td>Swiss Beauty ₹254, Faces Canada ₹300, MARS ₹286, Recode ₹629, L'Oréal ₹679, PAC ₹1,195. Later, our samples.</td></tr>
+    <tr><td><b>How</b></td><td>One product on each half of the face. 40 minutes of exercise. Then a normal day. Photos at 0, 2, 4, 6 and 8 hours in the same light. A tissue press at 4 and 8 hours. Write down the room heat and humidity. Film it.</td></tr>
+    <tr><td><b>Note</b></td><td>December is not summer. Run it again in real heat in March before we print any number.</td></tr>
+  </table>
+  <div class="two">
+    <div class="call good" style="margin:0"><div class="t">Pass for our sample (proposal)</div>Less makeup on the tissue than Swiss Beauty at 6 hours, on at least 6 of 8 people. No sting. No white flecks. No big drops.</div>
+    <div class="call imp" style="margin:0"><div class="t">Kill rule (proposal)</div>After two sample rounds, no sample passes: stop on 15 Jan.</div>
+  </div>
+  <h3>14 weeks</h3>
+  <table>
+    <tr><th>When</th><th>What happens</th><th>Who</th></tr>
+    <tr><td><b>11 to 17 Dec</b></td><td>Send the 7 questions. Order six fixers. Send the 5-question poll.</td><td>Yash, Himani</td></tr>
+    <tr><td><b>18 to 31 Dec</b></td><td>Run the test on the six fixers. Brief the maker with the result.</td><td>Himani films, Yash records</td></tr>
+    <tr><td><b>1 to 14 Jan</b></td><td>Maker samples arrive. Test them the same way.</td><td>Both</td></tr>
+    <tr><td><b>15 Jan</b></td><td><b>Gate 1.</b> A sample passes, and the batch fits the money? Go or stop.</td><td>Both</td></tr>
+    <tr><td><b>15 Jan to 6 Feb</b></td><td>Final formula. Shelf-life and patch tests start. Label copy.</td><td>Maker, Himani</td></tr>
+    <tr><td><b>7 Feb</b></td><td><b>Gate 2.</b> Order the batch.</td><td>Yash</td></tr>
+    <tr><td><b>8 Feb to 7 Mar</b></td><td>Production. Shoot the launch reel from the test.</td><td>Maker, Himani</td></tr>
+    <tr><td><b>8 to 20 Mar</b></td><td>Stock lands. List on the site and Amazon. Tell buyers, followers and creators.</td><td>Both</td></tr>
+  </table>
+  <p style="font-size:14px;color:var(--muted)">There is no slack. One slipped week moves the launch to April.</p>
+</section>
+<!-- 11 -->
+<section class="s" id="score">
+  <div class="eyebrow">Part 11</div>
+  <h2>Scorecard: 71 / 100</h2>
+  <p class="lead">Strong demand and a proof you can film. Weak difference and weak repeat.</p>
+  <table><tr><th>Metric</th><th class="r">Score</th><th class="r">Points</th><th>Why</th></tr><tr><td><b>Real problem</b><small>weight 15</small></td><td class="r">4 / 5</td><td class="r">12</td><td>Nykaa calls humidity sweat a major concern. Buyers say ₹250 fixers hold 4 to 6 hours. Complaints not counted.</td></tr><tr><td><b>Works and legal to claim</b><small>weight 10</small></td><td class="r">4 / 5</td><td class="r">8</td><td>Film formers are known to hold makeup. Our own sample is untested.</td></tr><tr><td><b>Demand in India</b><small>weight 10</small></td><td class="r">5 / 5</td><td class="r">10</td><td>Top fixers have 87 to 115 thousand ratings.</td></tr><tr><td><b>Our difference, hard to copy</b><small>weight 15</small></td><td class="r">2 / 5</td><td class="r">6</td><td>L'Oréal owns the claim. A filmed test and a price are easy to copy.</td></tr><tr><td><b>Sells itself in content</b><small>weight 10</small></td><td class="r">5 / 5</td><td class="r">10</td><td>A sweat test is a classic reel. Tissue, clock, face.</td></tr><tr><td><b>Cheap and fast to test</b><small>weight 15</small></td><td class="r">4 / 5</td><td class="r">12</td><td>Same maker and bottle. No lab test like SPF. Stage 1 is about ₹20k.</td></tr><tr><td><b>Unit economics</b><small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td><td>About +₹248 as an add-on. About −₹1,925 alone with ads.</td></tr><tr><td><b>Repeat or bigger orders</b><small>weight 10</small></td><td class="r">2 / 5</td><td class="r">4</td><td>60 ml lasts 2 to 3 months. Our buyers did not finish Aura Shot.</td></tr><tr><td><b>Two founders can run it</b><small>weight 5</small></td><td class="r">5 / 5</td><td class="r">5</td><td>No hire. A mist, like the one we already sell.</td></tr><tr class="tot"><td>Total</td><td></td><td class="r">71</td><td>Test now, in gated steps</td></tr></table>
+  <p style="font-size:14px;color:var(--muted)">70+ test now · 50 to 69 test only if one named fix works · under 50 park it. Confidence: Medium. If "Real problem" is a 3, the total is 68. The first pass was 76. Two checks took it to 71.</p>
+  <h3>The three gates</h3>
+  <table><tr><th>Gate</th><th></th><th>Why</th></tr><tr><td><b>Money (₹2.5 lakh)</b></td><td><span class="gchip g-pass">ok</span></td><td>Fits if the first batch is about 1,000 bottles. Ask the maker first.</td></tr><tr><td><b>Date (March 2027)</b></td><td><span class="gchip g-pass">ok</span></td><td>Only if we order by 7 Feb. No slack.</td></tr><tr><td><b>Law</b></td><td><span class="gchip g-pass">ok</span></td><td>Standard cosmetic. No SPF.</td></tr></table>
+  <h3>Decision check</h3>
+  <table>
+    <tr><th>Test</th><th>Result</th><th>Why</th></tr>
+    <tr><td>Think big</td><td><b style="color:var(--good)">PASS</b></td><td>It moves us to a shelf with 7 times the ratings. Bigger ideas (sunscreen, supplements) need ₹3 to 20 lakh.</td></tr>
+    <tr><td>Evidence</td><td><b style="color:var(--ink)">PASS FOR A TEST</b></td><td>Demand is read from listings. The problem proof is thin. Cost and minimum order are not quotes. Not enough to order a batch today.</td></tr>
+    <tr><td>Survival</td><td><b style="color:var(--good)">PASS, WITH GATES</b></td><td>The most we can lose is ₹2.5 lakh. Only ₹20k is at risk before 15 Jan and ₹75k before 7 Feb. It is family money, so the gates are not optional.</td></tr>
+    <tr><td>Mission fit</td><td><b style="color:var(--ink)">FLAGGED</b></td><td>The mission is not written. This product will not lift "rebuy within 45 days".</td></tr>
+    <tr><td>Two of us can do it</td><td><b style="color:var(--good)">PASS</b></td><td>One open point: the maker must say yes to the formula and to about 1,000 bottles.</td></tr>
+    <tr><td>Timeline</td><td><b style="color:var(--ink)">TIGHT</b></td><td>March needs the order on 7 Feb. No slack.</td></tr>
+  </table>
+  <div class="call simple"><div class="t">Against our current decisions</div>No clash with "SPF never leads": there is no SPF. It does not help the 45-day rebuy goal. It does not start a new paid channel.</div>
+</section>
+<!-- 12 -->
+<section class="s" id="risks">
+  <div class="eyebrow">Part 12</div>
+  <h2>Risks</h2>
+  <table>
+    <tr><th>Risk</th><th>How we handle it</th></tr>
+    <tr><td><b>Me-too.</b></td><td>No batch without a filmed win over Swiss Beauty.</td></tr>
+    <tr><td><b>L'Oréal at ₹559 to 799.</b></td><td>Stay at ₹399. Never borrow its 36-hour words.</td></tr>
+    <tr><td><b>Minimum order of 2,000.</b></td><td>Ask Signze first. If no maker goes near 1,000, stop at Gate 1.</td></tr>
+    <tr><td><b>Alcohol.</b> Many fixers use it. It can sting and it changes courier rules.</td><td>Question 2 to the maker. Test for sting.</td></tr>
+    <tr><td><b>Breakouts.</b> A film on skin in heat.</td><td>Patch test before launch. No "does not clog pores" claim.</td></tr>
+    <tr><td><b>Season.</b> Makeup peaks in the wedding months, not in May.</td><td>Use summer to earn reviews. Push in October.</td></tr>
+    <tr><td><b>Half of Indian women had not used makeup in six months</b> (Mintel).</td><td>The poll checks our own crowd first.</td></tr>
+    <tr><td><b>Nobody finds us.</b></td><td>Amazon listing under "makeup fixer". Creator reels. No cold ads.</td></tr>
+  </table>
+  <p class="srcline">Sources: <a href="https://www.mintel.com/insights/beauty-and-personal-care/how-colour-cosmetics-brands-can-appeal-to-different-types-of-makeup-users">Mintel, makeup users in India</a> · <a href="https://bwretailworld.com/beauty/indian-bridal-beauty-affordable-elegance-fuels-wedding-boom">BW Retail World, wedding season sales</a> · <a href="https://www.sloshout.com/blog/summer-makeup-trends-that-wont-melt-in-the-heat">Sloshout, summer makeup trends (25 Apr 2026)</a>. Read on 10 Dec 2026.</p>
+</section>
+<!-- 13 -->
+<section class="s" id="next">
+  <div class="eyebrow">Part 13</div>
+  <h2>What we do next</h2>
+  <div class="time">Tick when done (saved in your browser only)</div>
+  <div id="checks"></div>
+</section>
+<!-- 14 -->
+<section class="s" id="sources">
+  <div class="eyebrow">Part 14</div>
+  <h2>Sources, and what was not found</h2>
+  <ul style="font-size:14.5px;padding-left:18px">
+    <li><b>How fixers work:</b> <a href="https://labmuffin.com/make-setting-sprays-work-guide/">Lab Muffin Beauty Science, how setting sprays work</a> · <a href="https://www.lauramercier.com/blogs/art-of-living-flawlessly/the-expert-s-2026-guide-to-setting-sprays-for-hot-humid-weather">Laura Mercier, setting sprays for hot humid weather (18 Jun 2026, a brand page)</a></li>
+    <li><b>Listings and reviews (Nykaa, read 10 Dec 2026):</b> <a href="https://www.nykaa.com/best-selling-products/setting-spray/6761">Nykaa bestsellers, setting spray</a> · <a href="https://www.nykaa.com/l-oreal-paris-infaillible-3-second-setting-mist/p/18950086">Nykaa, L'Oreal 3-Second Setting Mist</a> · <a href="https://www.nykaa.com/swiss-beauty-long-lasting-makeup-fixer-natural-1/p/367161">Nykaa, Swiss Beauty fixer</a> · <a href="https://www.nykaa.com/blue-heaven-long-lasting-makeup-fixer/reviews/3671227">Nykaa reviews, Blue Heaven fixer</a> · <a href="https://www.nykaa.com/mars-seal-the-deal-makeup-fixer/reviews/5855789">Nykaa reviews, MARS fixer</a> · <a href="https://www.nykaa.com/swiss-beauty-round-the-clock-makeup-setting-spray/reviews/7852031">Nykaa reviews, Swiss Beauty Round The Clock</a> · <a href="https://nykaa.com/renee-cosmetics-makeup-fix-setting-spray/reviews/8100016">Nykaa reviews, Renee fixer</a> · <a href="https://www.nykaa.com/skin/toners-mists/c/8391">Nykaa, toners and mists</a></li>
+    <li><b>Press and brand pages:</b> <a href="https://luxe.outlookindia.com/fashion-beauty/beauty/how-to-make-your-makeup-last-through-the-monsoon">Outlook Luxe, monsoon makeup (16 Jul 2026)</a> · <a href="https://www.nykaa.com/beauty-blog/nykaa-top-50-sweat-proof-essentials">Nykaa Beauty Book, sweat-proof essentials (Feb 2025)</a> · <a href="https://www.sugarcosmetics.com/blogs/the-sugar-dairies/sweat-proof-makeup-indian-summer-no-melt-edit-2026">SUGAR Cosmetics blog, sweat-proof makeup for Indian summer (2026, a brand page)</a> · <a href="https://smytten.com/blogs/makeup/makeup-that-doesnt-melt-in-india-summer-your-faq">Smytten blog, makeup that does not melt (23 Jul 2026)</a> · <a href="https://www.sloshout.com/blog/summer-makeup-trends-that-wont-melt-in-the-heat">Sloshout, summer makeup trends (25 Apr 2026)</a> · <a href="https://www.lorealparis.co.in/infallible/infaillible-3-second-setting-mist">L'Oreal Paris India, product page</a> · <a href="https://bwretailworld.com/beauty/indian-bridal-beauty-affordable-elegance-fuels-wedding-boom">BW Retail World, wedding season sales</a> · <a href="https://www.mintel.com/insights/beauty-and-personal-care/how-colour-cosmetics-brands-can-appeal-to-different-types-of-makeup-users">Mintel, makeup users in India</a></li>
+    <li><b>Making and rules:</b> <a href="https://www.legitquest.com/act/cosmetics-rules-2020/C42B">Cosmetics Rules 2020 (text)</a> · <a href="https://cdsco.gov.in/opencms/en/Cosmetics/cosmetics/">CDSCO, cosmetics</a> · <a href="https://m.indiamart.com/impcat/makeup-fixer.html">IndiaMART, makeup fixer listings</a> · <a href="https://m.indiamart.com/packinfinity-solutions/fine-mist-sprayers.html">IndiaMART, fine mist sprayers</a> · <a href="https://www.lakmeindia.com/products/lakme-vitc-superglow-skin-perfecting-makeup-fixer">Lakme India, makeup fixer page</a> · <a href="https://xirancosmetics.com/10-private-label-setting-spray-manufacturers/">Xiran Cosmetics blog, setting spray makers</a></li>
+    <li><b>Our own data:</b> <a href="https://buildsbyyash.github.io/aura-shot-review/">Aura Shot year-one review (our data, 19 Nov 2026)</a></li>
+    <li><b>Not found or not done:</b> A count of 1 to 3 star reviews. Reddit. Amazon India ranks. Google Trends. Any maker quote. Whether our maker has a film-former fixer. Whether fixer sales dip in summer. A trademark check, since no name is chosen.</li>
+  </ul>
+</section>
+<footer>Internal research for Déjà You. Product test skill version 2, used for a 22-type scan. Every design here is a proposal. Nothing has been made or tested. No supplier has been contacted.  10 Dec 2026.</footer>
+</main>
+</div><script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var inr=function(n){var r=Math.round(n);return (r<0?'−':'')+'₹'+Math.abs(r).toLocaleString('en-IN')};
+  function checklist(key,C){
+    var saved={};try{saved=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+    $('checks').innerHTML=C.map(function(c,i){return '<label class="check"><input type="checkbox" data-c="'+i+'"'+(saved[i]?' checked':'')+'><div><div class="t">'+(i+1)+'. '+c[0]+'</div><div class="d">'+c[1]+'</div></div></label>'}).join('');
+    $('checks').addEventListener('change',function(ev){var c=ev.target;if(!c.dataset)return;saved[c.dataset.c]=c.checked;try{localStorage.setItem(key,JSON.stringify(saved))}catch(err){}});
+  }
+  function nav(){
+    var links=[].slice.call(document.querySelectorAll('nav.toc a.p'));
+    var secs=[].slice.call(document.querySelectorAll('section.s'));
+    var N=links.length,toc=$('toc'),scrim=$('scrim'),btn=$('tbBtn');
+    function openToc(o){toc.classList.toggle('open',o);scrim.classList.toggle('open',o);btn.setAttribute('aria-expanded',o?'true':'false');}
+    btn.addEventListener('click',function(){openToc(!toc.classList.contains('open'))});
+    scrim.addEventListener('click',function(){openToc(false)});
+    $('tocClose').addEventListener('click',function(){openToc(false)});
+    document.addEventListener('keydown',function(ev){if(ev.key==='Escape')openToc(false)});
+    links.forEach(function(l){l.addEventListener('click',function(){openToc(false)})});
+    secs.forEach(function(s,i){var nx=links[i+1];if(!nx)return;var d=document.createElement('div');d.className='next';
+      d.innerHTML='<a href="'+nx.getAttribute('href')+'">Next: Part '+(i+2)+' · '+nx.querySelector('.t').textContent+' ↓</a>';s.appendChild(d);});
+    var cur=-1;
+    function setCur(i){if(i===cur)return;cur=i;links.forEach(function(l,j){l.classList.toggle('on',j===i)});
+      var name=links[i].querySelector('.t').textContent;$('tbPart').textContent='Part '+(i+1)+'/'+N;$('tbName').textContent=name;
+      $('tbNow').innerHTML='<b>Part '+(i+1)+'</b> of '+N+' · '+name;}
+    function onScroll(){var y=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
+      $('prog').style.width=(h>0?Math.min(100,y/h*100):0)+'%';var line=window.innerHeight*0.35,i=0;
+      secs.forEach(function(s,j){if(s.getBoundingClientRect().top<=line)i=j});setCur(i);}
+    window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);onScroll();
+  }
+
+  var P=[["Insight", 228, "32,135"], ["Swiss Beauty", 254, "1,15,356"], ["MARS", 286, "12,143"], ["Faces Canada", 300, "87,394"], ["Swiss Beauty Glow Up", 351, "9,961"], ["Our idea, 60 ml", 399, "none yet"], ["Recode", 629, "16,926"], ["L'Oréal 3-Second", 679, "12,951"], ["NYX", 999, "8,893"], ["PAC Micro Finish", 1195, "18,485"]];
+  var M=[["Our current maker", "Signze Healthcare, Baddi", "Filled Aura Shot, our 60 ml mist. Knows our bottle and label. Ask first.", [["Fixer with a film former", "Ask"], ["Smallest batch", "Ask"]], [["Contact", "From our own records"]]], ["BO International", "Gurugram", "Private label and contract maker. A trade blog lists a 2,000-unit minimum for setting spray.", [["Setting spray", "Listed"], ["Smallest batch", "2,000 (a blog, not a quote)"]], [["Phone", "+91 80489 60874", "tel:+918048960874"]]], ["Aero Care Personal Products LLP", "Silvassa", "Named on Lakmé's own page as the maker of a Lakmé makeup fixer.", [["Makes a fixer", "Yes, for Lakmé"], ["Takes small brands?", "Not known"]], [["Contact", "Not looked up"]]], ["IndiaMART listings", "Several sellers", "Makeup fixers listed at ₹42 to 90 for 100 ml. These are listings, not quotes. Some are traders.", [["Listed price", "₹42 to 90 a piece"], ["Formula", "Not stated. Ask for the ingredient list"]], [["Contact", "On each listing"]]]];
+
+  var mx=1195;
+  $('pbars').innerHTML='<p style="font-size:13.5px;color:var(--muted);margin:0 0 6px">Price on Nykaa today, with rating counts</p>'+P.map(function(p){var me=p[2]==='none yet';
+    return '<div class="hrow"><div'+(me?' style="font-weight:700;color:var(--ink)"':'')+'>'+p[0]+'<small style="display:block;color:var(--muted);font-weight:400;font-size:12px">'+(me?'no ratings yet':p[2]+' ratings')+'</small></div><div class="htrack"><div class="hfill'+(me?'':' blue')+'" style="width:'+(p[1]/mx*100)+'%"></div></div><div class="hval">'+inr(p[1])+'</div></div>'}).join('')+
+    '<p style="font-size:13px;color:var(--muted);margin:4px 0 12px">Bottle sizes differ (50 to 100 ml). Not shown: e.l.f. ₹1,500, Urban Decay ₹3,500, Charlotte Tilbury ₹4,150.</p>';
+  $('makerbox').innerHTML=M.map(function(m,i){
+    return '<div class="maker"><div class="mh"><span class="mn">'+(i+1)+'</span><div><b>'+m[0]+'</b><div class="ml">'+m[1]+'</div></div></div><p style="margin:10px 0">'+m[2]+'</p><div class="mf">'+
+      m[3].map(function(f){return '<div><span>'+f[0]+'</span>'+f[1]+'</div>'}).join('')+'</div><div class="mc">'+
+      m[4].map(function(c){return '<div><span>'+c[0]+'</span>'+(c[2]?'<a href="'+c[2]+'">'+c[1]+'</a>':c[1])+'</div>'}).join('')+'</div></div>'}).join('');
+  function calc(){
+    var price=+$('cprice').value,cost=+$('ccost').value,mode=$('cmode').value;
+    $('vprice').textContent=inr(price);$('vcost').textContent=inr(cost);
+    var ex=price/1.18,ship=mode==='addon'?0:125,ads=mode==='ads'?2048:0,res=ex-cost-ship-ads;
+    $('cres').innerHTML='<div class="row"><span>Price paid (incl. GST)</span><b>'+inr(price)+'</b></div>'+
+      '<div class="row"><span>Without GST (÷ 1.18)</span><b>'+inr(ex)+'</b></div>'+
+      '<div class="row"><span>− bottle, filled and boxed</span><b>'+inr(cost)+'</b></div>'+
+      '<div class="row"><span>− shipping</span><b>'+inr(ship)+'</b></div>'+
+      '<div class="row"><span>− ad money</span><b>'+inr(ads)+'</b></div>'+
+      '<div class="row"><span><b>= Result per bottle</b></span><b style="color:'+(res<0?'var(--ink)':'var(--good)')+'">'+inr(res)+'</b></div>'+
+      (res<0?'<div class="verdict bad">Each bottle loses '+inr(-res)+'.'+(mode==='ads'?' Ads cost more than the bottle earns. Sell to our own list and on marketplaces.':'')+'</div>':'<div class="verdict ok">Each bottle makes '+inr(res)+'.</div>');
+  }
+  ['cprice','ccost','cmode'].forEach(function(id){$(id).addEventListener('input',calc)});calc();
+  checklist('setting-mist-checks',[
+    ['Send the 7 questions to Signze','Part 7. The minimum order and the formula decide everything.'],
+    ['Order the six fixers','Swiss Beauty, Faces Canada, MARS, Recode, L\'Oréal, PAC. About ₹3,500.'],
+    ['Send the 5-question poll','It is on the problems page. Do our buyers wear base makeup?'],
+    ['Run the wear test on the six','8 people, tissue press, photos, filmed. Before 31 Dec.'],
+    ['Himani: glow or matte? Name? Look?','The finish must be chosen before the maker brief.'],
+    ['Gate 1 on 15 Jan','A sample passes and the batch fits ₹2.5 lakh. Go or stop.'],
+    ['Gate 2 on 7 Feb','Order the batch, or move to April.']]);
+
+  nav();
+})();
+</script>
+</body>
+</html>

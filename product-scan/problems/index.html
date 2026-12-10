@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What buyers complain about right now</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:#2A1E17; --body:#4E3F36; --muted:#74625A; --light:#F7F3EE; --light2:#EFE6DC; --card:#FFFDF9;
+  --accent:#C8693A; --ink:#9E4A25; --soft:#FBEDE4; --blue:#2F5D7C; --bluesoft:#E3EDF4; --line:#DCCFC3;
+  --good:#2F6B4F; --goodsoft:#E3F1E9;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--light);color:var(--body);font:17px/1.6 Inter,Arial,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",Arial,sans-serif;color:var(--dark);line-height:1.15;margin:0}
+h1{font-size:44px}
+h2{font-size:32px;margin-bottom:6px}
+h3{font-size:21px;margin:22px 0 8px}
+p{margin:0 0 12px}
+b{color:var(--dark)}
+a{color:var(--ink)}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(247,243,238,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-in{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
+.tb-brand{font:700 16px "Space Grotesk",Arial,sans-serif;color:var(--dark);white-space:nowrap}
+.tb-brand span{color:var(--ink)}
+.tb-now{font-size:14px;color:var(--muted);white-space:nowrap}
+.tb-now b{color:var(--ink)}
+.tb-btn{display:none;align-items:center;gap:8px;font:600 14px Inter,Arial,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--dark);cursor:pointer;min-width:0;max-width:62vw}
+.tb-btn .tp{color:var(--ink);white-space:nowrap}
+.tb-btn .tn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb-btn .chev{flex:none;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translateY(-3px);margin-left:2px}
+.tb-prog{height:3px}
+.tb-prog div{height:100%;width:0;background:var(--accent)}
+/* layout */
+.wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;max-width:1180px;margin:0 auto;padding:36px 24px 80px}
+nav.toc{position:sticky;top:84px;align-self:start;font-size:14.5px;max-height:calc(100vh - 100px);overflow:auto}
+nav.toc .label{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 10px 10px}
+nav.toc .shead{display:none}
+nav.toc a{display:flex;align-items:center;gap:10px;padding:7px 10px;margin:1px 0;color:var(--body);text-decoration:none;border-radius:10px;line-height:1.3}
+nav.toc a .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--light2);color:var(--muted);font:700 12px "Space Grotesk",Arial,sans-serif;display:grid;place-items:center}
+nav.toc a:hover{background:var(--light2)}
+nav.toc a.on{background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--dark);font-weight:600}
+nav.toc a.on .n{background:var(--accent);color:#fff}
+.scrim{display:none}
+main{min-width:0;max-width:860px}
+td small{display:block;font-size:12.5px;color:var(--muted)}
+.next{display:flex;justify-content:flex-end;margin-top:18px}
+.next a{font-size:14.5px;font-weight:600;color:var(--ink);text-decoration:none;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--light)}
+.next a:hover{border-color:var(--accent)}
+.eyebrow{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:var(--ink);font-weight:600;margin-bottom:8px}
+header.top{margin-bottom:28px}
+header.top .sub{font-size:19px;color:var(--body);margin-top:12px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.pill{font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--body)}
+section.s{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 32px;margin:22px 0;scroll-margin-top:76px}
+.s .time{font-size:13px;color:var(--muted);margin-bottom:14px}
+.lead{font-size:20px;color:var(--dark);font-weight:500}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 6px}
+th{text-align:left;font-weight:600;color:var(--dark);border-bottom:2px solid var(--line);padding:9px 8px}
+td{border-bottom:1px solid var(--light2);padding:9px 8px;vertical-align:top}
+td.r,th.r{text-align:right;white-space:nowrap}
+tr.tot td{font-weight:700;color:var(--dark);background:var(--light)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+.card{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card .big{font-family:"Space Grotesk",Arial,sans-serif;font-size:34px;font-weight:700;color:var(--ink);line-height:1.1}
+.card .lbl{font-size:15px;color:var(--dark);font-weight:600;margin-top:6px}
+.card .note{font-size:13.5px;color:var(--muted);margin-top:6px}
+.call{border-radius:12px;padding:14px 18px;margin:16px 0;font-size:15.5px;border:1px solid}
+.call .t{font-weight:700;font-size:12.5px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:4px}
+.call.simple{background:var(--bluesoft);border-color:#C4D7E5}
+.call.simple .t{color:var(--blue)}
+.call.imp{background:var(--soft);border-color:#EBC3AA}
+.call.imp .t{color:var(--ink)}
+.call.good{background:var(--goodsoft);border-color:#BFDCCB}
+.call.good .t{color:var(--good)}
+details.maths{margin-top:16px;border:1px dashed var(--line);border-radius:12px;background:var(--light)}
+details.maths summary{cursor:pointer;padding:12px 16px;font-weight:600;color:var(--ink);list-style:none}
+details.maths summary::-webkit-details-marker{display:none}
+details.maths summary::before{content:"＋ ";}
+details.maths[open] summary::before{content:"－ ";}
+details.maths .in{padding:0 16px 14px;font-size:15px}
+.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0;color:var(--dark);overflow-x:auto;white-space:pre-wrap}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button.b{font:600 14px Inter,Arial,sans-serif;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--light);color:var(--dark);cursor:pointer}
+button.b:hover{border-color:var(--accent)}
+button.b.on{background:var(--dark);color:var(--light);border-color:var(--dark)}
+.panel{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:10px}
+/* funnel */
+.funnel{display:flex;gap:8px;align-items:stretch;margin:14px 0}
+.fstep{flex:1;background:var(--light);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.fstep .n{font-family:"Space Grotesk",Arial,sans-serif;font-size:30px;font-weight:700;color:var(--dark)}
+.fstep .l{font-size:13.5px;color:var(--body)}
+.fstep .p{font-size:13px;color:var(--ink);font-weight:600;margin-top:4px}
+.farrow{align-self:center;color:var(--muted);font-size:20px}
+/* chart */
+.chart{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;align-items:end;height:220px;margin-top:10px;border-bottom:2px solid var(--line)}
+.col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;cursor:pointer;border-radius:8px 8px 0 0;padding-top:4px}
+.col:hover{background:var(--light2)}
+.col.sel{background:var(--light2)}
+.bars{display:flex;gap:3px;align-items:flex-end;width:100%;justify-content:center}
+.bar{width:42%;border-radius:4px 4px 0 0;min-height:2px}
+.bar.sp{background:var(--blue)}
+.bar.or{background:var(--accent)}
+.mlabels{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;font-size:12px;color:var(--muted);text-align:center;margin-top:6px}
+.legend{display:flex;gap:16px;font-size:13.5px;margin-top:8px;color:var(--body)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.kv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0}
+.kv > div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px}
+.kv .k{font-size:12.5px;color:var(--muted)}
+.kv .v{font-family:"Space Grotesk",Arial,sans-serif;font-size:21px;font-weight:700;color:var(--dark)}
+/* hbar */
+.hrow{display:grid;grid-template-columns:220px minmax(0,1fr) 92px;gap:10px;align-items:center;margin:7px 0;font-size:14.5px}
+.htrack{background:var(--light2);border-radius:6px;height:22px;overflow:hidden}
+.hfill{height:100%;background:var(--accent);border-radius:6px}
+.hfill.blue{background:var(--blue)}
+.hval{text-align:right;font-weight:600;color:var(--dark)}
+/* chips */
+.seq{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
+.chip{font-family:"Space Grotesk",Arial,sans-serif;font-weight:700;font-size:22px;background:var(--light);border:1px solid var(--line);border-radius:10px;padding:8px 14px;color:var(--dark)}
+.chip small{display:block;font:500 11.5px Inter,Arial,sans-serif;color:var(--muted)}
+.chip.hot{border-color:var(--accent);color:var(--ink);background:var(--soft)}
+.to{color:var(--muted)}
+/* calculator */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.ctl{margin:10px 0}
+.ctl label{display:flex;justify-content:space-between;font-size:14.5px;font-weight:600;color:var(--dark)}
+.ctl input[type=range]{width:100%;accent-color:var(--accent)}
+select{font:15px Inter,Arial,sans-serif;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);width:100%}
+.res{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px}
+.res .row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--light2);font-size:15px}
+.res .row:last-child{border-bottom:none}
+.res .row b{font-family:"Space Grotesk",Arial,sans-serif}
+.verdict{margin-top:12px;font-weight:700;font-size:16px;padding:10px 12px;border-radius:10px}
+.verdict.bad{background:var(--soft);color:var(--ink)}
+.verdict.ok{background:var(--goodsoft);color:var(--good)}
+/* dots */
+.dots{display:grid;grid-template-columns:repeat(20,14px);gap:6px;margin:14px 0}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--line)}
+.dot.one{background:var(--accent)}
+.dot.two{background:var(--blue)}
+/* tags */
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.tag{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--light);border:1px solid var(--line);color:var(--dark)}
+.tag.good{background:var(--soft);border-color:var(--accent);font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+/* quiz */
+.q{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.q .opts{display:grid;gap:8px;margin-top:8px}
+.q button.o{text-align:left;font:15px Inter,Arial,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--dark)}
+.q button.o.right{background:var(--goodsoft);border-color:var(--good)}
+.q button.o.wrong{background:var(--soft);border-color:var(--accent)}
+.q .why{display:none;margin-top:10px;font-size:14.5px}
+.q.done .why{display:block}
+/* checklist */
+.check{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--light2)}
+.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--accent)}
+.check .t{font-weight:600;color:var(--dark)}
+.check .d{font-size:14.5px}
+footer{font-size:13px;color:var(--muted);margin-top:30px}
+@media (max-width:1000px){
+  .tb-in{padding:8px 16px;min-height:54px}
+  .tb-now{display:none}
+  .tb-btn{display:flex}
+  .wrap{grid-template-columns:1fr;gap:0;padding:24px 16px 60px}
+  nav.toc{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:70;max-height:82vh;background:var(--card);border-radius:20px 20px 0 0;padding:8px 12px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -12px 40px rgba(42,30,23,.18);transform:translateY(105%);visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s;font-size:16px}
+  nav.toc.open{transform:none;visibility:visible;transition:transform .25s ease}
+  nav.toc .label{display:none}
+  nav.toc .shead{display:flex;justify-content:space-between;align-items:center;padding:10px 8px 10px 10px;position:sticky;top:-8px;background:var(--card)}
+  nav.toc .shead b{font:700 18px "Space Grotesk",Arial,sans-serif}
+  nav.toc .shead button{font:600 14px Inter,Arial,sans-serif;border:1px solid var(--line);background:var(--light);border-radius:999px;padding:7px 14px;color:var(--dark);cursor:pointer}
+  nav.toc a{padding:11px 10px}
+  .scrim{display:block;position:fixed;inset:0;z-index:60;background:rgba(42,30,23,.4);opacity:0;pointer-events:none;transition:opacity .2s}
+  .scrim.open{opacity:1;pointer-events:auto}
+  h1{font-size:32px} h2{font-size:25px}
+  section.s{padding:22px 18px}
+  .cards,.kv{grid-template-columns:1fr 1fr}
+  .calc,.two{grid-template-columns:1fr}
+  .hrow{grid-template-columns:120px minmax(0,1fr) 70px;font-size:13px}
+  .funnel{flex-wrap:wrap}.farrow{display:none}.fstep{flex:1 1 40%}
+  .chart{gap:3px}.mlabels{gap:3px;font-size:10px}
+  .dots{grid-template-columns:repeat(15,14px)}
+}
+@media (max-width:600px){
+  .cards{grid-template-columns:1fr}
+  h1{font-size:29px} header.top .sub{font-size:17px}
+  .tb-brand{font-size:15px}
+  .meta{gap:6px}.pill{font-size:12.5px;padding:4px 10px}
+  section.s{padding:20px 16px;margin:16px 0}
+  .lead{font-size:18px}
+  .card .big{font-size:30px}
+  table{font-size:13.5px} th,td{padding:8px 5px}
+  .mlabels{font-size:9.5px;gap:3px}.mlabels .yr{display:none}.mlabels .yr.keep{display:inline}
+  .chip{font-size:17px;padding:6px 10px}.seq{gap:6px}
+}
+
+/* makers */
+.maker{background:var(--light);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.mh{display:flex;gap:12px;align-items:center}
+.mh b{font:700 19px "Space Grotesk",Arial,sans-serif;color:var(--dark)}
+.mn{flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font:700 14px "Space Grotesk",Arial,sans-serif;display:grid;place-items:center}
+.ml{font-size:13.5px;color:var(--muted)}
+.mf,.mc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-size:14.5px}
+.mf div,.mc div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.mc{margin-top:8px}
+.mc div{border-color:#EBC3AA;background:var(--soft)}
+.mf span,.mc span{display:block;font-size:12px;color:var(--muted)}
+@media (max-width:600px){.budget{font-size:12.5px}.budget td.r,.budget th.r{white-space:normal}.mf,.mc{grid-template-columns:1fr}.kv{grid-template-columns:1fr !important}}
+
+.sitenav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.sitenav a{font-size:14px;font-weight:600;text-decoration:none;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--dark)}
+.sitenav a.here{background:var(--dark);color:var(--light);border-color:var(--dark)}
+.sitenav a:hover{border-color:var(--accent)}
+.lbrow{display:grid;grid-template-columns:28px minmax(0,1.5fr) minmax(0,1fr) 44px;gap:10px;align-items:center;padding:10px 8px;border-bottom:1px solid var(--light2);text-decoration:none;color:var(--body);font-size:14.5px}
+.lbrow:hover{background:var(--light)}
+.lbrow .rk{font:700 13px "Space Grotesk",Arial,sans-serif;color:var(--muted)}
+.lbrow .nm{font-weight:600;color:var(--dark);line-height:1.3}
+.lbrow .nm small{display:block;color:var(--muted);font-size:12.5px;font-weight:400;margin-top:2px}
+.lbrow .tt{font:700 19px "Space Grotesk",Arial,sans-serif;color:var(--dark);text-align:right}
+.lbrow.pick{background:var(--soft);border:1px solid var(--accent);border-radius:12px}
+.lbrow.pick .tt{color:var(--ink)}
+.gchip{display:inline-block;font-size:11.5px;font-weight:600;border-radius:999px;padding:1px 8px;margin:4px 4px 0 0;border:1px solid;line-height:1.5}
+.g-pass{background:var(--goodsoft);color:var(--good);border-color:#BFDCCB}
+.g-fail{background:var(--soft);color:var(--ink);border-color:#EBC3AA}
+.g-open{background:var(--light2);color:var(--muted);border-color:var(--line)}
+.g-flag{background:var(--bluesoft);color:var(--blue);border-color:#C4D7E5}
+.cathead{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.sc{flex:none;text-align:right;font:700 34px "Space Grotesk",Arial,sans-serif;color:var(--ink);line-height:1}
+.sc small{display:block;font:500 12px Inter,Arial,sans-serif;color:var(--muted);margin-top:4px}
+.vline{font-size:18px;font-weight:600;color:var(--dark);margin:10px 0 6px}
+ul.tight{margin:8px 0 8px;padding-left:20px} ul.tight li{margin:4px 0}
+.srcline{font-size:13.5px;color:var(--muted);margin-top:10px}
+.stage{display:grid;grid-template-columns:150px minmax(0,1fr) 84px;gap:10px;align-items:center;margin:8px 0;font-size:14.5px}
+.stage .bar{height:24px;border-radius:6px;background:var(--accent)}
+.stage .bar.b2{background:var(--blue)} .stage .bar.b3{background:var(--good)} .stage .bar.b4{background:#B58A2B} .stage .bar.b5{background:var(--line)}
+.stage b{font-family:"Space Grotesk",Arial,sans-serif}
+.big-link{display:inline-block;margin-top:6px;font-weight:700;text-decoration:none;background:var(--dark);color:var(--light);padding:11px 18px;border-radius:999px}
+.big-link:hover{background:var(--ink)}
+.round{border-left:4px solid var(--accent);padding:4px 0 4px 16px;margin:16px 0}
+.round h3{margin:0 0 4px}
+.fresh{font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 8px;border:1px solid;white-space:nowrap}
+@media (max-width:1000px){.stage{grid-template-columns:110px minmax(0,1fr) 74px;font-size:13px}}
+@media (max-width:600px){
+ .lbrow{grid-template-columns:22px minmax(0,1fr) 40px;font-size:13.5px}
+ .lbrow .htrack{display:none}
+ .sc{font-size:28px}
+ .sitenav a{font-size:13px;padding:6px 11px}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="tb-in"><div class="tb-brand">Buyer problems <span>· with dates</span></div><div class="tb-now" id="tbNow"><b>Part 1</b></div><button class="tb-btn" id="tbBtn" aria-expanded="false" aria-controls="toc"><span class="tp" id="tbPart">Part 1</span><span class="tn" id="tbName">What this page is</span><span class="chev"></span></button></div><div class="tb-prog"><div id="prog"></div></div></div>
+<div class="scrim" id="scrim"></div>
+<div class="wrap"><nav class="toc" id="toc" aria-label="Parts of this page"><div class="shead"><b>All parts</b><button type="button" id="tocClose">Close</button></div><div class="label">On this page</div><a class="p" href="#what"><span class="n">1</span><span class="t">What this page is</span></a><a class="p" href="#list"><span class="n">2</span><span class="t">Nine problems</span></a><a class="p" href="#ours"><span class="n">3</span><span class="t">Our own buyers</span></a><a class="p" href="#missing"><span class="n">4</span><span class="t">What we could not read</span></a><a class="p" href="#ask"><span class="n">5</span><span class="t">The cheap fix: ask</span></a><div class="label" style="margin-top:18px;display:block">All five pages</div><a href="../" style="padding-left:10px"><span class="t">1 · The answer</span></a><a href="../pick/" style="padding-left:10px"><span class="t">2 · The pick</span></a><a href="../skincare/" style="padding-left:10px"><span class="t">3 · Skincare scan</span></a><a href="../outside/" style="padding-left:10px"><span class="t">4 · Outside skincare</span></a><a href="../problems/" style="padding-left:10px"><span class="t" style="font-weight:700;color:var(--ink)">5 · What buyers complain about</span></a></nav><main>
+<header class="top"><div class="eyebrow">Déjà You · new product scan</div><h1>What buyers complain about right now</h1><p class="sub">A problem-first scan. Each problem has its newest date, whether a fix exists, and how many ratings that fix has.</p><div class="meta"><span class="pill">Checked on 10 Dec 2026</span><span class="pill">9 problems</span><span class="pill">Reddit not read</span></div><div class="sitenav"><a href="../">1 · The answer</a><a href="../pick/">2 · The pick</a><a href="../skincare/">3 · Skincare scan</a><a href="../outside/">4 · Outside skincare</a><a href="../problems/" class="here">5 · What buyers complain about</a></div></header>
+<!-- 1 -->
+<section class="s" id="what">
+  <div class="eyebrow">Part 1</div>
+  <h2>What this page is, and its limit</h2>
+  <p class="lead">Yash asked for a second kind of scan: start from what buyers complain about now, then ask if we can fix it.</p>
+  <div class="call imp"><div class="t">The limit, up front</div>We could not read Reddit. It is blocked for us. And Nykaa shows only its 20 most-liked reviews on a page, mostly 5-star. So we could not count complaints. This page is thinner than we want. Part 5 is the cheap way to fix that.</div>
+  <p>Rule we used: a problem counts as fresh if its newest source is under 6 months old. Older ones are marked.</p>
+</section>
+<!-- 2 -->
+<section class="s" id="list">
+  <div class="eyebrow">Part 2</div>
+  <h2>Nine problems, with dates</h2>
+  <p class="lead">Two are fresh. Only one is both fresh and open at our price.</p>
+  
+  <div class="panel" style="margin-top:14px">
+    <div class="cathead"><div><b style="font-size:17px">1. Makeup melts in heat and sweat. Cheap fixers hold about 4 to 6 hours.</b></div><div><span class="gchip g-pass">Fresh: under 6 months</span></div></div>
+    <table>
+      <tr><td style="width:120px"><b>Who says so</b></td><td>Outlook Luxe, 16 Jul 2026: a fixer is the key step in monsoon makeup. A MARS buyer, 26 Sep 2026: it does not make makeup waterproof. A Swiss Beauty buyer, Oct 2025: it holds 5 to 6 hours. A Blue Heaven buyer, Apr 2024: fine in winter, not in summer.</td></tr>
+      <tr><td><b>Is there a fix?</b></td><td>Yes, at a price. L'Oréal 3-Second mist, ₹559 to 799, 12,951 ratings. Urban Decay, ₹3,500.</td></tr>
+      <tr><td><b>For us</b></td><td>Open below L'Oréal's price. This is the pick.</td></tr>
+    </table><p class="srcline">Sources: <a href="https://luxe.outlookindia.com/fashion-beauty/beauty/how-to-make-your-makeup-last-through-the-monsoon">Outlook Luxe, monsoon makeup (16 Jul 2026)</a> · <a href="https://www.nykaa.com/mars-seal-the-deal-makeup-fixer/reviews/5855789">Nykaa reviews, MARS fixer</a> · <a href="https://www.nykaa.com/swiss-beauty-round-the-clock-makeup-setting-spray/reviews/7852031">Nykaa reviews, Swiss Beauty Round The Clock</a> · <a href="https://www.nykaa.com/blue-heaven-long-lasting-makeup-fixer/reviews/3671227">Nykaa reviews, Blue Heaven fixer</a> · <a href="https://www.nykaa.com/l-oreal-paris-infaillible-3-second-setting-mist/p/18950086">Nykaa, L'Oreal 3-Second Setting Mist</a>. Read on 10 Dec 2026.</p>
+  </div>
+  <div class="panel" style="margin-top:14px">
+    <div class="cathead"><div><b style="font-size:17px">2. Fixer nozzles spit big drops.</b></div><div><span class="gchip g-open">Mixed dates</span></div></div>
+    <table>
+      <tr><td style="width:120px"><b>Who says so</b></td><td>A Renee buyer: big drops, not a fine mist (date not shown). Our own Aura Shot buyers, Nov 2026: "uneven spray", "hard to press".</td></tr>
+      <tr><td><b>Is there a fix?</b></td><td>Yes. PAC "Microfine", ₹1,195, 18,485 ratings. L'Oréal uses an aerosol.</td></tr>
+      <tr><td><b>For us</b></td><td>Open under ₹500. A better pump costs about ₹10 more.</td></tr>
+    </table><p class="srcline">Sources: <a href="https://nykaa.com/renee-cosmetics-makeup-fix-setting-spray/reviews/8100016">Nykaa reviews, Renee fixer</a> · <a href="https://buildsbyyash.github.io/aura-shot-review/">Aura Shot year-one review (our data, 19 Nov 2026)</a> · <a href="https://www.nykaa.com/best-selling-products/setting-spray/6761">Nykaa bestsellers, setting spray</a> · <a href="https://m.indiamart.com/packinfinity-solutions/fine-mist-sprayers.html">IndiaMART, fine mist sprayers</a>. Read on 10 Dec 2026.</p>
+  </div>
+  <div class="panel" style="margin-top:14px">
+    <div class="cathead"><div><b style="font-size:17px">3. Back and chest acne from trapped sweat.</b></div><div><span class="gchip g-fail">Older than 6 months</span></div></div>
+    <table>
+      <tr><td style="width:120px"><b>Who says so</b></td><td>Two brand blogs, 9 Apr and 1 Jun 2026. Both sell a fix, so the proof is weak.</td></tr>
+      <tr><td><b>Is there a fix?</b></td><td>Yes. Be Bodywise kit, 17,996 ratings. Fixderma spray, about 1,300 a listing. Dot &amp; Key spray, 969.</td></tr>
+      <tr><td><b>For us</b></td><td>Taken by known brands. Runner-up 3.</td></tr>
+    </table><p class="srcline">Sources: <a href="https://innovist.com/blogs/all/summer-body-care-routine-india-the-right-products-for-heat-and-humidity">Innovist, a brand blog (1 Jun 2026)</a> · <a href="https://www.nykaa.com/be-bodywise-back-acne-defense-kit-1percent-salicylic-acid-body-wash-10percent-niacinamide-body-lotion/reviews/12962891">Nykaa, Be Bodywise back acne kit</a> · <a href="https://www.nykaa.com/fixderma-2percent-salicylic-acid-salyzap-body-acne-spray/p/19096526">Nykaa, Fixderma body acne spray</a> · <a href="https://www.nykaa.com/dot-key-cica-calming-back-body-skin-clarifying-spray/p/4790472">Nykaa, Dot &amp; Key back spray</a>. Read on 10 Dec 2026.</p>
+  </div>
+  <div class="panel" style="margin-top:14px">
+    <div class="cathead"><div><b style="font-size:17px">4. Sunscreen feels greasy. People do not reapply. "Is the SPF real?"</b></div><div><span class="gchip g-open">Mixed dates</span></div></div>
+    <table>
+      <tr><td style="width:120px"><b>Who says so</b></td><td>A South Indian study of 227 users, read second-hand in 2026. An influencer lab test, Oct 2025.</td></tr>
+      <tr><td><b>Is there a fix?</b></td><td>Many. Dot &amp; Key cooling sunscreen has about 1.1 lakh ratings.</td></tr>
+      <tr><td><b>For us</b></td><td>Real, but the SPF test is ₹1.5 lakh. Outside this budget.</td></tr>
+    </table><p class="srcline">Sources: <a href="https://buildsbyyash.github.io/aura-shot-review/cooling-sunscreen/">Our cooling sunscreen research (7 Dec 2026)</a>. Read on 10 Dec 2026.</p>
+  </div>
+  <div class="panel" style="margin-top:14px">
+    <div class="cathead"><div><b style="font-size:17px">5. Flyaways and frizz.</b></div><div><span class="gchip g-fail">Older than 6 months</span></div></div>
+    <table>
+      <tr><td style="width:120px"><b>Who says so</b></td><td>Economic Times, 1 Mar 2026.</td></tr>
+      <tr><td><b>Is there a fix?</b></td><td>Yes. Moxie's flyaway stick. ₹100 crore a year in two years.</td></tr>
+      <tr><td><b>For us</b></td><td>Taken.</td></tr>
+    </table><p class="srcline">Sources: <a href="https://www.thirdeyesight.in/?p=6944">Economic Times, 1 Mar 2026, via Third Eyesight</a>. Read on 10 Dec 2026.</p>
+  </div>
+  <div class="panel" style="margin-top:14px">
+    <div class="cathead"><div><b style="font-size:17px">6. Spots that show under makeup.</b></div><div><span class="gchip g-fail">Older than 6 months</span></div></div>
+    <table>
+      <tr><td style="width:120px"><b>Who says so</b></td><td>Economic Times, 1 Mar 2026.</td></tr>
+      <tr><td><b>Is there a fix?</b></td><td>Yes. A liquid pimple patch (The Solved Skin). 49 patch products on Nykaa.</td></tr>
+      <tr><td><b>For us</b></td><td>Taken.</td></tr>
+    </table><p class="srcline">Sources: <a href="https://www.thirdeyesight.in/?p=6944">Economic Times, 1 Mar 2026, via Third Eyesight</a> · <a href="https://www.nykaa.com/acne-patches/c/68630">Nykaa, acne patches</a>. Read on 10 Dec 2026.</p>
+  </div>
+  <div class="panel" style="margin-top:14px">
+    <div class="cathead"><div><b style="font-size:17px">7. Sweaty, greasy scalp in summer.</b></div><div><span class="gchip g-open">No date</span></div></div>
+    <table>
+      <tr><td style="width:120px"><b>Who says so</b></td><td>BW Retail World, a 2026 trade piece with brand founders quoted.</td></tr>
+      <tr><td><b>Is there a fix?</b></td><td>Partly. Dry shampoo is a $97 million shelf in India.</td></tr>
+      <tr><td><b>For us</b></td><td>Not researched in depth.</td></tr>
+    </table><p class="srcline">Sources: <a href="https://bwretailworld.com/sector/health-beauty/indias-summer-hair-care-boom-driven-by-climate-stress">BW Retail World, summer hair care</a> · <a href="https://www.marketsandmarkets.com/Market-Reports/geography/dry-shampoo-market/India">MarketsandMarkets, India dry shampoo</a>. Read on 10 Dec 2026.</p>
+  </div>
+  <div class="panel" style="margin-top:14px">
+    <div class="cathead"><div><b style="font-size:17px">8. Chafing and sweat rash.</b></div><div><span class="gchip g-pass">Fresh: under 6 months</span></div></div>
+    <table>
+      <tr><td style="width:120px"><b>Who says so</b></td><td>One Smytten blog, 24 Aug 2026, written for men.</td></tr>
+      <tr><td><b>Is there a fix?</b></td><td>Yes. Sirona anti-chafing cream, ₹228.</td></tr>
+      <tr><td><b>For us</b></td><td>Weak proof of demand.</td></tr>
+    </table><p class="srcline">Sources: <a href="https://smytten.com/blogs/skincare/9-best-sweat-skin-relief-products-for-men-this-summer">Smytten blog (24 Aug 2026)</a>. Read on 10 Dec 2026.</p>
+  </div>
+  <div class="panel" style="margin-top:14px">
+    <div class="cathead"><div><b style="font-size:17px">9. Oily shine by 2 pm.</b></div><div><span class="gchip g-open">No date</span></div></div>
+    <table>
+      <tr><td style="width:120px"><b>Who says so</b></td><td>No dated complaints found. Blotting sheets exist but have 61 to 350 ratings.</td></tr>
+      <tr><td><b>Is there a fix?</b></td><td>Yes. Blotting sheets, ₹155 to 240.</td></tr>
+      <tr><td><b>For us</b></td><td>Small. Add-on only.</td></tr>
+    </table><p class="srcline">Sources: <a href="https://www.nykaa.com/matra-oil-control-blotting-sheets-face-oil-absorbing-paper-pocket-sized-remover-tissues/reviews/16460838">Nykaa, Matra blotting sheets</a> · <a href="https://www.nykaa.com/gubb-blotting-paper-oil-absorbing-sheets/p/18521997">Nykaa, GUBB blotting paper</a>. Read on 10 Dec 2026.</p>
+  </div></section>
+<!-- 3 -->
+<section class="s" id="ours">
+  <div class="eyebrow">Part 3</div>
+  <h2>What our own buyers told us</h2>
+  <p class="lead">This is the freshest data we have. It is ours alone.</p>
+  <div class="two">
+    <div class="panel"><b>They liked</b><div class="tags"><span class="tag good">the smell</span><span class="tag good">the glow</span><span class="tag good">using it over makeup</span></div></div>
+    <div class="panel"><b>They did not</b><div class="tags"><span class="tag">used it only once</span><span class="tag">bottle still not finished</span><span class="tag">hard to press</span><span class="tag">uneven spray</span></div></div>
+  </div>
+  <div class="call simple"><div class="t">Read together</div>They liked a mist over makeup. They did not need it often enough. A fixer is a mist over makeup that people use every time they do their face. The pump must be better.</div>
+  <p style="font-size:14px;color:var(--muted)">The review also says we planned calls to 87 customers and did not make them. So we still do not know why people did not come back.</p>
+  <p class="srcline">Sources: <a href="https://buildsbyyash.github.io/aura-shot-review/">Aura Shot year-one review (our data, 19 Nov 2026)</a>. Read on 10 Dec 2026.</p></section>
+<!-- 4 -->
+<section class="s" id="missing">
+  <div class="eyebrow">Part 4</div>
+  <h2>What we could not read</h2>
+  <table>
+    <tr><th>Source</th><th>Status</th></tr>
+    <tr><td>Reddit (r/IndianSkincareAddicts, r/IndianMakeupAddicts)</td><td>Blocked for us. Not read.</td></tr>
+    <tr><td>Nykaa 1 to 3 star reviews</td><td>Not shown on the pages we can open.</td></tr>
+    <tr><td>Amazon India reviews</td><td>Not read in this scan.</td></tr>
+    <tr><td>Body mist complaints (fades fast?)</td><td>No dated source found. Not claimed.</td></tr>
+    <tr><td>Instagram and YouTube comments</td><td>Not read.</td></tr>
+  </table>
+</section>
+<!-- 5 -->
+<section class="s" id="ask">
+  <div class="eyebrow">Part 5</div>
+  <h2>The cheap fix: ask 5 questions</h2>
+  <p class="lead">Send these to our 109 buyers and post them as an Instagram poll. It costs nothing and takes a week.</p>
+  <table>
+    <tr><th>#</th><th>Question</th><th>What it tells us</th></tr>
+    <tr><td>1</td><td>How many days a week do you wear foundation, concealer or a tint?</td><td>If most say "never", the fixer is wrong for our crowd.</td></tr>
+    <tr><td>2</td><td>In summer, what goes wrong with your makeup first? By what time?</td><td>The real problem, in their words.</td></tr>
+    <tr><td>3</td><td>Do you use a fixer or setting spray? Which one? What annoys you about it?</td><td>Who we must beat, and on what.</td></tr>
+    <tr><td>4</td><td>What is the one summer skin or body problem you would pay ₹400 to fix?</td><td>Checks the runner-ups: body acne, sweat, scent.</td></tr>
+    <tr><td>5</td><td>If you bought Aura Shot: why did you not buy it again?</td><td>The question we never asked.</td></tr>
+  </table>
+  <div class="call good"><div class="t">Pass mark (proposal)</div>At least 40 answers. At least half wear base makeup 3 or more days a week. If not, we look again at runner-up 2 and 3 before 15 Jan.</div>
+</section>
+<footer>Internal research for Déjà You. Product test skill version 2, used for a 22-type scan. Every design here is a proposal. Nothing has been made or tested. No supplier has been contacted.  10 Dec 2026.</footer>
+</main>
+</div><script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var inr=function(n){var r=Math.round(n);return (r<0?'−':'')+'₹'+Math.abs(r).toLocaleString('en-IN')};
+  function checklist(key,C){
+    var saved={};try{saved=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+    $('checks').innerHTML=C.map(function(c,i){return '<label class="check"><input type="checkbox" data-c="'+i+'"'+(saved[i]?' checked':'')+'><div><div class="t">'+(i+1)+'. '+c[0]+'</div><div class="d">'+c[1]+'</div></div></label>'}).join('');
+    $('checks').addEventListener('change',function(ev){var c=ev.target;if(!c.dataset)return;saved[c.dataset.c]=c.checked;try{localStorage.setItem(key,JSON.stringify(saved))}catch(err){}});
+  }
+  function nav(){
+    var links=[].slice.call(document.querySelectorAll('nav.toc a.p'));
+    var secs=[].slice.call(document.querySelectorAll('section.s'));
+    var N=links.length,toc=$('toc'),scrim=$('scrim'),btn=$('tbBtn');
+    function openToc(o){toc.classList.toggle('open',o);scrim.classList.toggle('open',o);btn.setAttribute('aria-expanded',o?'true':'false');}
+    btn.addEventListener('click',function(){openToc(!toc.classList.contains('open'))});
+    scrim.addEventListener('click',function(){openToc(false)});
+    $('tocClose').addEventListener('click',function(){openToc(false)});
+    document.addEventListener('keydown',function(ev){if(ev.key==='Escape')openToc(false)});
+    links.forEach(function(l){l.addEventListener('click',function(){openToc(false)})});
+    secs.forEach(function(s,i){var nx=links[i+1];if(!nx)return;var d=document.createElement('div');d.className='next';
+      d.innerHTML='<a href="'+nx.getAttribute('href')+'">Next: Part '+(i+2)+' · '+nx.querySelector('.t').textContent+' ↓</a>';s.appendChild(d);});
+    var cur=-1;
+    function setCur(i){if(i===cur)return;cur=i;links.forEach(function(l,j){l.classList.toggle('on',j===i)});
+      var name=links[i].querySelector('.t').textContent;$('tbPart').textContent='Part '+(i+1)+'/'+N;$('tbName').textContent=name;
+      $('tbNow').innerHTML='<b>Part '+(i+1)+'</b> of '+N+' · '+name;}
+    function onScroll(){var y=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
+      $('prog').style.width=(h>0?Math.min(100,y/h*100):0)+'%';var line=window.innerHeight*0.35,i=0;
+      secs.forEach(function(s,j){if(s.getBoundingClientRect().top<=line)i=j});setCur(i);}
+    window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);onScroll();
+  }
+
+  nav();
+})();
+</script>
+</body>
+</html>
